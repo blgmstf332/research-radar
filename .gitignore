@@ -18,3 +18,37 @@ data/processed/
 # İşletim sistemi
 .DS_Store
 Thumbs.db
+
+# Generated files and local backups
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+/backups/
+/frontend_backup/
+/v8_backup/
+/data/backups/
+*.py.before_*
+
+# Local model artifacts
+/models/
+
+# Development files
+.vscode/
+.idea/
+.coverage
+*.log
+
+# Legacy dashboard
+/dashboard/
+
+# Environment template
+!.env.example
+
+# Local artifacts and generated files
+/data/raw/
+/data/processed/
+/.env
+/.env.*
+!/.env.example
+/organize_researchradar.py

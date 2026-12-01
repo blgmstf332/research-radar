@@ -1,284 +1,134 @@
 # ResearchRadar
 
-**Research Trend Detection & Forecasting Platform**
+**Academic Research Trend Detection and Forecasting**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square)
-![OpenAlex](https://img.shields.io/badge/OpenAlex-6536BD?style=flat-square)
-![Data Engineering](https://img.shields.io/badge/Data%20Engineering-287B50?style=flat-square)
-![Data Science](https://img.shields.io/badge/Data%20Science-E88A22?style=flat-square)
-![Pytest](https://img.shields.io/badge/Pytest-555555?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Active%20Development-blue?style=flat-square)
+ResearchRadar uses OpenAlex publication and citation history to identify research topics with potential for future growth. It combines data ingestion, feature engineering, machine learning, explainable predictions and an interactive web dashboard. The current forecast uses historical features through 2025 to score 2026 candidates.
 
-## Project Overview
-
-ResearchRadar is a data-driven research analytics platform designed to identify emerging academic research trends and prepare predictive machine learning datasets using publication growth, citation dynamics, and bibliometric indicators.
-
-The project integrates academic data ingestion, data engineering, feature engineering, relational database management, research emergence scoring, and REST API development.
-
-## Project Scale
-
-| Indicator | Value |
-|---|---:|
-| Research topics | 500 |
-| Unique academic publications | 119,229 |
-| Topic-year records | 5,000 |
-| Historical coverage | 2016–2025 |
-| Research domains | 4 |
-| Implemented API endpoints | 4 |
-
-Dataset counts are documented in the project's [database documentation](database/README.md).
-
-## Research Domain Coverage
-
-| Domain | Topics |
-|---|---:|
-| Health Sciences | 125 |
-| Life Sciences | 125 |
-| Physical Sciences | 125 |
-| Social Sciences | 125 |
-
-Balanced topic selection across four academic domains.
-
-## Key Features
-
-- **Academic Data Ingestion:** OpenAlex API integration and structured data collection.
-- **Data Engineering:** Data cleaning, deduplication, validation, and dataset integration.
-- **Bibliometric Analysis:** Publication growth and citation dynamics.
-- **Feature Engineering:** Historical growth, acceleration, stability, and citation velocity.
-- **Research Emergence Score:** Domain-relative ranking of emerging research topics.
-- **Relational Database:** PostgreSQL schema, constraints, indexes, and UPSERT operations.
-- **REST API:** FastAPI endpoints for topics, publication trends, and rankings.
-- **ML Dataset Preparation:** Temporal splitting and next-year growth classification targets.
-- **Automated Testing:** Nine implemented API test cases.
-
-## System Architecture
+## Architecture
 
 ```mermaid
-flowchart TD
-    A[OpenAlex API] --> B["Data Ingestion: Topics, publications and citations"]
-    B --> C[Data Processing: Cleaning and validation]
-    C --> D[Feature Engineering: Growth and citation indicators]
-    D --> E[Emergence Scoring]
-    D --> F[ML Dataset Preparation]
-    E --> G[CSV datasets]
-    G --> H[FastAPI: CSV-backed]
-    G --> I[PostgreSQL storage]
-    F -.-> J[Future Model Training]
+flowchart LR
+    A[OpenAlex API] --> B[Data ingestion and cleaning]
+    B --> C[Feature engineering]
+    C --> D[ML models]
+    D --> E[FastAPI]
+    E --> F[React dashboard]
+    D --> G[Shapley explanations]
+    G --> E
+    B --> H[PostgreSQL infrastructure]
+    H -. Integration planned .-> E
 ```
 
-The current API reads CSV files. PostgreSQL integration is implemented as a separate data storage layer. Predictive model training remains a future development stage.
+- **Data:** Python, Pandas, NumPy; 1,500-topic catalog, separately sampled keywords, historical coverage 2016–2025.
+- **Models:** Random Forest for broad topics (V6), Extra Trees for specific keywords (V8); V7 Random Forest retained for comparison. Logistic Regression, Histogram Gradient Boosting and simple trend baselines were evaluated. LightGBM was not available in the final experiment.
+- **Explainability:** SHAP/Shapley feature contributions and a rule-based interpretation layer; the score is not a calibrated probability.
+- **Backend:** FastAPI REST API; currently reads prepared CSV and local model artifacts. PostgreSQL schema and import scripts exist; integration with the active API is planned.
+- **Frontend:** React, TypeScript, Tailwind CSS, Recharts, Vite; topic search, historical charts, forecast explanations and ranked candidates.
 
-## Data Visualization
+## Model evaluation
 
-### Historical Publication Trends
+V8 predicts whether next-year publications exceed the highest count of the preceding three years by at least 10% and at least 5 publications. It does not predict exact publication counts or establish scientific novelty. Evaluation uses chronological rolling splits, plus a separate keyword group held out from evaluation training.
 
-![Machine Learning and Algorithms — annual publication counts from 2018 to 2025](assets/publication-trends.svg)
+| Metric (new V8 target) | V7 | V8 |
+| --- | ---: | ---: |
+| Development 2021–2023 mean Average Precision | 0.3009 | 0.4777 |
+| 2024 known-catalog Precision@20 | 75% | 85% |
+| 2024 held-out-keyword Precision@20 | 50% | 70% |
+| 2024 held-out-keyword Average Precision | 0.5462 | 0.6829 |
+| 2024 held-out-keyword Precision | 56.25% | 73.33% |
+| 2024 held-out-keyword Recall | 25.71% | 31.43% |
 
-This example shows historical publication counts for OpenAlex topic **T12072 (Machine Learning and Algorithms)**. The highest annual count was 611 in 2021; the 2025 count was 513. The visualization uses the project's [pilot dataset](data/samples/T12072_yearly_counts.csv), collected on October 27, 2026, and is not a forecasting result.
+The 2024 feature-year evaluation uses 2025 outcomes and is retrospective. V8 passed 8 of 9 predefined activation criteria; the known-catalog AP was 0.6876 versus 0.6989 for the simple trend rule. It was manually selected because of the other improvements. These are not accuracy percentages or guarantees for 2026. Catalog selection, retrospective OpenAlex updates and limited citation samples constrain generalization. See [docs/V8_Methodology.md](docs/V8_Methodology.md) for methodology.
 
-## Feature Engineering
+## Repository layout
 
-| Feature | Description |
-|---|---|
-| growth_1y_pct | One-year publication growth |
-| growth_2y_pct | Two-year publication growth |
-| growth_3y_pct | Three-year publication growth |
-| growth_acceleration | Change in annual growth |
-| growth_stability | Rolling growth standard deviation |
-| citation_sample_size | Number of sampled publications |
-| citation_velocity_1y | Mean next-year citation count |
-| citation_velocity_median | Median next-year citations |
-| early_citation_mean | Mean early citation count |
+- `src/api/`: API routes and inference services
+- `src/ingestion/`: OpenAlex data collection and query resolution
+- `src/features/`, `src/data_processing/`: feature engineering and cleaning
+- `src/ml/`: training, evaluation and explanation code
+- `frontend/`: React application
+- `database/`: PostgreSQL schema, imports and validation
+- `data/samples/`: small sample datasets; `data/raw/` and `data/processed/`: local data
+- `models/`: local trusted trained artifacts
+- `tests/`: automated tests
+- `scripts/`, `docs/`: experiments and documentation (where applicable)
 
-## Research Emergence Score
+## Local setup (Windows PowerShell)
 
-A domain-relative scoring mechanism that combines publication growth and citation velocity using percentile rankings within each year and research domain.
+Python 3.13 and Node.js are needed to reproduce the current environment. The ML library versions are pinned to the versions in the tested local environment. From the repository root:
 
-```math
-RES = 0.60G + 0.40C
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m pip install -r requirements-dev.txt
 ```
 
-Here, G is the publication growth percentile score and C is the citation velocity percentile score.
+Create a local `.env` with `OPENALEX_API_KEY=your_key` for live OpenAlex queries. Do not commit keys. See [database setup](database/README.md) for PostgreSQL; a driver and API integration may be required separately.
 
-**Emerging candidate criteria**
+### Required local model/data files
 
-- Emergence Score ≥ 75.
-- Positive publication growth.
-- Positive citation velocity.
-- At least 10 sampled publications for score eligibility.
+The following deployment and development artifacts are kept outside normal Git tracking; a fresh clone alone is not sufficient for all predictions. Obtain these from the project maintainer through a trusted team handoff and keep the relative paths. Never load untrusted joblib/pickle files.
 
-| Score coverage | Records |
-|---|---:|
-| Calculated scores | 3,488 |
-| Unavailable scores | 1,512 |
+- `models/v6_experts_2026_with2024_candidate.joblib`
+- `models/v7_keyword_rf_2026_candidate.joblib`
+- `models/v8_keyword_final.joblib`
+- `data/processed/v6_experts_2026_with2024_candidate.csv`
+- `data/processed/keyword_v7_predictions_2026.csv`
+- `data/processed/v8_final/active_predictions_2026.csv`
+- `data/processed/topic_year_features_v4_1500_citations.csv`
+- `data/processed/keyword_citation_features_v7.csv`
+- `data/processed/keyword_citation_features_v7_2025.csv`
 
-Missing scores are stored as NULL rather than zero.
+The sample catalog/count CSVs in `data/samples/` also need to be present. Historical training and database import may need additional local inputs. Do not upload raw publication dumps, API credentials or virtual environments to GitHub. No database credentials are included here.
 
-## Machine Learning Dataset
+### Run
 
-The forecasting component is designed to predict whether a research topic will experience positive next-year growth exceeding its domain's median growth by at least five percentage points.
+Backend (project root):
 
-| Dataset | Expected records |
-|---|---:|
-| Labeled ML records | 2,495 |
-| Inference records | 499 |
-
-These counts are expected by the dataset validation code.
-
-### Temporal Validation Strategy
-
-| Feature year | Split |
-|---|---|
-| 2020–2022 | Train |
-| 2023 | Validation |
-| 2024 | Test |
-| 2025 | Inference |
-
-Temporal splitting and future-information exclusion are designed to reduce data leakage in next-year prediction.
-
-## PostgreSQL Database Architecture
-
-```mermaid
-erDiagram
-    topics ||--o{ topic_year_counts : contains
-    topics ||--o{ works : contains
-    topic_year_counts ||--o| topic_year_scores : has
-    topics {
-        text topic_id PK
-        text topic_name
-        text domain
-        text field
-    }
-    topic_year_counts {
-        text topic_id PK,FK
-        integer year PK
-        bigint publication_count
-    }
-    works {
-        text work_id PK
-        text topic_id FK
-        integer publication_year
-        jsonb counts_by_year_json
-    }
-    topic_year_scores {
-        text topic_id PK,FK
-        integer year PK,FK
-        float growth_1y_pct
-        float citation_velocity_1y
-        float research_emergence_score
-    }
+```powershell
+python -m uvicorn src.api.main:app --reload
 ```
 
-Database features include primary and foreign keys, JSONB citation storage, validation queries, indexes, and idempotent data imports using UPSERT.
+API: http://127.0.0.1:8000 · Swagger: http://127.0.0.1:8000/docs
 
-## REST API Endpoints
+Frontend (separate terminal):
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/health` | API health check |
-| GET | `/topics` | List 500 research topics |
-| GET | `/trends/{topic_id}` | Historical publication counts and growth |
-| GET | `/scores?year=2025&limit=10` | Ranked Research Emergence Scores |
-
-### API Demo
-
-![ResearchRadar API — Interactive Swagger Documentation](assets/api-demo.png)
-
-Interactive FastAPI documentation providing access to research topics, historical publication trends, and Research Emergence Score rankings.
-
-## Repository Structure
-
-```text
-research-radar/
-├── assets/
-│   ├── api-demo.png
-│   └── publication-trends.svg
-├── data/
-│   └── samples/
-├── database/
-│   ├── schema.sql
-│   ├── import_data.py
-│   ├── import_works.py
-│   ├── validation_queries.sql
-│   └── README.md
-├── src/
-│   ├── api/
-│   ├── ingestion/
-│   ├── data_processing/
-│   ├── features/
-│   └── ml/
-├── tests/
-│   └── test_api.py
-├── requirements.txt
-├── requirements-dev.txt
-├── .gitignore
-└── README.md
+```powershell
+cd frontend
+npm ci
+npm run dev
 ```
 
-## Installation & Usage
+If the lockfile is missing, use `npm install` instead of `npm ci`.
 
-```bash
-git clone https://github.com/blgmstf332/research-radar.git
-cd research-radar
-pip install -r requirements.txt
+Dashboard: http://localhost:5173
+
+### Tests
+
+```powershell
+python -m pytest -q
+cd frontend
+npm run build
 ```
 
-Launch the API:
+A Vite chunk-size warning does not indicate a failed build. Run API tests with the required local data available.
 
-```bash
-uvicorn src.api.main:app --reload
-```
+## Historical experiments
 
-Interactive API documentation: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+- `ResearchRadar_Top50.py`
+- `scripts/ResearchRadar_V8_Final.py`
+- `scripts/analyze_sample.py`
+- `scripts/audit_v7_mean_reversion.py`
+- `scripts/researchradar_v6_diagnose.py`
+- `scripts/researchradar_v6_feature_audit.py`
 
-Run automated tests:
+Run scripts from the repository root. `ResearchRadar_V8_Final.py` is a historical training/activation installer, not a routine startup command; rerunning it against the current UI may fail or replace code. Use `src/ml/` for ongoing model development. Old detailed experiment outputs may be regenerated from their corresponding source scripts; summary metrics, active model files, and raw/training inputs are retained.
 
-```bash
-pip install -r requirements-dev.txt
-python -m pytest
-```
+## Next steps
 
-For PostgreSQL setup, data import, and validation, refer to [Database Documentation](database/README.md).
+- PostgreSQL integration with the active FastAPI services.
+- Continued model evaluation and improvements using honest time-aware tests.
+- End-to-end verification and reproducible distribution of required local artifacts.
 
-Full data ingestion requires an OpenAlex API key. Large publication datasets are not included in the public repository.
-
-## Project Roadmap
-
-- [x] OpenAlex data ingestion
-- [x] Expansion from 120 to 500 research topics
-- [x] Data cleaning and validation
-- [x] Publication feature engineering
-- [x] Citation feature engineering
-- [x] Research Emergence Score
-- [x] Temporal ML dataset preparation
-- [x] PostgreSQL database infrastructure
-- [x] FastAPI backend
-- [x] Automated API test implementation
-- [ ] Predictive model training and comparison
-- [ ] Independent model evaluation
-- [ ] PostgreSQL-backed API integration
-- [ ] Interactive analytics dashboard
-- [ ] Deployment
-
-## Limitations & Future Improvements
-
-- Train and evaluate predictive machine learning models.
-- Assess topic sampling and citation coverage biases.
-- Validate the emergence scoring methodology.
-- Integrate PostgreSQL directly with the API.
-- Improve data pipeline automation and reproducibility.
-- Develop an interactive research analytics dashboard.
-
-## Data Source
-
-[OpenAlex](https://openalex.org/) — Open scholarly metadata and research information.
-
-## Author
-
-**Mustafa Kılıç**
-
-Computer Engineering Student — Artificial Intelligence, Machine Learning & Data Science
-
-[GitHub](https://github.com/blgmstf332)
+Data source: [OpenAlex](https://openalex.org/).
