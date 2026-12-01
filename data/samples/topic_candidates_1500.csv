@@ -1,0 +1,1501 @@
+﻿topic_id,topic_name,domain,field,subfield,works_count
+T11625,Abdominal vascular conditions and treatments,Health Sciences,Medicine,Surgery,59837
+T10327,Adolescent Sexual and Reproductive Health,Health Sciences,Health Professions,General Health Professions,140866
+T12322,Animal health and immunology,Health Sciences,Veterinary,Small Animals,36404
+T10051,Asthma and respiratory diseases,Health Sciences,Medicine,Physiology,315258
+T12979,Cardiovascular Disease and Adiposity,Health Sciences,Medicine,Cardiology and Cardiovascular Medicine,12808
+T11535,Chemotherapy-induced cardiotoxicity and mitigation,Health Sciences,Medicine,Cardiology and Cardiovascular Medicine,35161
+T12235,Child Abuse and Related Trauma,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",22526
+T12023,Cholinesterase and Neurodegenerative Diseases,Health Sciences,Medicine,Pharmacology,40203
+T12439,Dental Research and COVID-19,Health Sciences,Dentistry,General Dentistry,12059
+T11358,Dysphagia Assessment and Management,Health Sciences,Health Professions,Speech and Hearing,59935
+T11610,Food Security and Health in Diverse Populations,Health Sciences,Health Professions,General Health Professions,49684
+T12631,Head and Neck Anomalies,Health Sciences,Medicine,Surgery,17859
+T11509,Hip and Femur Fractures,Health Sciences,Medicine,Surgery,54785
+T11146,Hormonal and reproductive studies,Health Sciences,Medicine,"Endocrinology, Diabetes and Metabolism",45419
+T13945,"Legal, Health, Environmental and COVID-19 Challenges",Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",30092
+T10185,Lymphoma Diagnosis and Treatment,Health Sciences,Medicine,Pathology and Forensic Medicine,198021
+T14514,Medical Research and Practices,Health Sciences,Health Professions,Medical Terminology,6626
+T13444,Medical Research and Treatments,Health Sciences,Medicine,Complementary and alternative medicine,44079
+T13597,Medicine and Dermatology Studies History,Health Sciences,Medicine,Dermatology,28579
+T12489,Microbial Metabolites in Food Biotechnology,Health Sciences,Nursing,Nutrition and Dietetics,18808
+T10919,Neurological disorders and treatments,Health Sciences,Medicine,Neurology,71888
+T10508,Patient Safety and Medication Errors,Health Sciences,Health Professions,Emergency Medical Services,134799
+T12154,Pelvic and Acetabular Injuries,Health Sciences,Medicine,Surgery,22433
+T10832,Pituitary Gland Disorders and Treatments,Health Sciences,Medicine,"Endocrinology, Diabetes and Metabolism",114088
+T11754,SARS-CoV-2 detection and testing,Health Sciences,Medicine,Infectious Diseases,30828
+T10916,Surgical Simulation and Training,Health Sciences,Medicine,Surgery,53617
+T10293,Thyroid Disorders and Treatments,Health Sciences,Medicine,"Endocrinology, Diabetes and Metabolism",227131
+T11071,Treatment of Major Depression,Health Sciences,Medicine,Pharmacology,101659
+T12342,Vascular anomalies and interventions,Health Sciences,Medicine,Surgery,43240
+T12492,Zoonotic diseases and public health,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",38763
+T12867,Advanced Biosensing Techniques and Applications,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,26692
+T11886,Agricultural risk and resilience,Life Sciences,Agricultural and Biological Sciences,Soil Science,31527
+T10450,Aquaculture Nutrition and Growth,Life Sciences,Agricultural and Biological Sciences,Aquatic Science,159463
+T12356,Bioactive Compounds and Antitumor Agents,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Toxicology,24728
+T12919,Blood disorders and treatments,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,18733
+T11845,Cancer therapeutics and mechanisms,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,31798
+T12904,Diverse Educational Innovations Studies,Life Sciences,Agricultural and Biological Sciences,General Agricultural and Biological Sciences,52866
+T11883,Embodied and Extended Cognition,Life Sciences,Neuroscience,Cognitive Neuroscience,27970
+T11957,Food Safety and Hygiene,Life Sciences,Agricultural and Biological Sciences,Food Science,156727
+T11928,Genetic Syndromes and Imprinting,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,21603
+T11077,Genetic and Clinical Aspects of Sex Determination and Chromosomal Abnormalities,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,49796
+T11412,Genetic and Kidney Cyst Diseases,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,41854
+T12355,Genetic and rare skin diseases.,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,35269
+T11848,Heme Oxygenase-1 and Carbon Monoxide,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,18141
+T12065,Hippo pathway signaling and YAP/TAZ,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cell Biology,14375
+T10343,"Hydrogels: synthesis, properties, applications",Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Medicine,106313
+T11313,Immune cells in cancer,Life Sciences,Immunology and Microbiology,Immunology,52230
+T11455,Microbial Inactivation Methods,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Biotechnology,63230
+T12688,Microbial metabolism and enzyme function,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,37355
+T10520,Mycotoxins in Agriculture and Food,Life Sciences,Agricultural and Biological Sciences,Plant Science,106664
+T10971,Olfactory and Sensory Function Studies,Life Sciences,Neuroscience,Sensory Systems,57093
+T13202,Pharmacology and Nanomedicine Research,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Drug Discovery,2320
+T12789,Planarian Biology and Electrostimulation,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,17241
+T10473,Postharvest Quality and Shelf Life Management,Life Sciences,Agricultural and Biological Sciences,Plant Science,176357
+T10411,Proteins in Food Systems,Life Sciences,Agricultural and Biological Sciences,Food Science,97123
+T12749,"Race, Genetics, and Society",Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,21382
+T12114,Sensory Analysis and Statistical Methods,Life Sciences,Agricultural and Biological Sciences,Food Science,41070
+T10004,Soil Carbon and Nitrogen Dynamics,Life Sciences,Agricultural and Biological Sciences,Soil Science,424591
+T13188,Synthesis and bioactivity of alkaloids,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,11404
+T10296,Vector-borne infectious diseases,Life Sciences,Immunology and Microbiology,Parasitology,182183
+T13647,AI and Big Data Applications,Physical Sciences,Computer Science,Information Systems,1131
+T10822,Acoustic Wave Phenomena Research,Physical Sciences,Engineering,Biomedical Engineering,98517
+T11682,Advanced Condensed Matter Physics,Physical Sciences,Physics and Astronomy,Condensed Matter Physics,83996
+T11008,Aerodynamics and Acoustics in Jet Flows,Physical Sciences,Engineering,Aerospace Engineering,56387
+T13115,Axial and Atropisomeric Chirality Synthesis,Physical Sciences,Chemistry,Organic Chemistry,7433
+T14347,Big Data and Digital Economy,Physical Sciences,Computer Science,Information Systems,723
+T10059,Bone Tissue Engineering Materials,Physical Sciences,Engineering,Biomedical Engineering,184034
+T11593,Carbon dioxide utilization in catalysis,Physical Sciences,Chemical Engineering,Process Chemistry and Technology,25561
+T14114,Digital Media and Philosophy,Physical Sciences,Computer Science,Computer Science Applications,14658
+T10288,Fractional Differential Equations Solutions,Physical Sciences,Mathematics,Modeling and Simulation,55658
+T12639,Global Energy and Sustainability Research,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",46328
+T12557,Inorganic Chemistry and Materials,Physical Sciences,Chemistry,Inorganic Chemistry,44256
+T13375,Integrated Water Resources Management,Physical Sciences,Environmental Science,Water Science and Technology,35333
+T12510,Magneto-Optical Properties and Applications,Physical Sciences,Engineering,Electrical and Electronic Engineering,13794
+T12056,Markov Chains and Monte Carlo Methods,Physical Sciences,Mathematics,Statistics and Probability,29874
+T10995,Methane Hydrates and Related Phenomena,Physical Sciences,Environmental Science,Environmental Chemistry,53387
+T11791,Microbial Community Ecology and Physiology,Physical Sciences,Environmental Science,Ecology,384903
+T12784,Modular Robots and Swarm Intelligence,Physical Sciences,Engineering,Mechanical Engineering,16732
+T12748,Molecular spectroscopy and chirality,Physical Sciences,Chemistry,Spectroscopy,45748
+T13493,Optical and Acousto-Optic Technologies,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",21113
+T14074,Persona Design and Applications,Physical Sciences,Computer Science,Human-Computer Interaction,2897
+T11630,Petroleum Processing and Analysis,Physical Sciences,Chemistry,Analytical Chemistry,72549
+T10305,Power System Optimization and Stability,Physical Sciences,Engineering,Electrical and Electronic Engineering,114070
+T11261,Quantum chaos and dynamical systems,Physical Sciences,Physics and Astronomy,Statistical and Nonlinear Physics,28685
+T12299,Radiation Shielding Materials Analysis,Physical Sciences,Materials Science,Materials Chemistry,26837
+T12042,Satellite Communication Systems,Physical Sciences,Engineering,Aerospace Engineering,65661
+T12442,Thermal Radiation and Cooling Technologies,Physical Sciences,Engineering,Civil and Structural Engineering,22631
+T10524,Traffic control and management,Physical Sciences,Engineering,Control and Systems Engineering,136204
+T12984,Transport and Logistics Innovations,Physical Sciences,Engineering,Industrial and Manufacturing Engineering,86118
+T11522,VLSI and FPGA Design Techniques,Physical Sciences,Engineering,Electrical and Electronic Engineering,72804
+T14494,American Literature and Culture,Social Sciences,Arts and Humanities,History,153337
+T14223,Ayn Rand and Brontë studies,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,13974
+T13821,Coaching Methods and Impact,Social Sciences,Psychology,Applied Psychology,29474
+T13308,Cybernetics and Technology in Society,Social Sciences,Arts and Humanities,History and Philosophy of Science,63196
+T11514,Disability Education and Employment,Social Sciences,Social Sciences,Safety Research,142159
+T12474,Education Discipline and Inequality,Social Sciences,Social Sciences,Education,29638
+T14449,Education and Character Development,Social Sciences,Social Sciences,Education,107480
+T14274,Education and Vocational Training,Social Sciences,Social Sciences,Education,41538
+T12895,Environmental law and policy,Social Sciences,Social Sciences,Law,131273
+T12921,European Criminal Justice and Data Protection,Social Sciences,Social Sciences,Political Science and International Relations,32743
+T11632,Family and Disability Support Research,Social Sciences,Psychology,Clinical Psychology,92213
+T10992,Forensic Anthropology and Bioarchaeology Studies,Social Sciences,Arts and Humanities,Archeology,111833
+T14031,Global and Cross-Cultural Management,Social Sciences,Social Sciences,Anthropology,43965
+T11285,Hearing Impairment and Communication,Social Sciences,Psychology,Developmental and Educational Psychology,112799
+T14442,Historical Studies in Science,Social Sciences,Arts and Humanities,History and Philosophy of Science,31519
+T13210,Historical Turkish Studies,Social Sciences,Social Sciences,Political Science and International Relations,148964
+T13231,"History, Culture, and Diplomacy",Social Sciences,Arts and Humanities,History,27251
+T10348,"Indigenous Health, Education, and Rights",Social Sciences,Social Sciences,Health,75563
+T14266,"Interdisciplinary Studies: Technology, Society, and Humanities",Social Sciences,Arts and Humanities,History and Philosophy of Science,11799
+T13875,Legal Studies and Reforms,Social Sciences,Social Sciences,Political Science and International Relations,8627
+T12289,Library Science and Administration,Social Sciences,Social Sciences,Library and Information Sciences,167690
+T12184,Linguistics and Education Research,Social Sciences,Arts and Humanities,Literature and Literary Theory,114907
+T12575,Medical History and Research,Social Sciences,Arts and Humanities,History,28666
+T13379,"Multiculturalism, Politics, Migration, Gender",Social Sciences,Social Sciences,Political Science and International Relations,36752
+T11798,Optimal Experimental Design Methods,Social Sciences,Decision Sciences,Management Science and Operations Research,59522
+T11413,Risk and Portfolio Optimization,Social Sciences,Decision Sciences,Management Science and Operations Research,49977
+T12175,Social Representations and Identity,Social Sciences,Psychology,Social Psychology,18429
+T14401,"Technology, Environment, Urban Planning",Social Sciences,Arts and Humanities,Philosophy,1069
+T12670,"Urbanism, Landscape, and Tourism Studies",Social Sciences,Social Sciences,Cultural Studies,574552
+T12248,Water Governance and Infrastructure,Social Sciences,Social Sciences,Political Science and International Relations,56862
+T13813,Oral and Craniofacial Lesions,Health Sciences,Dentistry,Oral Surgery,7678
+T11555,Methodologies in Health Research and Practice,Health Sciences,Nursing,Research and Theory,11289
+T13791,Veterinary medicine and infectious diseases,Health Sciences,Veterinary,Small Animals,9619
+T10359,Dental Implant Techniques and Outcomes,Health Sciences,Dentistry,Oral Surgery,145185
+T12280,Magnesium in Health and Disease,Health Sciences,Nursing,Nutrition and Dietetics,21168
+T10872,Veterinary Equine Medical Research,Health Sciences,Veterinary,Equine,115645
+T10113,Dental materials and restorations,Health Sciences,Dentistry,General Dentistry,303929
+T11649,Pharmaceutical industry and healthcare,Health Sciences,Nursing,"Issues, ethics and legal aspects",50954
+T11580,Veterinary Medicine and Surgery,Health Sciences,Veterinary,Small Animals,137889
+T11374,Cleft Lip and Palate Research,Health Sciences,Dentistry,Oral Surgery,63229
+T12790,Nursing Diagnosis and Documentation,Health Sciences,Nursing,Research and Theory,53123
+T11905,Veterinary Pharmacology and Anesthesia,Health Sciences,Veterinary,Small Animals,52850
+T11363,Dental Radiography and Imaging,Health Sciences,Dentistry,Oral Surgery,72757
+T13457,"Dental Education, Practice, Research",Health Sciences,Health Professions,General Health Professions,67308
+T14316,"Nursing Education, Practice, and Leadership",Health Sciences,Nursing,"Issues, ethics and legal aspects",86281
+T12281,Animal testing and alternatives,Health Sciences,Veterinary,Small Animals,49794
+T13324,Scientific and Engineering Research Topics,Health Sciences,Dentistry,Periodontics,11172
+T11430,Disaster Response and Management,Health Sciences,Health Professions,Emergency Medical Services,88512
+T10387,Fatty Acid Research and Health,Health Sciences,Nursing,Nutrition and Dietetics,84353
+T11149,Veterinary Oncology Research,Health Sciences,Veterinary,Small Animals,58284
+T10368,Dental Health and Care Utilization,Health Sciences,Dentistry,General Dentistry,214400
+T14029,Thoreau and American Literature,Health Sciences,Health Professions,Health Information Management,18592
+T12244,Healthcare Education and Workforce Issues,Health Sciences,Nursing,Leadership and Management,47312
+T12249,Veterinary Orthopedics and Neurology,Health Sciences,Veterinary,Small Animals,40320
+T11787,Oral and Maxillofacial Pathology,Health Sciences,Dentistry,Oral Surgery,54992
+T13243,Innovation in Digital Healthcare Systems,Health Sciences,Health Professions,Health Information Management,8091
+T12638,Pomegranate: compositions and health benefits,Health Sciences,Nursing,Nutrition and Dietetics,9890
+T10257,Oral microbiology and periodontitis research,Health Sciences,Dentistry,Periodontics,196999
+T12847,Healthcare Systems and Challenges,Health Sciences,Health Professions,General Health Professions,34887
+T11399,Muscle metabolism and nutrition,Health Sciences,Nursing,Nutrition and Dietetics,40276
+T11570,Periodontal Regeneration and Treatments,Health Sciences,Dentistry,Periodontics,41043
+T11497,Interprofessional Education and Collaboration,Health Sciences,Health Professions,General Health Professions,75230
+T10140,Food composition and properties,Health Sciences,Nursing,Nutrition and Dietetics,176225
+T12145,Dental Anxiety and Anesthesia Techniques,Health Sciences,Dentistry,Oral Surgery,40753
+T13036,Veterinary Practice and Education Studies,Health Sciences,Health Professions,Speech and Hearing,42027
+T13479,Food Science and Nutritional Studies,Health Sciences,Nursing,Nutrition and Dietetics,6562
+T13761,HIV/AIDS oral health manifestations,Health Sciences,Dentistry,General Dentistry,8243
+T13690,Quality and Safety in Healthcare,Health Sciences,Health Professions,Medical Laboratory Technology,39755
+T12174,Hospital Admissions and Outcomes,Health Sciences,Nursing,Leadership and Management,29404
+T11958,Dental Erosion and Treatment,Health Sciences,Dentistry,General Dentistry,31806
+T11722,Patient Satisfaction in Healthcare,Health Sciences,Health Professions,General Health Professions,54349
+T10499,Folate and B Vitamins Research,Health Sciences,Nursing,Nutrition and Dietetics,95865
+T10852,Temporomandibular Joint Disorders,Health Sciences,Dentistry,Oral Surgery,87300
+T10084,Musculoskeletal pain and rehabilitation,Health Sciences,Health Professions,"Physical Therapy, Sports Therapy and Rehabilitation",156440
+T13004,Vitamin K Research Studies,Health Sciences,Nursing,Nutrition and Dietetics,11063
+T13768,Oral and gingival health research,Health Sciences,Dentistry,Periodontics,8693
+T11314,Clinical Laboratory Practices and Quality Control,Health Sciences,Health Professions,Medical Laboratory Technology,192734
+T13117,Health Education and Validation,Health Sciences,Nursing,Research and Theory,29322
+T12367,Dental Trauma and Treatments,Health Sciences,Dentistry,General Dentistry,22090
+T12947,"Health, psychology, and well-being",Health Sciences,Health Professions,General Health Professions,23712
+T12075,Sodium Intake and Health,Health Sciences,Nursing,Nutrition and Dietetics,25852
+T11919,dental development and anomalies,Health Sciences,Dentistry,General Dentistry,55659
+T12151,Interpreting and Communication in Healthcare,Health Sciences,Health Professions,General Health Professions,17185
+T13048,Patient Dignity and Privacy,Health Sciences,Nursing,"Issues, ethics and legal aspects",10060
+T11452,Oral Health Pathology and Treatment,Health Sciences,Dentistry,General Dentistry,81896
+T13896,Health Services Management and Policy,Health Sciences,Health Professions,General Health Professions,254602
+T13111,Nursing care and research,Health Sciences,Nursing,Research and Theory,95690
+T12198,Oral health in cancer treatment,Health Sciences,Dentistry,General Dentistry,24360
+T10863,Voice and Speech Disorders,Health Sciences,Health Professions,Speech and Hearing,88070
+T10915,Trace Elements in Health,Health Sciences,Nursing,Nutrition and Dietetics,79782
+T10356,Orthodontics and Dentofacial Orthopedics,Health Sciences,Dentistry,Orthodontics,213744
+T11446,Mobile Health and mHealth Applications,Health Sciences,Health Professions,General Health Professions,76989
+T13960,"Dietetics, Nutrition, and Education",Health Sciences,Nursing,Nutrition and Dietetics,44807
+T10536,Endodontics and Root Canal Treatments,Health Sciences,Dentistry,Oral Surgery,137568
+T13108,Therapeutic Uses of Natural Elements,Health Sciences,Health Professions,Complementary and Manual Therapy,49794
+T11294,Infant Nutrition and Health,Health Sciences,Nursing,Nutrition and Dietetics,62436
+T13866,Occupational health in dentistry,Health Sciences,Dentistry,General Dentistry,9513
+T12480,Health and Wellbeing Research,Health Sciences,Health Professions,General Health Professions,13597
+T10496,Pharmaceutical Practices and Patient Outcomes,Health Sciences,Medicine,Geriatrics and Gerontology,98996
+T10596,Child Nutrition and Water Access,Health Sciences,Nursing,Nutrition and Dietetics,93859
+T13555,"Healthcare cost, quality, practices",Health Sciences,Health Professions,General Health Professions,22349
+T11860,"HIV, Drug Use, Sexual Risk",Health Sciences,Medicine,Epidemiology,34379
+T12873,"Nutrition, Health and Food Behavior",Health Sciences,Nursing,Nutrition and Dietetics,160647
+T10312,"Health, Nursing, Elderly Care",Health Sciences,Health Professions,General Health Professions,37498
+T11293,Orthopedic Infections and Treatments,Health Sciences,Medicine,Surgery,60869
+T11107,Selenium in Biological Systems,Health Sciences,Nursing,Nutrition and Dietetics,36143
+T10283,Hearing Loss and Rehabilitation,Health Sciences,Health Professions,Speech and Hearing,125865
+T12230,Cardiovascular Issues in Pregnancy,Health Sciences,Medicine,Cardiology and Cardiovascular Medicine,21857
+T12314,Nuts composition and effects,Health Sciences,Nursing,Nutrition and Dietetics,8805
+T14407,Athletic Training and Education,Health Sciences,Health Professions,"Physical Therapy, Sports Therapy and Rehabilitation",3798
+T13869,Ocular and Laser Science Research,Health Sciences,Medicine,Ophthalmology,18817
+T11584,Biochemical Analysis and Sensing Techniques,Health Sciences,Nursing,Nutrition and Dietetics,33920
+T14416,"Health, Technology, Consumer Behavior",Health Sciences,Health Professions,Health Information Management,10106
+T11763,Intracerebral and Subarachnoid Hemorrhage Research,Health Sciences,Medicine,Clinical Neurology,47200
+T11318,Phytoestrogen effects and research,Health Sciences,Nursing,Nutrition and Dietetics,18402
+T11396,Artificial Intelligence in Healthcare,Health Sciences,Health Professions,Health Information Management,107240
+T10816,Cerebrovascular and Carotid Artery Diseases,Health Sciences,Medicine,Cardiology and Cardiovascular Medicine,97216
+T12554,Vitamin C and Antioxidants Research,Health Sciences,Nursing,Nutrition and Dietetics,25726
+T12413,Health and Medical Education,Health Sciences,Health Professions,General Health Professions,76803
+T11819,Data-Driven Disease Surveillance,Health Sciences,Medicine,Epidemiology,37919
+T10186,Nursing education and management,Health Sciences,Nursing,Research and Theory,248693
+T11759,Occupational Therapy Practice and Research,Health Sciences,Health Professions,Occupational Therapy,69476
+T11713,Genital Health and Disease,Health Sciences,Medicine,Surgery,42407
+T13417,Biomedical Ethics and Regulation,Health Sciences,Nursing,"Issues, ethics and legal aspects",27416
+T10827,Patient-Provider Communication in Healthcare,Health Sciences,Health Professions,General Health Professions,127675
+T12477,Toxin Mechanisms and Immunotoxins,Life Sciences,Immunology and Microbiology,Immunology,18152
+T10241,Functional Brain Connectivity Studies,Life Sciences,Neuroscience,Cognitive Neuroscience,70523
+T13719,Phytochemistry and Bioactivity Studies,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,5094
+T11136,Enzyme-mediated dye degradation,Life Sciences,Immunology and Microbiology,Applied Microbiology and Biotechnology,23647
+T10608,Neurogenesis and neuroplasticity mechanisms,Life Sciences,Neuroscience,Developmental Neuroscience,89678
+T11353,Venomous Animal Envenomation and Studies,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Toxicology,64862
+T12668,Yeasts and Rust Fungi Studies,Life Sciences,Immunology and Microbiology,Microbiology,94489
+T10788,Neuroscience and Music Perception,Life Sciences,Neuroscience,Cognitive Neuroscience,74786
+T10800,Forensic Toxicology and Drug Analysis,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Toxicology,84010
+T11668,interferon and immune responses,Life Sciences,Immunology and Microbiology,Immunology,54376
+T13219,Mind wandering and attention,Life Sciences,Neuroscience,Cognitive Neuroscience,8825
+T10256,Drug Solubulity and Delivery Systems,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmaceutical Science,88566
+T12955,Atherosclerosis and Cardiovascular Diseases,Life Sciences,Immunology and Microbiology,Immunology,63456
+T10985,Sleep and Wakefulness Research,Life Sciences,Neuroscience,Cognitive Neuroscience,62174
+T14108,Medical and Pharmaceutic Studies,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,11659
+T11074,Helminth infection and control,Life Sciences,Immunology and Microbiology,Parasitology,107752
+T10448,Memory and Neural Mechanisms,Life Sciences,Neuroscience,Cognitive Neuroscience,120828
+T11889,Ginseng Biological Effects and Applications,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,22843
+T11688,Microbial infections and disease research,Life Sciences,Immunology and Microbiology,Microbiology,89722
+T10465,Neurobiology of Language and Bilingualism,Life Sciences,Neuroscience,Cognitive Neuroscience,104900
+T12685,Phytochemical compounds biological activities,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Drug Discovery,9302
+T12691,Coccidia and coccidiosis research,Life Sciences,Agricultural and Biological Sciences,Animal Science and Zoology,19282
+T14245,Biomarkers in Disease Mechanisms,Life Sciences,Immunology and Microbiology,Immunology,7201
+T10423,Neurobiology and Insect Physiology Research,Life Sciences,Neuroscience,Cellular and Molecular Neuroscience,99729
+T10704,Advancements in Transdermal Drug Delivery,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmaceutical Science,69354
+T12822,Turfgrass Adaptation and Management,Life Sciences,Agricultural and Biological Sciences,Agronomy and Crop Science,28366
+T10993,Complement system in diseases,Life Sciences,Immunology and Microbiology,Immunology,71140
+T11872,Barrier Structure and Function Studies,Life Sciences,Neuroscience,Neurology,47006
+T13677,Magnolia and Illicium research,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,4325
+T13008,Agricultural Practices and Plant Genetics,Life Sciences,Agricultural and Biological Sciences,Plant Science,16509
+T11503,Cytokine Signaling Pathways and Interactions,Life Sciences,Immunology and Microbiology,Immunology,42280
+T10918,Memory Processes and Influences,Life Sciences,Neuroscience,Cognitive Neuroscience,107053
+T14331,Medicinal Plant Pharmacodynamics Research,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,5870
+T12142,Marine Invertebrate Physiology and Ecology,Life Sciences,Agricultural and Biological Sciences,Animal Science and Zoology,46575
+T11725,Immunodeficiency and Autoimmune Disorders,Life Sciences,Immunology and Microbiology,Immunology,57349
+T11601,Neuroscience and Neural Engineering,Life Sciences,Neuroscience,Cellular and Molecular Neuroscience,44592
+T12758,Saffron Plant Research Studies,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,8697
+T12033,Agricultural Economics and Policy,Life Sciences,Agricultural and Biological Sciences,General Agricultural and Biological Sciences,73967
+T10506,Aquaculture disease management and microbiota,Life Sciences,Immunology and Microbiology,Immunology,122503
+T11541,Neuroendocrine regulation and behavior,Life Sciences,Neuroscience,Endocrine and Autonomic Systems,34884
+T14194,Bioactive Compounds in Plants,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,4065
+T10184,Plant Molecular Biology Research,Life Sciences,Agricultural and Biological Sciences,Plant Science,125206
+T11048,Bacteriophages and microbial interactions,Life Sciences,Immunology and Microbiology,Virology,78063
+T10581,Neural dynamics and brain function,Life Sciences,Neuroscience,Cognitive Neuroscience,98907
+T12347,Ginger and Zingiberaceae research,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,25200
+T12468,Radiation Effects and Dosimetry,Life Sciences,Agricultural and Biological Sciences,Food Science,29865
+T11287,Cancer Genomics and Diagnostics,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cancer Research,68910
+T13849,Enterobacteriaceae and Cronobacter Research,Life Sciences,Immunology and Microbiology,Microbiology,14150
+T10429,EEG and Brain-Computer Interfaces,Life Sciences,Neuroscience,Cognitive Neuroscience,133914
+T12649,Alkaloids: synthesis and pharmacology,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,36020
+T13950,Collembola Taxonomy and Ecology Studies,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",20729
+T11041,Ubiquitin and proteasome pathways,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,49905
+T12387,Galectins and Cancer Biology,Life Sciences,Immunology and Microbiology,Immunology,7884
+T10542,Vestibular and auditory disorders,Life Sciences,Neuroscience,Neurology,104260
+T12257,Bioactive natural compounds,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Drug Discovery,21926
+T12001,Fossil Insects in Amber,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",30698
+T11297,Ferroptosis and cancer prognosis,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cancer Research,23086
+T11346,Mast cells and histamine,Life Sciences,Immunology and Microbiology,Immunology,64495
+T11337,Tryptophan and brain disorders,Life Sciences,Neuroscience,Biological Psychiatry,27024
+T13322,Hibiscus Plant Research Studies,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,9517
+T11268,Light effects on plants,Life Sciences,Agricultural and Biological Sciences,Plant Science,45087
+T10505,Pluripotent Stem Cells Research,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,77473
+T12528,"IL-33, ST2, and ILC Pathways",Life Sciences,Immunology and Microbiology,Immunology,9888
+T14144,Neurological Disease Mechanisms and Treatments,Life Sciences,Neuroscience,Neurology,17298
+T12429,Chemotherapy-induced organ toxicity mitigation,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Toxicology,19584
+T12447,Spider Taxonomy and Behavior Studies,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",160951
+T11626,Metalloenzymes and iron-sulfur proteins,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Biochemistry,35870
+T11103,Antimicrobial Peptides and Activities,Life Sciences,Immunology and Microbiology,Microbiology,51460
+T10814,Neuropeptides and Animal Physiology,Life Sciences,Neuroscience,Cellular and Molecular Neuroscience,120588
+T13095,Plant-based Medicinal Research,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,10688
+T11426,Genetically Modified Organisms Research,Life Sciences,Agricultural and Biological Sciences,Plant Science,75323
+T12360,Plant-derived Lignans Synthesis and Bioactivity,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,10833
+T14285,Biopolymer Synthesis and Applications,Life Sciences,Immunology and Microbiology,Applied Microbiology and Biotechnology,2154
+T10342,Circadian rhythm and melatonin,Life Sciences,Neuroscience,Endocrine and Autonomic Systems,116774
+T13037,Piperaceae Chemical and Biological Studies,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,10140
+T12058,Allelopathy and phytotoxic interactions,Life Sciences,Agricultural and Biological Sciences,Plant Science,27067
+T10012,Genetic diversity and population structure,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,228700
+T10112,HIV Research and Treatment,Life Sciences,Immunology and Microbiology,Virology,141070
+T11266,Neuroinflammation and Neurodegeneration Mechanisms,Life Sciences,Neuroscience,Neurology,61341
+T10920,Advanced Drug Delivery Systems,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmaceutical Science,113527
+T13668,Agricultural and Rural Development Research,Life Sciences,Agricultural and Biological Sciences,Forestry,1827
+T13157,Cancer-related gene regulation,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,7578
+T11510,Reproductive System and Pregnancy,Life Sciences,Immunology and Microbiology,Immunology,62906
+T10106,Autism Spectrum Disorder Research,Life Sciences,Neuroscience,Cognitive Neuroscience,190010
+T11943,Pharmacovigilance and Adverse Drug Reactions,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Toxicology,152970
+T11665,Animal Vocal Communication and Behavior,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",44801
+T12497,Traditional and Medicinal Uses of Annonaceae,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Biochemistry,8507
+T11086,Parasitic Infections and Diagnostics,Life Sciences,Immunology and Microbiology,Parasitology,53292
+T10427,Visual perception and processing mechanisms,Life Sciences,Neuroscience,Cognitive Neuroscience,240414
+T13828,Natural Products and Biological Research,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,11523
+T12043,Insect behavior and control techniques,Life Sciences,Agricultural and Biological Sciences,Insect Science,70607
+T11908,Protein Interaction Studies and Fluorescence Analysis,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,38982
+T10031,T-cell and B-cell Immunology,Life Sciences,Immunology and Microbiology,Immunology,243195
+T10489,Regulation of Appetite and Obesity,Life Sciences,Neuroscience,Endocrine and Autonomic Systems,79959
+T13561,Chemical Reactions and Isotopes,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmaceutical Science,24143
+T10765,Marine Biology and Ecology Research,Physical Sciences,Earth and Planetary Sciences,Oceanography,930633
+T11208,Lignin and Wood Chemistry,Physical Sciences,Chemical Engineering,Process Chemistry and Technology,57960
+T11740,Geochemistry and Elemental Analysis,Physical Sciences,Earth and Planetary Sciences,Geochemistry and Petrology,128125
+T14444,Power Systems and Renewable Energy,Physical Sciences,Energy,Energy Engineering and Power Technology,51067
+T11279,Lanthanide and Transition Metal Complexes,Physical Sciences,Materials Science,Materials Chemistry,45610
+T11401,Minerals Flotation and Separation Techniques,Physical Sciences,Chemical Engineering,Filtration and Separation,52387
+T11354,Evolution and Paleontology Studies,Physical Sciences,Earth and Planetary Sciences,Paleontology,221223
+T12617,"Energy, Environment, and Transportation Policies",Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",43375
+T13129,Material Properties and Applications,Physical Sciences,Materials Science,General Materials Science,26271
+T12396,Advanced Differential Equations and Dynamical Systems,Physical Sciences,Mathematics,Geometry and Topology,52220
+T10864,Fluid Dynamics and Mixing,Physical Sciences,Chemical Engineering,Fluid Flow and Transfer Processes,67976
+T11459,Arctic and Antarctic ice dynamics,Physical Sciences,Earth and Planetary Sciences,Atmospheric Science,54117
+T13190,Engineering and Environmental Studies,Physical Sciences,Energy,Fuel Technology,24817
+T10119,Sustainability and Climate Change Governance,Physical Sciences,Environmental Science,Global and Planetary Change,57182
+T11128,Transition Metal Oxide Nanomaterials,Physical Sciences,Materials Science,"Electronic, Optical and Magnetic Materials",33526
+T13797,Probabilistic Statistics in Medicine,Physical Sciences,Mathematics,Statistics and Probability,6027
+T12220,Quantum Electrodynamics and Casimir Effect,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",15033
+T14215,Chemical and Environmental Engineering Research,Physical Sciences,Chemical Engineering,Process Chemistry and Technology,25391
+T10402,Phase Equilibria and Thermodynamics,Physical Sciences,Chemistry,Physical and Theoretical Chemistry,112270
+T13034,Information Systems Education and Curriculum Development,Physical Sciences,Computer Science,Information Systems,44559
+T10325,Astro and Planetary Science,Physical Sciences,Earth and Planetary Sciences,Space and Planetary Science,361143
+T12118,Forest Biomass Utilization and Management,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",31551
+T10447,Environmental Toxicology and Ecotoxicology,Physical Sciences,Environmental Science,"Health, Toxicology and Mutagenesis",211816
+T11087,Solidification and crystal growth phenomena,Physical Sciences,Materials Science,Materials Chemistry,68746
+T11871,Advanced Statistical Methods and Models,Physical Sciences,Mathematics,Statistics and Probability,54189
+T11090,Dark Matter and Cosmic Phenomena,Physical Sciences,Physics and Astronomy,Nuclear and High Energy Physics,41131
+T12112,Ammonia Synthesis and Nitrogen Reduction,Physical Sciences,Chemical Engineering,Catalysis,21394
+T13833,Ferrocene Chemistry and Applications,Physical Sciences,Chemistry,Organic Chemistry,12391
+T13018,Seismology and Earthquake Studies,Physical Sciences,Computer Science,Artificial Intelligence,22428
+T10075,Atmospheric chemistry and aerosols,Physical Sciences,Earth and Planetary Sciences,Atmospheric Science,339526
+T10030,Electrocatalysts for Energy Conversion,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",192725
+T12615,Climate Change and Geoengineering,Physical Sciences,Environmental Science,Global and Planetary Change,8736
+T14128,Metallurgical and Alloy Processes,Physical Sciences,Materials Science,General Materials Science,63057
+T12100,Advanced Mathematical Modeling in Engineering,Physical Sciences,Mathematics,Applied Mathematics,19938
+T10248,Nonlinear Waves and Solitons,Physical Sciences,Physics and Astronomy,Statistical and Nonlinear Physics,117052
+T12706,Subcritical and Supercritical Water Processes,Physical Sciences,Chemical Engineering,Process Chemistry and Technology,10865
+T13325,Dye analysis and toxicity,Physical Sciences,Chemistry,Analytical Chemistry,15349
+T11105,Advanced Image Processing Techniques,Physical Sciences,Computer Science,Computer Vision and Pattern Recognition,46099
+T11320,Atmospheric Ozone and Climate,Physical Sciences,Earth and Planetary Sciences,Atmospheric Science,70222
+T14327,Advanced Energy Technologies and Civil Engineering Innovations,Physical Sciences,Energy,Nuclear Energy and Engineering,4749
+T13394,"Ecology, Conservation, and Geographical Studies",Physical Sciences,Environmental Science,Nature and Landscape Conservation,31403
+T11342,Carbon and Quantum Dots Applications,Physical Sciences,Materials Science,Materials Chemistry,27515
+T13286,Modeling and Simulation Systems,Physical Sciences,Mathematics,Modeling and Simulation,22003
+T10425,Cold Atom Physics and Bose-Einstein Condensates,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",70529
+T10117,Advanced Combustion Engine Technologies,Physical Sciences,Chemical Engineering,Fluid Flow and Transfer Processes,202042
+T12527,Chemistry and Stereochemistry Studies,Physical Sciences,Chemistry,Organic Chemistry,40357
+T13650,Computational Physics and Python Applications,Physical Sciences,Computer Science,Software,19594
+T10159,Ionosphere and magnetosphere dynamics,Physical Sciences,Earth and Planetary Sciences,Space and Planetary Science,252491
+T11801,Reservoir Engineering and Simulation Methods,Physical Sciences,Energy,Fuel Technology,57546
+T12965,Wildlife Conservation and Criminology Analyses,Physical Sciences,Environmental Science,Nature and Landscape Conservation,19656
+T14089,Nanotechnology research and applications,Physical Sciences,Materials Science,General Materials Science,33826
+T12504,Mathematics and Applications,Physical Sciences,Mathematics,Geometry and Topology,133088
+T11692,Noise Effects and Management,Physical Sciences,Physics and Astronomy,Acoustics and Ultrasonics,115445
+T11407,Innovative Microfluidic and Catalytic Techniques Innovation,Physical Sciences,Chemical Engineering,Fluid Flow and Transfer Processes,28480
+T10909,Edible Oils Quality and Analysis,Physical Sciences,Chemistry,Organic Chemistry,99320
+T10481,Computer Graphics and Visualization Techniques,Physical Sciences,Computer Science,Computer Graphics and Computer-Aided Design,154966
+T13121,Radio Wave Propagation Studies,Physical Sciences,Earth and Planetary Sciences,Atmospheric Science,33076
+T10680,Wind Energy Research and Development,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",112121
+T11493,Water Treatment and Disinfection,Physical Sciences,Environmental Science,"Health, Toxicology and Mutagenesis",56428
+T10661,biodegradable polymer synthesis and properties,Physical Sciences,Materials Science,Biomaterials,96783
+T13141,Statistical Methods and Applications,Physical Sciences,Mathematics,Statistics and Probability,100870
+T11206,Model Reduction and Neural Networks,Physical Sciences,Physics and Astronomy,Statistical and Nonlinear Physics,56644
+T10962,Thermodynamic properties of mixtures,Physical Sciences,Chemical Engineering,Fluid Flow and Transfer Processes,69459
+T12646,Inorganic Fluorides and Related Compounds,Physical Sciences,Chemistry,Inorganic Chemistry,28590
+T11901,Bayesian Methods and Mixture Models,Physical Sciences,Computer Science,Artificial Intelligence,25220
+T10787,Lightning and Electromagnetic Phenomena,Physical Sciences,Earth and Planetary Sciences,Atmospheric Science,76229
+T10905,Solar Thermal and Photovoltaic Systems,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",107059
+T11312,Soil Moisture and Remote Sensing,Physical Sciences,Environmental Science,Environmental Engineering,42503
+T10544,Glass properties and applications,Physical Sciences,Materials Science,Ceramics and Composites,132914
+T11191,Mathematical functions and polynomials,Physical Sciences,Mathematics,Applied Mathematics,91905
+T11683,Quantum and Classical Electrodynamics,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",99236
+T13840,Chemical Safety and Risk Management,Physical Sciences,Chemical Engineering,Chemical Health and Safety,83268
+T10911,Chemical Synthesis and Analysis,Physical Sciences,Chemistry,Organic Chemistry,82971
+T10215,Semantic Web and Ontologies,Physical Sciences,Computer Science,Artificial Intelligence,139830
+T12383,Aeolian processes and effects,Physical Sciences,Earth and Planetary Sciences,Earth-Surface Processes,42478
+T11954,Energy Efficiency and Management,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",80371
+T13967,"Conservation, Ecology, Wildlife Education",Physical Sciences,Environmental Science,"Management, Monitoring, Policy and Law",30186
+T11242,Nuclear Materials and Properties,Physical Sciences,Materials Science,Materials Chemistry,77886
+T11269,Algorithms and Data Compression,Physical Sciences,Mathematics,Theoretical Computer Science,59427
+T10251,Solar and Space Plasma Dynamics,Physical Sciences,Physics and Astronomy,Astronomy and Astrophysics,278111
+T12074,Membrane-based Ion Separation Techniques,Physical Sciences,Chemical Engineering,Filtration and Separation,26612
+T13736,Steroid Chemistry and Biochemistry,Physical Sciences,Chemistry,Organic Chemistry,46406
+T12034,Digital and Cyber Forensics,Physical Sciences,Computer Science,Information Systems,28063
+T10110,earthquake and tectonic studies,Physical Sciences,Earth and Planetary Sciences,Geophysics,299010
+T13094,Mining and Gasification Technologies,Physical Sciences,Energy,Fuel Technology,19524
+T13584,Coal Combustion and Slurry Processing,Physical Sciences,Engineering,Mechanical Engineering,21510
+T12213,Marine Ecology and Invasive Species,Physical Sciences,Environmental Science,Global and Planetary Change,29805
+T11272,Nanowire Synthesis and Applications,Physical Sciences,Materials Science,"Electronic, Optical and Magnetic Materials",27915
+T10588,Mathematical Dynamics and Fractals,Physical Sciences,Mathematics,Mathematical Physics,131257
+T12612,Strong Light-Matter Interactions,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",21673
+T14479,Freezing and Crystallization Processes,Physical Sciences,Chemical Engineering,Filtration and Separation,10585
+T10956,Fullerene Chemistry and Applications,Physical Sciences,Chemistry,Organic Chemistry,46193
+T11902,Intelligent Tutoring Systems and Adaptive Learning,Physical Sciences,Computer Science,Artificial Intelligence,56678
+T13443,Mineralogy and Gemology Studies,Physical Sciences,Earth and Planetary Sciences,Geochemistry and Petrology,369516
+T10892,Drilling and Well Engineering,Physical Sciences,Energy,Fuel Technology,116928
+T13226,Appreciative Inquiry and Organizational Change,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,8763
+T11912,Outsourcing and Supply Chain Management,Social Sciences,"Business, Management and Accounting",Management Information Systems,64117
+T13138,Legal and Constitutional Studies,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,90332
+T11729,Product Development and Customization,Social Sciences,"Business, Management and Accounting",Management of Technology and Innovation,52442
+T13309,Reliability and Agreement in Measurement,Social Sciences,Decision Sciences,"Statistics, Probability and Uncertainty",12547
+T13630,Agriculture Market Analysis Ukraine,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,24484
+T12734,Information Systems and Technology Applications,Social Sciences,"Business, Management and Accounting",Management Information Systems,58190
+T11443,Advanced Statistical Process Monitoring,Social Sciences,Decision Sciences,"Statistics, Probability and Uncertainty",51334
+T13007,Economic Sanctions and International Relations,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,26829
+T12905,Management Systems and Quality Improvement,Social Sciences,"Business, Management and Accounting",Strategy and Management,73068
+T14222,Knowledge Management and Technology,Social Sciences,Decision Sciences,Information Systems and Management,15366
+T12708,Economic and Financial Impacts of Cancer,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,16428
+T12553,Psychedelics and Drug Studies,Social Sciences,Psychology,Clinical Psychology,25752
+T14356,Organizational Leadership and Management Strategies,Social Sciences,"Business, Management and Accounting",Strategy and Management,14683
+T13886,Operations Management Techniques,Social Sciences,Decision Sciences,Management Science and Operations Research,6014
+T10007,Monetary Policy and Economic Impact,Social Sciences,"Economics, Econometrics and Finance","General Economics, Econometrics and Finance",445031
+T10565,"Psychopathy, Forensic Psychiatry, Sexual Offending",Social Sciences,Psychology,Clinical Psychology,95417
+T13963,Organizational Management and Leadership,Social Sciences,"Business, Management and Accounting",Management of Technology and Innovation,15049
+T12101,Advanced Bandit Algorithms Research,Social Sciences,Decision Sciences,Management Science and Operations Research,16844
+T14143,Economic and Technological Innovation,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,9094
+T11265,Aging and Gerontology Research,Social Sciences,Psychology,Developmental and Educational Psychology,71133
+T11769,Copyright and Intellectual Property,Social Sciences,"Business, Management and Accounting",Marketing,26926
+T14280,Big Data Technologies and Applications,Social Sciences,Decision Sciences,Information Systems and Management,22838
+T11496,Credit Risk and Financial Regulations,Social Sciences,"Economics, Econometrics and Finance",Finance,58153
+T13521,Psychosocial Factors Impacting Youth,Social Sciences,Psychology,Developmental and Educational Psychology,27080
+T10880,Environmental Sustainability in Business,Social Sciences,"Business, Management and Accounting",Marketing,131672
+T10395,Construction Project Management and Performance,Social Sciences,Decision Sciences,Management Science and Operations Research,264818
+T11270,Complex Systems and Time Series Analysis,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,37240
+T12488,Mental Health via Writing,Social Sciences,Psychology,Social Psychology,18400
+T14021,Medieval European Literature and History,Social Sciences,Arts and Humanities,Language and Linguistics,54016
+T11891,Big Data and Business Intelligence,Social Sciences,"Business, Management and Accounting",Management Information Systems,71364
+T12709,Optimization and Mathematical Programming,Social Sciences,Decision Sciences,Management Science and Operations Research,45838
+T11770,Fiscal Policy and Economic Growth,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,42480
+T13701,Psycholinguistics and Behavioral Studies,Social Sciences,Psychology,Applied Psychology,487
+T13666,Postmodernism in Literature and Education,Social Sciences,Arts and Humanities,Literature and Literary Theory,10447
+T13611,"Education, Management, Technology, Human Resources",Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,14491
+T14121,Business Logistics and Inventory Control,Social Sciences,Decision Sciences,Management Science and Operations Research,53709
+T14294,Impulse Buying and Technology Impacts,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,11862
+T11577,Cognitive Abilities and Testing,Social Sciences,Psychology,Experimental and Cognitive Psychology,61354
+T12324,History of Medicine Studies,Social Sciences,Arts and Humanities,History,164167
+T12751,Leadership and Management in Organizations,Social Sciences,"Business, Management and Accounting",Strategy and Management,178044
+T11182,Auction Theory and Applications,Social Sciences,Decision Sciences,Management Science and Operations Research,36024
+T14419,Banking Systems and Strategies,Social Sciences,"Economics, Econometrics and Finance",Finance,58122
+T14301,Educational methodologies and cognitive development,Social Sciences,Psychology,Developmental and Educational Psychology,38804
+T14380,Libraries and Information Services,Social Sciences,Arts and Humanities,Museology,93604
+T13449,Organizational Management and Change,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,16270
+T10206,Meta-analysis and systematic reviews,Social Sciences,Decision Sciences,"Statistics, Probability and Uncertainty",85437
+T10391,Healthcare Policy and Management,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,242542
+T14265,Social and Behavioral Studies,Social Sciences,Psychology,Social Psychology,2444
+T12912,"Shakespeare, Adaptation, and Literary Criticism",Social Sciences,Arts and Humanities,Literature and Literary Theory,157586
+T12885,Digital Innovation in Industries,Social Sciences,"Business, Management and Accounting",Management of Technology and Innovation,49676
+T11031,Game Theory and Applications,Social Sciences,Decision Sciences,Management Science and Operations Research,69146
+T13547,Economic and Industrial Development,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,167988
+T13447,Educational and Psychological Assessments,Social Sciences,Psychology,Developmental and Educational Psychology,13253
+T11717,Postcolonial and Cultural Literary Studies,Social Sciences,Arts and Humanities,Literature and Literary Theory,135073
+T13911,"Employment, Labor, and Gender Studies",Social Sciences,"Business, Management and Accounting",Industrial relations,150824
+T10068,Technology Adoption and User Behaviour,Social Sciences,Decision Sciences,Information Systems and Management,158454
+T10517,"Financial Literacy, Pension, Retirement Analysis",Social Sciences,"Economics, Econometrics and Finance",Finance,173508
+T10242,Posttraumatic Stress Disorder Research,Social Sciences,Psychology,Clinical Psychology,118869
+T14084,Methodology and Impact of Social Science Research,Social Sciences,Social Sciences,Sociology and Political Science,427
+T13264,Walter Benjamin Studies Compilation,Social Sciences,Arts and Humanities,Philosophy,16225
+T11058,Ethics in Business and Education,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,102961
+T12401,Scheduling and Timetabling Solutions,Social Sciences,Decision Sciences,Management Science and Operations Research,21323
+T13411,Labor Market and Education,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,35846
+T13471,Cognitive Functions and Memory,Social Sciences,Psychology,Experimental and Cognitive Psychology,14527
+T13562,Cruise Tourism Development and Management,Social Sciences,Social Sciences,Transportation,10580
+T13704,French Literature and Poetry,Social Sciences,Arts and Humanities,Literature and Literary Theory,236166
+T13163,Organizational Learning and Leadership,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,41927
+T14262,Extenics and Innovation Methods,Social Sciences,Decision Sciences,Management Science and Operations Research,2154
+T11043,Merger and Competition Analysis,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,167487
+T13283,Mental Health Research Topics,Social Sciences,Psychology,Experimental and Cognitive Psychology,13045
+T10254,Innovations in Medical Education,Social Sciences,Social Sciences,Education,431153
+T11462,Museums and Cultural Heritage,Social Sciences,Arts and Humanities,Museology,225911
+T12651,Halal products and consumer behavior,Social Sciences,"Business, Management and Accounting",Marketing,34184
+T10315,Decision-Making and Behavioral Economics,Social Sciences,Decision Sciences,General Decision Sciences,169298
+T12394,Insurance and Financial Risk Management,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,183507
+T11994,Human Resource Development and Performance Evaluation,Social Sciences,Psychology,Applied Psychology,94025
+T11755,Transboundary Water Resource Management,Social Sciences,Social Sciences,Sociology and Political Science,38045
+T12144,"Colonialism, slavery, and trade",Social Sciences,Arts and Humanities,History,132896
+T12594,Collaboration in agile enterprises,Social Sciences,"Business, Management and Accounting",Management of Technology and Innovation,18217
+T10050,Multi-Criteria Decision Making,Social Sciences,Decision Sciences,Management Science and Operations Research,180931
+T11903,Private Equity and Venture Capital,Social Sciences,"Economics, Econometrics and Finance",Finance,66116
+T14104,Developmental and Educational Neuropsychology,Social Sciences,Psychology,Neuropsychology and Physiological Psychology,42979
+T12090,Language and cultural evolution,Social Sciences,Social Sciences,Cultural Studies,25101
+T12909,French Historical and Cultural Studies,Social Sciences,Arts and Humanities,History,212950
+T14309,Employee Performance and Management,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,315617
+T14260,Impact of AI and Big Data on Business and Society,Social Sciences,Decision Sciences,Management Science and Operations Research,20778
+T11257,Taxation and Compliance Studies,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,120952
+T10970,Team Dynamics and Performance,Social Sciences,Psychology,Social Psychology,93481
+T13501,Legal Issues in Turkey,Social Sciences,Social Sciences,Law,17054
+T13059,"Religion, Ecology, and Ethics",Social Sciences,Arts and Humanities,Religious studies,43689
+T12128,AI in Service Interactions,Social Sciences,"Business, Management and Accounting",Marketing,41067
+T11986,Scientific Computing and Data Management,Social Sciences,Decision Sciences,Information Systems and Management,62814
+T13146,Sustainable Finance and Green Bonds,Social Sciences,"Economics, Econometrics and Finance",Finance,54966
+T11904,Spatial Cognition and Navigation,Social Sciences,Psychology,Experimental and Cognitive Psychology,36244
+T13044,Biofield Effects and Biophysics,Health Sciences,Medicine,Complementary and alternative medicine,26347
+T11259,Agriculture Sustainability and Environmental Impact,Health Sciences,Nursing,Nutrition and Dietetics,40735
+T10737,Health Literacy and Information Accessibility,Health Sciences,Health Professions,General Health Professions,79411
+T10984,Sinusitis and nasal conditions,Health Sciences,Medicine,Otorhinolaryngology,75001
+T10858,Clinical Nutrition and Gastroenterology,Health Sciences,Nursing,Nutrition and Dietetics,132862
+T10114,"Balance, Gait, and Falls Prevention",Health Sciences,Health Professions,"Physical Therapy, Sports Therapy and Rehabilitation",141164
+T14344,Pathogenesis and Treatment of Hiccups,Health Sciences,Medicine,Physiology (medical),2425
+T11816,Nursing Roles and Practices,Health Sciences,Health Professions,General Health Professions,81208
+T12914,Infectious Disease Case Reports and Treatments,Health Sciences,Medicine,Infectious Diseases,2565
+T11744,Health Sciences Research and Education,Health Sciences,Health Professions,General Health Professions,73639
+T12068,Neonatal Health and Biochemistry,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",42837
+T14400,Medical Coding and Health Information,Health Sciences,Health Professions,Health Information Management,63104
+T11064,Antiplatelet Therapy and Cardiovascular Diseases,Health Sciences,Medicine,Cardiology and Cardiovascular Medicine,61967
+T10629,Health Policy Implementation Science,Health Sciences,Health Professions,General Health Professions,57859
+T12264,Tissue Engineering and Regenerative Medicine,Health Sciences,Medicine,Surgery,64725
+T13099,"Health, Medicine and Society",Health Sciences,Health Professions,General Health Professions,48363
+T13363,Soft tissue tumors and treatment,Health Sciences,Medicine,Pathology and Forensic Medicine,19383
+T10350,Electronic Health Records Systems,Health Sciences,Health Professions,Health Information Management,180586
+T11306,Nonmelanoma Skin Cancer Studies,Health Sciences,Medicine,Dermatology,62120
+T12712,Myofascial pain diagnosis and treatment,Health Sciences,Health Professions,"Physical Therapy, Sports Therapy and Rehabilitation",25038
+T10041,COVID-19 Clinical Research Studies,Health Sciences,Medicine,Infectious Diseases,133217
+T14090,Health and Conflict Studies,Health Sciences,Health Professions,General Health Professions,24329
+T10786,Maternal Mental Health During Pregnancy and Postpartum,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",94135
+T13189,Physical Education and Training Studies,Health Sciences,Health Professions,"Physical Therapy, Sports Therapy and Rehabilitation",163455
+T12096,Ectopic Pregnancy Diagnosis and Management,Health Sciences,Medicine,Obstetrics and Gynecology,36125
+T11639,Mental Health and Patient Involvement,Health Sciences,Health Professions,General Health Professions,38935
+T11658,Esophageal and GI Pathology,Health Sciences,Medicine,Surgery,65741
+T14358,Healthcare Quality and Satisfaction,Health Sciences,Health Professions,General Health Professions,31508
+T14384,Ophthalmology and Visual Health Research,Health Sciences,Medicine,Ophthalmology,38941
+T13986,Medical Practices and Rehabilitation,Health Sciences,Health Professions,"Physical Therapy, Sports Therapy and Rehabilitation",114054
+T10755,HER2/EGFR in Cancer Research,Health Sciences,Medicine,Oncology,55027
+T11537,Ethics in medical practice,Health Sciences,Health Professions,General Health Professions,29493
+T11037,Fungal Infections and Studies,Health Sciences,Medicine,Infectious Diseases,81181
+T12207,Assistive Technology in Communication and Mobility,Health Sciences,Health Professions,Occupational Therapy,104616
+T11636,Artificial Intelligence in Healthcare and Education,Health Sciences,Medicine,Health Informatics,115669
+T10795,Healthcare professionals’ stress and burnout,Health Sciences,Health Professions,General Health Professions,57990
+T10510,Stroke Rehabilitation and Recovery,Health Sciences,Medicine,Rehabilitation,134136
+T13224,Sports and Physical Education Research,Health Sciences,Health Professions,"Physical Therapy, Sports Therapy and Rehabilitation",19799
+T10436,Anesthesia and Sedative Agents,Health Sciences,Medicine,Anesthesiology and Pain Medicine,220760
+T13970,Pharmacy and Medical Practices,Health Sciences,Health Professions,Pharmacy,211227
+T11894,Radiology practices and education,Health Sciences,Medicine,"Radiology, Nuclear Medicine and Imaging",91496
+T10453,Maternal and Perinatal Health Interventions,Health Sciences,Medicine,Obstetrics and Gynecology,222221
+T11768,Music Therapy and Health,Health Sciences,Medicine,Complementary and alternative medicine,65824
+T11679,Craniofacial Disorders and Treatments,Health Sciences,Medicine,Surgery,36265
+T13543,Oropharyngeal Anatomy and Pathologies,Health Sciences,Medicine,Otorhinolaryngology,11626
+T11260,Tracheal and airway disorders,Health Sciences,Medicine,Pulmonary and Respiratory Medicine,77046
+T10200,Rheumatoid Arthritis Research and Therapies,Health Sciences,Medicine,Rheumatology,187451
+T12301,Facial Nerve Paralysis Treatment and Research,Health Sciences,Medicine,Clinical Neurology,26853
+T12860,Family and Patient Care in Intensive Care Units,Health Sciences,Medicine,Critical Care and Intensive Care Medicine,29201
+T10600,Reproductive Health and Contraception,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",235714
+T11885,MRI in cancer diagnosis,Health Sciences,Medicine,"Radiology, Nuclear Medicine and Imaging",35318
+T10373,Renal Transplantation Outcomes and Treatments,Health Sciences,Medicine,Transplantation,125216
+T12960,Heterotopic Ossification and Related Conditions,Health Sciences,Medicine,Rheumatology,10764
+T11377,Retinal and Macular Surgery,Health Sciences,Medicine,Ophthalmology,58506
+T13919,Medicinal plant effects and applications,Health Sciences,Medicine,Complementary and alternative medicine,4259
+T13792,Morinda citrifolia extract uses,Health Sciences,Medicine,Complementary and alternative medicine,3341
+T11811,Cutaneous lymphoproliferative disorders research,Health Sciences,Medicine,Dermatology,28217
+T13248,Healthcare Technology and Patient Monitoring,Health Sciences,Medicine,Health Informatics,18276
+T10976,Viral gastroenteritis research and epidemiology,Health Sciences,Medicine,Infectious Diseases,57244
+T10336,Cancer Cells and Metastasis,Health Sciences,Medicine,Oncology,80645
+T10209,Global Maternal and Child Health,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",90369
+T11092,Spondyloarthritis Studies and Treatments,Health Sciences,Medicine,Rheumatology,62588
+T11364,Cholangiocarcinoma and Gallbladder Cancer Studies,Health Sciences,Medicine,Surgery,63197
+T10378,Advanced MRI Techniques and Applications,Health Sciences,Medicine,"Radiology, Nuclear Medicine and Imaging",158614
+T11116,"Trauma, Hemostasis, Coagulopathy, Resuscitation",Health Sciences,Medicine,Critical Care and Intensive Care Medicine,41964
+T10498,Migraine and Headache Studies,Health Sciences,Medicine,Clinical Neurology,112914
+T14093,Global Health and Epidemiology,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",17679
+T14275,Historical Medical Research and Treatments,Health Sciences,Medicine,Pharmacology (medical),30594
+T12279,Body Composition Measurement Techniques,Health Sciences,Medicine,Physiology (medical),42721
+T11824,Injury Epidemiology and Prevention,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",41399
+T10823,Research on Leishmaniasis Studies,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",83800
+T11839,Hormonal Regulation and Hypertension,Health Sciences,Medicine,"Endocrinology, Diabetes and Metabolism",36218
+T11732,Assisted Reproductive Technology and Twin Pregnancy,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",48245
+T11026,Occupational and environmental lung diseases,Health Sciences,Medicine,Pulmonary and Respiratory Medicine,78016
+T11271,Myasthenia Gravis and Thymoma,Health Sciences,Medicine,Clinical Neurology,54034
+T10340,Hepatitis B Virus Studies,Health Sciences,Medicine,Epidemiology,152187
+T10866,Nutritional Studies and Diet,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",82263
+T12845,Methemoglobinemia and Tumor Lysis Syndrome,Health Sciences,Medicine,Hematology,10684
+T11172,Dermatologic Treatments and Research,Health Sciences,Medicine,Dermatology,56223
+T10830,Airway Management and Intubation Techniques,Health Sciences,Medicine,Anesthesiology and Pain Medicine,89593
+T12328,Autoimmune and Inflammatory Disorders,Health Sciences,Medicine,Dermatology,21962
+T11892,Kawasaki Disease and Coronary Complications,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",23225
+T11282,Fibromyalgia and Chronic Fatigue Syndrome Research,Health Sciences,Medicine,Psychiatry and Mental health,39519
+T12994,Infrared Thermography in Medicine,Health Sciences,Medicine,"Radiology, Nuclear Medicine and Imaging",19067
+T11060,Infant Development and Preterm Care,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",88703
+T11586,Congenital Diaphragmatic Hernia Studies,Health Sciences,Medicine,Surgery,27693
+T10277,Vitamin D Research Studies,Health Sciences,Medicine,"Endocrinology, Diabetes and Metabolism",100237
+T11095,Emergency and Acute Care Studies,Health Sciences,Medicine,Emergency Medicine,84113
+T10163,Metal complexes synthesis and properties,Health Sciences,Medicine,Oncology,74282
+T11551,Infective Endocarditis Diagnosis and Management,Health Sciences,Medicine,Cardiology and Cardiovascular Medicine,57824
+T11987,COVID-19 Impact on Reproduction,Health Sciences,Medicine,Obstetrics and Gynecology,15840
+T11274,Botulinum Toxin and Related Neurological Disorders,Health Sciences,Medicine,Clinical Neurology,42564
+T10309,Acute Myeloid Leukemia Research,Health Sciences,Medicine,Hematology,147504
+T11030,Scoliosis diagnosis and treatment,Health Sciences,Medicine,Surgery,69697
+T13110,Colorectal and Anal Carcinomas,Health Sciences,Medicine,Surgery,10881
+T11538,Ophthalmology and Eye Disorders,Health Sciences,Medicine,Ophthalmology,71339
+T11033,Contact Dermatitis and Allergies,Health Sciences,Medicine,Dermatology,82940
+T12598,Cardiac Structural Anomalies and Repair,Health Sciences,Medicine,Surgery,18449
+T11962,Cardiac Fibrosis and Remodeling,Health Sciences,Medicine,Cardiology and Cardiovascular Medicine,49631
+T12298,Phytochemicals and Medicinal Plants,Health Sciences,Medicine,Complementary and alternative medicine,19757
+T10685,Viral-associated cancers and disorders,Health Sciences,Medicine,Oncology,77661
+T11264,Coffee research and impacts,Health Sciences,Medicine,Pharmacology (medical),46520
+T10673,Gestational Diabetes Research and Management,Health Sciences,Medicine,Obstetrics and Gynecology,72440
+T11174,Pediatric Urology and Nephrology Studies,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",67444
+T14512,Technology and Human Factors in Education and Health,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",23371
+T12869,Occupational Health and Burnout,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",86244
+T11258,Breast Implant and Reconstruction,Health Sciences,Medicine,Surgery,54643
+T12138,Occupational Health and Performance,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",32777
+T11968,High Altitude and Hypoxia,Health Sciences,Medicine,Physiology (medical),45882
+T13878,Case Reports on Hematomas,Health Sciences,Medicine,Surgery,14615
+T13467,Drug-Induced Ocular Toxicity,Health Sciences,Medicine,Ophthalmology,24333
+T10671,Gastroesophageal reflux and treatments,Health Sciences,Medicine,Gastroenterology,95054
+T12689,Silymarin and Mushroom Poisoning,Health Sciences,Medicine,Hepatology,10281
+T12552,Fetal and Pediatric Neurological Disorders,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",34191
+T10420,Intracranial Aneurysms: Treatment and Complications,Health Sciences,Medicine,Clinical Neurology,94547
+T10218,Sepsis Diagnosis and Treatment,Health Sciences,Medicine,Critical Care and Intensive Care Medicine,150401
+T10549,Neonatal Respiratory Health Research,Health Sciences,Medicine,Pulmonary and Respiratory Medicine,86883
+T10746,Platelet Disorders and Treatments,Health Sciences,Medicine,Hematology,120546
+T14354,Emergency Medicine Education and Research,Health Sciences,Medicine,Emergency Medicine,25161
+T14486,"Cardiovascular, Neuropeptides, and Oxidative Stress Research",Health Sciences,Medicine,Cardiology and Cardiovascular Medicine,11649
+T10307,Head and Neck Cancer Studies,Health Sciences,Medicine,Otorhinolaryngology,187707
+T11917,"Coagulation, Bradykinin, Polyphosphates, and Angioedema",Health Sciences,Medicine,Hematology,29928
+T11899,"Brucella: diagnosis, epidemiology, treatment",Health Sciences,Medicine,Infectious Diseases,41325
+T12400,Neurogenetic and Muscular Disorders Research,Health Sciences,Medicine,Genetics (clinical),17174
+T12830,Pectus Deformity Diagnosis and Treatment,Health Sciences,Medicine,Surgery,12964
+T11207,Alcohol Consumption and Health Effects,Health Sciences,Medicine,Pathology and Forensic Medicine,66343
+T12962,Nephrotoxicity and Medicinal Plants,Health Sciences,Medicine,Nephrology,5335
+T10073,Hepatocellular Carcinoma Treatment and Prognosis,Health Sciences,Medicine,Hepatology,187819
+T10560,Diabetes Management and Research,Health Sciences,Medicine,"Endocrinology, Diabetes and Metabolism",155351
+T14015,Otitis Media and Relapsing Polychondritis,Health Sciences,Medicine,Rheumatology,3123
+T13648,Cerebrovascular and genetic disorders,Health Sciences,Medicine,Clinical Neurology,11704
+T14326,Ear and Head Tumors,Health Sciences,Medicine,Oncology,12825
+T10552,Colorectal Cancer Screening and Detection,Health Sciences,Medicine,Oncology,112102
+T13921,Biological Stains and Phytochemicals,Health Sciences,Medicine,Pathology and Forensic Medicine,13764
+T12183,Teratomas and Epidermoid Cysts,Health Sciences,Medicine,Surgery,34851
+T10771,Wound Healing and Treatments,Health Sciences,Medicine,Surgery,134168
+T13751,Diverse Approaches in Healthcare and Education Studies,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",1282
+T10027,"Diabetes, Cardiovascular Risks, and Lipoproteins",Health Sciences,Medicine,"Endocrinology, Diabetes and Metabolism",119068
+T13861,Health and Lifestyle Studies,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",42732
+T12599,Retinal and Optic Conditions,Health Sciences,Medicine,Ophthalmology,12073
+T10897,Antibiotic Use and Resistance,Health Sciences,Medicine,Infectious Diseases,101622
+T12655,Female Genital Mutilation/Cutting Issues,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",12584
+T10522,Medical Imaging Techniques and Applications,Health Sciences,Medicine,"Radiology, Nuclear Medicine and Imaging",130925
+T11402,Vascular Malformations Diagnosis and Treatment,Health Sciences,Medicine,Clinical Neurology,42771
+T12900,Organ and Tissue Transplantation Research,Health Sciences,Medicine,Transplantation,16067
+T14495,Public Health and Nutrition,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",81241
+T14396,Healthcare Regulation,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",79711
+T11861,Thermal Regulation in Medicine,Health Sciences,Medicine,Critical Care and Intensive Care Medicine,46606
+T10821,Cardiovascular Function and Risk Factors,Health Sciences,Medicine,Cardiology and Cardiovascular Medicine,107530
+T12833,Bartonella species infections research,Health Sciences,Medicine,Infectious Diseases,9828
+T10009,Dementia and Cognitive Impairment Research,Health Sciences,Medicine,Psychiatry and Mental health,339475
+T11585,Exercise and Physiological Responses,Health Sciences,Medicine,Physiology (medical),47616
+T12523,Nasolacrimal Duct Obstruction Treatments,Health Sciences,Medicine,Ophthalmology,17284
+T10124,Prostate Cancer Diagnosis and Treatment,Health Sciences,Medicine,Urology,161605
+T13946,Musculoskeletal Disorders and Rehabilitation,Health Sciences,Medicine,Rehabilitation,21727
+T11812,Nasal Surgery and Airway Studies,Health Sciences,Medicine,Surgery,50353
+T11473,Appendicitis Diagnosis and Management,Health Sciences,Medicine,Emergency Medicine,54833
+T11153,Streptococcal Infections and Treatments,Health Sciences,Medicine,Infectious Diseases,91027
+T10280,Shoulder Injury and Treatment,Health Sciences,Medicine,Surgery,130329
+T11156,Reproductive Health and Technologies,Health Sciences,Medicine,Reproductive Medicine,89632
+T13953,Digital Imaging in Medicine,Health Sciences,Medicine,"Radiology, Nuclear Medicine and Imaging",6139
+T10401,Diabetes Treatment and Management,Health Sciences,Medicine,"Endocrinology, Diabetes and Metabolism",126904
+T12494,Alcoholism and Thiamine Deficiency,Health Sciences,Medicine,Clinical Neurology,33072
+T10335,Colorectal Cancer Surgical Treatments,Health Sciences,Medicine,Oncology,131570
+T10606,Kidney Stones and Urolithiasis Treatments,Health Sciences,Medicine,Urology,126302
+T10625,Herpesvirus Infections and Treatments,Health Sciences,Medicine,Infectious Diseases,94883
+T12426,Lymphatic Disorders and Treatments,Health Sciences,Medicine,Surgery,18808
+T10837,Dermatology and Skin Diseases,Health Sciences,Medicine,Dermatology,150059
+T13313,Dupuytren's Contracture and Treatments,Health Sciences,Medicine,Rheumatology,7836
+T12103,Cancer Risks and Factors,Health Sciences,Medicine,Oncology,27670
+T13365,Medical and Biological Ozone Research,Health Sciences,Medicine,Pharmacology (medical),8708
+T10990,Infection Control and Ventilation,Health Sciences,Medicine,Pulmonary and Respiratory Medicine,30986
+T11531,Healthcare Systems and Reforms,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",133287
+T13206,Neonatal skin health care,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",9729
+T12866,Urologic and reproductive health conditions,Health Sciences,Medicine,Urology,16094
+T12196,Community Health and Development,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",51187
+T12272,Cardiovascular Conditions and Treatments,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",15746
+T10582,Ethics in Clinical Research,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",97093
+T11184,Neonatal and fetal brain pathology,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",61039
+T11083,Cardiac Health and Mental Health,Health Sciences,Medicine,Cardiology and Cardiovascular Medicine,70021
+T13091,Human Health and Disease,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",40694
+T11651,Inhalation and Respiratory Drug Delivery,Health Sciences,Medicine,Pulmonary and Respiratory Medicine,37782
+T10134,Inflammatory Bowel Disease,Health Sciences,Medicine,Gastroenterology,220317
+T11097,Cerebral Palsy and Movement Disorders,Health Sciences,Medicine,Rehabilitation,66571
+T14437,Ethics and Legal Issues in Pediatric Healthcare,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",24664
+T10043,Substance Abuse Treatment and Outcomes,Health Sciences,Medicine,Epidemiology,333651
+T10337,Liver Disease and Transplantation,Health Sciences,Medicine,Hepatology,162617
+T11731,Global Health and Surgery,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",21283
+T13385,Infectious Diseases and Mycology,Health Sciences,Medicine,Infectious Diseases,17083
+T10157,Sports Performance and Training,Health Sciences,Medicine,Orthopedics and Sports Medicine,246569
+T12992,Metastasis and carcinoma case studies,Health Sciences,Medicine,Pulmonary and Respiratory Medicine,42758
+T10167,Influenza Virus Research Studies,Health Sciences,Medicine,Epidemiology,171701
+T12278,Vascular Tumors and Angiosarcomas,Health Sciences,Medicine,Oncology,18803
+T10105,Osteoarthritis Treatment and Mechanisms,Health Sciences,Medicine,Rheumatology,155758
+T12150,Intestinal Malrotation and Obstruction Disorders,Health Sciences,Medicine,Surgery,30289
+T12747,Moyamoya disease diagnosis and treatment,Health Sciences,Medicine,Clinical Neurology,10380
+T10172,Cardiac Valve Diseases and Treatments,Health Sciences,Medicine,Cardiology and Cardiovascular Medicine,199100
+T11227,Diabetic Foot Ulcer Assessment and Management,Health Sciences,Medicine,"Endocrinology, Diabetes and Metabolism",57374
+T10570,Drug Transport and Resistance Mechanisms,Health Sciences,Medicine,Oncology,84522
+T13289,Infant Health and Development,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",17696
+T11633,Prenatal Substance Exposure Effects,Health Sciences,Medicine,"Pediatrics, Perinatology and Child Health",42460
+T11163,Organ Donation and Transplantation,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",76034
+T10526,HIV/AIDS drug development and treatment,Health Sciences,Medicine,Infectious Diseases,72233
+T13505,Apelin-related biomedical research,Health Sciences,Medicine,Pharmacology (medical),3690
+T13374,Hematological disorders and diagnostics,Health Sciences,Medicine,Hematology,36703
+T13201,Infectious Encephalopathies and Encephalitis,Health Sciences,Medicine,Infectious Diseases,32359
+T12379,Cancer Diagnosis and Treatment,Health Sciences,Medicine,Oncology,20314
+T12209,Bone and Joint Diseases,Health Sciences,Medicine,Orthopedics and Sports Medicine,26474
+T11355,Inflammatory Biomarkers in Disease Prognosis,Health Sciences,Medicine,Oncology,37450
+T11361,Digital Radiography and Breast Imaging,Health Sciences,Medicine,"Radiology, Nuclear Medicine and Imaging",48780
+T11139,"Gout, Hyperuricemia, Uric Acid",Health Sciences,Medicine,Nephrology,64860
+T10583,Cancer-related Molecular Pathways,Health Sciences,Medicine,Oncology,75336
+T11951,Trauma Management and Diagnosis,Health Sciences,Medicine,Surgery,46922
+T12433,Skin Diseases and Diabetes,Health Sciences,Medicine,Dermatology,21497
+T11999,Empathy and Medical Education,Health Sciences,Medicine,Psychiatry and Mental health,36026
+T11000,Infection Control in Healthcare,Health Sciences,Medicine,Infectious Diseases,148301
+T10449,Renal cell carcinoma treatment,Health Sciences,Medicine,Oncology,115624
+T13123,Advances in Oncology and Radiotherapy,Health Sciences,Medicine,"Radiology, Nuclear Medicine and Imaging",20042
+T10227,Acute Ischemic Stroke Management,Health Sciences,Medicine,Clinical Neurology,205184
+T11620,Medication Adherence and Compliance,Health Sciences,Medicine,Family Practice,65898
+T14199,Historical and Scientific Studies,Health Sciences,Medicine,Pathology and Forensic Medicine,17962
+T10890,Trypanosoma species research and implications,Health Sciences,Medicine,Epidemiology,85495
+T12735,Blood donation and transfusion practices,Health Sciences,Medicine,Hematology,36629
+T11011,Frailty in Older Adults,Health Sciences,Medicine,Geriatrics and Gerontology,53759
+T11117,Drug-Induced Adverse Reactions,Health Sciences,Medicine,Pharmacology (medical),97408
+T12168,Health and Medical Research Impacts,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",71842
+T13738,Congenital Ear and Nasal Anomalies,Health Sciences,Medicine,Genetics (clinical),10612
+T10150,Antifungal resistance and susceptibility,Health Sciences,Medicine,Infectious Diseases,152241
+T14186,Healthcare Systems and Practices,Health Sciences,Medicine,"Public Health, Environmental and Occupational Health",71679
+T11590,Primary Care and Health Outcomes,Health Sciences,Medicine,Family Practice,75298
+T11581,Viral Infections and Outbreaks Research,Health Sciences,Medicine,Infectious Diseases,22291
+T10231,Pancreatic and Hepatic Oncology Research,Health Sciences,Medicine,Oncology,162690
+T10158,Cancer Immunotherapy and Biomarkers,Health Sciences,Medicine,Oncology,174484
+T10997,Ocular Surface and Contact Lens,Health Sciences,Medicine,Ophthalmology,74016
+T11815,Urological Disorders and Treatments,Health Sciences,Medicine,Urology,82979
+T10855,Amyotrophic Lateral Sclerosis Research,Health Sciences,Medicine,Clinical Neurology,55639
+T11977,Technology Use by Older Adults,Health Sciences,Medicine,Geriatrics and Gerontology,58875
+T12167,Bacterial Identification and Susceptibility Testing,Health Sciences,Medicine,Microbiology (medical),67458
+T10272,Mental Health Treatment and Access,Health Sciences,Medicine,Psychiatry and Mental health,114696
+T13966,Neurological and metabolic disorders,Health Sciences,Medicine,Clinical Neurology,17242
+T10452,Iron Metabolism and Disorders,Health Sciences,Medicine,Hematology,125757
+T12411,Shoulder and Clavicle Injuries,Health Sciences,Medicine,Orthopedics and Sports Medicine,18044
+T13381,Heart rate and cardiovascular health,Health Sciences,Medicine,Cardiology and Cardiovascular Medicine,16399
+T11080,Surgical site infection prevention,Health Sciences,Medicine,Surgery,62241
+T13846,Mangiferin and Mango Extracts,Health Sciences,Medicine,Complementary and alternative medicine,4112
+T12334,Lung Cancer Research Studies,Health Sciences,Medicine,Oncology,52704
+T13130,Biological and pharmacological studies of plants,Health Sciences,Medicine,Pharmacology (medical),4903
+T12499,"Diphtheria, Corynebacterium, and Tetanus",Health Sciences,Medicine,Infectious Diseases,48992
+T11109,Thermoregulation and physiological responses,Health Sciences,Medicine,Physiology (medical),67431
+T12246,Chronic Disease Management Strategies,Health Sciences,Medicine,Epidemiology,26548
+T11880,Forest ecology and management,Life Sciences,Agricultural and Biological Sciences,Forestry,121809
+T12996,Bacterial Cancer Therapy,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Biotechnology,9311
+T14165,Inflammation biomarkers and pathways,Life Sciences,Immunology and Microbiology,Immunology,3923
+T12621,Hemispheric Asymmetry in Neuroscience,Life Sciences,Neuroscience,Cognitive Neuroscience,40280
+T11465,Drug-Induced Hepatotoxicity and Protection,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,89169
+T13740,Soil Science and Environmental Management,Life Sciences,Agricultural and Biological Sciences,Soil Science,10712
+T10492,Microtubule and mitosis dynamics,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cell Biology,91722
+T13254,Macrophage Migration Inhibitory Factor,Life Sciences,Immunology and Microbiology,Immunology,5621
+T13397,Hallucinations in medical conditions,Life Sciences,Neuroscience,Cognitive Neuroscience,9919
+T12756,Plant Toxicity and Pharmacological Properties,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Toxicology,19431
+T14242,"Nutrition, Health, and Society Studies",Life Sciences,Agricultural and Biological Sciences,Food Science,24082
+T10885,Gene expression and cancer classification,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,56670
+T10469,Psoriasis: Treatment and Pathogenesis,Life Sciences,Immunology and Microbiology,Immunology,85681
+T10086,Alzheimer's disease research and treatments,Life Sciences,Neuroscience,Cellular and Molecular Neuroscience,188305
+T14360,Psidium guajava Extracts and Applications,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,5358
+T12385,Food Quality and Safety Studies,Life Sciences,Agricultural and Biological Sciences,Food Science,27599
+T13187,Diffusion and Search Dynamics,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,4698
+T11403,Invertebrate Immune Response Mechanisms,Life Sciences,Immunology and Microbiology,Immunology,27896
+T13796,Neuroprotection in Cerebral Ischemia,Life Sciences,Neuroscience,Neurology,24632
+T10375,Pharmacogenetics and Drug Metabolism,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,190361
+T11750,Phytoplasmas and Hemiptera pathogens,Life Sciences,Agricultural and Biological Sciences,Plant Science,28424
+T10887,Bioinformatics and Genomic Networks,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,61802
+T11767,Poxvirus research and outbreaks,Life Sciences,Immunology and Microbiology,Virology,47984
+T13446,"Antioxidants, Aging, Portulaca oleracea",Life Sciences,Neuroscience,Cellular and Molecular Neuroscience,2645
+T13639,Paraquat toxicity studies and treatments,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Toxicology,6174
+T14256,Wood Residue Utilization and Solid Biofuels,Life Sciences,Agricultural and Biological Sciences,Forestry,19329
+T11131,Proteoglycans and glycosaminoglycans research,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cell Biology,49391
+T11597,"Neutrophil, Myeloperoxidase and Oxidative Mechanisms",Life Sciences,Immunology and Microbiology,Immunology,40047
+T12035,Pain Management and Placebo Effect,Life Sciences,Neuroscience,Cognitive Neuroscience,31478
+T10211,Computational Drug Discovery Methods,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Drug Discovery,200861
+T10584,Reproductive Physiology in Livestock,Life Sciences,Agricultural and Biological Sciences,Animal Science and Zoology,168056
+T13656,"Science, Research, and Medicine",Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cancer Research,34076
+T11020,Immune Cell Function and Interaction,Life Sciences,Immunology and Microbiology,Immunology,48603
+T13481,Neurological diseases and metabolism,Life Sciences,Neuroscience,Neurology,6782
+T12817,Pharmacological Effects of Natural Compounds,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,7876
+T12583,Food Waste Reduction and Sustainability,Life Sciences,Agricultural and Biological Sciences,Food Science,23914
+T10422,Angiogenesis and VEGF in Cancer,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,82435
+T11016,Monoclonal and Polyclonal Antibodies Research,Life Sciences,Immunology and Microbiology,Immunology,115306
+T12236,Photoreceptor and optogenetics research,Life Sciences,Neuroscience,Cellular and Molecular Neuroscience,24690
+T13047,Pharmacological Receptor Mechanisms and Effects,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,5075
+T10141,Probiotics and Fermented Foods,Life Sciences,Agricultural and Biological Sciences,Food Science,191149
+T10621,Gene Regulatory Network Analysis,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,51519
+T14072,Immunotoxicology and immune responses,Life Sciences,Immunology and Microbiology,Immunology,39037
+T13258,Williams Syndrome Research,Life Sciences,Neuroscience,Developmental Neuroscience,4453
+T13775,Hydrogen's biological and therapeutic effects,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,3660
+T13688,Shallot Cultivation and Analysis,Life Sciences,Agricultural and Biological Sciences,Plant Science,5012
+T11027,Metabolism and Genetic Disorders,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Clinical Biochemistry,95126
+T12672,Phagocytosis and Immune Regulation,Life Sciences,Immunology and Microbiology,Immunology,15722
+T10042,Neural and Behavioral Psychology Studies,Life Sciences,Neuroscience,Cognitive Neuroscience,102460
+T13185,Phytochemistry and Bioactive Compounds,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Pharmacology,11887
+T12771,Plant pathogens and resistance mechanisms,Life Sciences,Agricultural and Biological Sciences,Plant Science,12217
+T10725,RNA Interference and Gene Delivery,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,79291
+T11154,Parasitic infections in humans and animals,Life Sciences,Immunology and Microbiology,Parasitology,90308
+T10334,"Hearing, Cochlea, Tinnitus, Genetics",Life Sciences,Neuroscience,Sensory Systems,144338
+T10875,Pesticide Exposure and Toxicity,Life Sciences,"Pharmacology, Toxicology and Pharmaceutics",Toxicology,90709
+T10385,Plant Diversity and Evolution,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",220414
+T12683,Studies on Chitinases and Chitosanases,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,11331
+T13350,Myxozoan Parasites in Aquatic Species,Life Sciences,Immunology and Microbiology,Parasitology,5961
+T11456,Neuroscience of respiration and sleep,Life Sciences,Neuroscience,Endocrine and Autonomic Systems,51406
+T12192,Polysaccharides Composition and Applications,Life Sciences,Agricultural and Biological Sciences,Food Science,76812
+T10407,Lipid Membrane Structure and Behavior,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,119816
+T12733,Vector-Borne Animal Diseases,Life Sciences,Immunology and Microbiology,Virology,13519
+T14394,Cognitive Science and Education Research,Life Sciences,Neuroscience,Cognitive Neuroscience,6766
+T11560,Animal Disease Management and Epidemiology,Life Sciences,Agricultural and Biological Sciences,Animal Science and Zoology,74286
+T13725,Pineapple and bromelain studies,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,5137
+T10695,Parasites and Host Interactions,Life Sciences,Immunology and Microbiology,Parasitology,117032
+T10077,Neuroscience and Neuropharmacology Research,Life Sciences,Neuroscience,Cellular and Molecular Neuroscience,239619
+T13214,Powdery Mildew Fungal Diseases,Life Sciences,Agricultural and Biological Sciences,Plant Science,20050
+T10015,Genomics and Phylogenetic Studies,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,259828
+T10815,Parasite Biology and Host Interactions,Life Sciences,Immunology and Microbiology,Parasitology,111786
+T12061,Axon Guidance and Neuronal Signaling,Life Sciences,Neuroscience,Cellular and Molecular Neuroscience,23646
+T10486,Salmonella and Campylobacter epidemiology,Life Sciences,Agricultural and Biological Sciences,Food Science,142956
+T11736,Histone Deacetylase Inhibitors Research,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,21062
+T12255,Biosimilars and Bioanalytical Methods,Life Sciences,Immunology and Microbiology,Immunology,19413
+T10914,Tactile and Sensory Interactions,Life Sciences,Neuroscience,Cognitive Neuroscience,62083
+T13899,Agricultural Systems and Practices,Life Sciences,Agricultural and Biological Sciences,Agronomy and Crop Science,9426
+T11927,Plant Reproductive Biology,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,63530
+T12526,Antimicrobial agents and applications,Life Sciences,Immunology and Microbiology,Applied Microbiology and Biotechnology,51049
+T10982,Motor Control and Adaptation,Life Sciences,Neuroscience,Cognitive Neuroscience,95957
+T14499,Livestock Farming and Management,Life Sciences,Agricultural and Biological Sciences,Animal Science and Zoology,160275
+T12924,Dermatological and Skeletal Disorders,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,16950
+T11155,Toxoplasma gondii Research Studies,Life Sciences,Immunology and Microbiology,Parasitology,100124
+T10949,Genetic Neurodegenerative Diseases,Life Sciences,Neuroscience,Cellular and Molecular Neuroscience,55768
+T10332,Amphibian and Reptile Biology,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",502325
+T12104,Protein Tyrosine Phosphatases,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,23365
+T11684,Vibrio bacteria research studies,Life Sciences,Immunology and Microbiology,Microbiology,53526
+T11094,Face Recognition and Perception,Life Sciences,Neuroscience,Cognitive Neuroscience,49543
+T13767,Leech Biology and Applications,Life Sciences,Agricultural and Biological Sciences,Animal Science and Zoology,10396
+T11193,Adenosine and Purinergic Signaling,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Physiology,45465
+T11780,Rabies epidemiology and control,Life Sciences,Immunology and Microbiology,Virology,34314
+T10529,Stress Responses and Cortisol,Life Sciences,Neuroscience,Behavioral Neuroscience,84721
+T10225,Essential Oils and Antimicrobial Activity,Life Sciences,Agricultural and Biological Sciences,Food Science,175470
+T10183,Breast Cancer Treatment Studies,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cancer Research,188150
+T10171,Biofuel production and bioconversion,Life Sciences,Immunology and Microbiology,Applied Microbiology and Biotechnology,115019
+T12331,Hereditary Neurological Disorders,Life Sciences,Neuroscience,Cellular and Molecular Neuroscience,28141
+T11745,Potato Plant Research,Life Sciences,Agricultural and Biological Sciences,Food Science,60518
+T10952,PI3K/AKT/mTOR signaling in cancer,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,40524
+T10580,Immunotherapy and Immune Responses,Life Sciences,Immunology and Microbiology,Immunology,132689
+T10056,Neurotransmitter Receptor Influence on Behavior,Life Sciences,Neuroscience,Cellular and Molecular Neuroscience,151331
+T11436,Entomopathogenic Microorganisms in Pest Control,Life Sciences,Agricultural and Biological Sciences,Insect Science,72677
+T11178,Receptor Mechanisms and Signaling,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,112805
+T13220,Plant and Fungal Interactions Research,Life Sciences,Immunology and Microbiology,Virology,5476
+T10483,Nerve injury and regeneration,Life Sciences,Neuroscience,Cellular and Molecular Neuroscience,66722
+T10152,Animal Nutrition and Physiology,Life Sciences,Agricultural and Biological Sciences,Animal Science and Zoology,261251
+T11171,Diabetes and associated disorders,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,48036
+T12178,Bird parasitology and diseases,Life Sciences,Immunology and Microbiology,Parasitology,39742
+T12963,Anesthesia and Neurotoxicity Research,Life Sciences,Neuroscience,Developmental Neuroscience,11665
+T13015,"Botany, Ecology, and Taxonomy Studies",Life Sciences,Agricultural and Biological Sciences,Plant Science,208980
+T11970,Molecular Biology Techniques and Applications,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,57026
+T10873,Bacterial Infections and Vaccines,Life Sciences,Immunology and Microbiology,Microbiology,95721
+T11204,Ion Channels and Receptors,Life Sciences,Neuroscience,Sensory Systems,43385
+T11214,Human-Animal Interaction Studies,Life Sciences,Agricultural and Biological Sciences,Animal Science and Zoology,61580
+T10404,Enzyme Catalysis and Immobilization,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,123668
+T12159,T-cell and Retrovirus Studies,Life Sciences,Immunology and Microbiology,Immunology,46735
+T12520,Psychology of Moral and Emotional Judgment,Life Sciences,Neuroscience,Cognitive Neuroscience,26070
+T11641,Insect and Pesticide Research,Life Sciences,Agricultural and Biological Sciences,Insect Science,49344
+T13107,Congenital limb and hand anomalies,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Developmental Biology,37902
+T10943,Escherichia coli research studies,Life Sciences,Immunology and Microbiology,Microbiology,90799
+T12854,Neurology and Historical Studies,Life Sciences,Neuroscience,Neurology,79189
+T10889,Soil erosion and sediment transport,Life Sciences,Agricultural and Biological Sciences,Soil Science,111952
+T13984,"Nutrition, Genetics, and Disease",Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,11330
+T10252,Microbial Natural Products and Biosynthesis,Life Sciences,Immunology and Microbiology,Applied Microbiology and Biotechnology,253895
+T13106,"Neuroscience, Education and Cognitive Function",Life Sciences,Neuroscience,Cognitive Neuroscience,21519
+T12596,Cephalopods and Marine Biology,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",31622
+T12910,Eicosanoids and Hypertension Pharmacology,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Biochemistry,21832
+T10428,Reproductive tract infections research,Life Sciences,Immunology and Microbiology,Microbiology,122530
+T12650,Aesthetic Perception and Analysis,Life Sciences,Neuroscience,Cognitive Neuroscience,19067
+T13269,Orthoptera Research and Taxonomy,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",78003
+T10857,Advanced Electron Microscopy Techniques and Applications,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Structural Biology,94196
+T12744,Medical Device Sterilization and Disinfection,Life Sciences,Immunology and Microbiology,Microbiology,33135
+T10614,Transcranial Magnetic Stimulation Studies,Life Sciences,Neuroscience,Neurology,64355
+T10825,Plant Pathogens and Fungal Diseases,Life Sciences,Agricultural and Biological Sciences,Plant Science,391282
+T11818,Nicotinic Acetylcholine Receptors Study,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,30174
+T10371,Immune Response and Inflammation,Life Sciences,Immunology and Microbiology,Immunology,73195
+T12580,Vagus Nerve Stimulation Research,Life Sciences,Neuroscience,Neurology,13918
+T12834,Flowering Plant Growth and Cultivation,Life Sciences,Agricultural and Biological Sciences,Plant Science,137248
+T10521,RNA and protein synthesis mechanisms,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,151270
+T13410,Immune responses and vaccinations,Life Sciences,Immunology and Microbiology,Immunology,12156
+T12608,Spatial Neglect and Hemispheric Dysfunction,Life Sciences,Neuroscience,Cognitive Neuroscience,13430
+T11528,Lichen and fungal ecology,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",246712
+T12626,"Cancer, Stress, Anesthesia, and Immune Response",Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cancer Research,16429
+T12571,Soybean genetics and cultivation,Life Sciences,Agricultural and Biological Sciences,Plant Science,67479
+T10934,Heat shock proteins research,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,61990
+T13468,Educational Research and Science Teaching,Life Sciences,Agricultural and Biological Sciences,General Agricultural and Biological Sciences,5901
+T10617,Cellular transport and secretion,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cell Biology,91482
+T11753,Forest Management and Policy,Life Sciences,Agricultural and Biological Sciences,Forestry,1033660
+T11142,Advanced Glycation End Products research,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Clinical Biochemistry,30556
+T12305,Cassava research and cyanide,Life Sciences,Agricultural and Biological Sciences,Plant Science,32917
+T10604,RNA Research and Splicing,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,84828
+T11229,Genetics and Plant Breeding,Life Sciences,Agricultural and Biological Sciences,Plant Science,203314
+T12946,Fractal and DNA sequence analysis,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,8988
+T12991,Phytase and its Applications,Life Sciences,Agricultural and Biological Sciences,Plant Science,13704
+T10301,Mitochondrial Function and Pathology,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,122737
+T13670,Ziziphus Jujuba Studies and Applications,Life Sciences,Agricultural and Biological Sciences,Food Science,8241
+T10676,"Genetics, Aging, and Longevity in Model Organisms",Life Sciences,"Biochemistry, Genetics and Molecular Biology",Aging,53452
+T13540,Animal Diversity and Health Studies,Life Sciences,Agricultural and Biological Sciences,Food Science,10087
+T11289,Single-cell and spatial transcriptomics,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,63844
+T13838,Plant and soil sciences,Life Sciences,Agricultural and Biological Sciences,General Agricultural and Biological Sciences,21754
+T13012,Coenzyme Q10 studies and effects,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,9787
+T11228,Bat Biology and Ecology Studies,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",114335
+T11884,Redox biology and oxidative stress,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,53663
+T12045,Rice Cultivation and Yield Improvement,Life Sciences,Agricultural and Biological Sciences,Plant Science,310039
+T10543,Prostate Cancer Treatment and Research,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cancer Research,113034
+T10770,Soil Geostatistics and Mapping,Life Sciences,Agricultural and Biological Sciences,Soil Science,84164
+T12094,Hemoglobin structure and function,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Biochemistry,41294
+T12870,Seedling growth and survival studies,Life Sciences,Agricultural and Biological Sciences,Forestry,67023
+T11237,Plant Gene Expression Analysis,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,31890
+T10174,Animal Behavior and Reproduction,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",160373
+T11685,Zebrafish Biomedical Research Applications,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cell Biology,21434
+T13591,Pasture and Agricultural Systems,Life Sciences,Agricultural and Biological Sciences,Agronomy and Crop Science,76972
+T11144,melanin and skin pigmentation,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cell Biology,65865
+T12858,Plant Disease Resistance and Genetics,Life Sciences,Agricultural and Biological Sciences,Plant Science,36964
+T12434,Phosphodiesterase function and regulation,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,24187
+T13338,Pharmacological Effects and Assays,Life Sciences,Agricultural and Biological Sciences,Animal Science and Zoology,12589
+T12388,Identification and Quantification in Food,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,26504
+T12319,Fish Biology and Ecology Studies,Life Sciences,Agricultural and Biological Sciences,Aquatic Science,388388
+T12610,RNA regulation and disease,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,6271
+T12344,Silicon Effects in Agriculture,Life Sciences,Agricultural and Biological Sciences,Plant Science,15232
+T13779,Cancer Mechanisms and Therapy,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cancer Research,5877
+T11423,Pesticide Residue Analysis and Safety,Life Sciences,Agricultural and Biological Sciences,Food Science,79373
+T10222,Genomics and Chromatin Dynamics,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,696370
+T10494,Plant Virus Research Studies,Life Sciences,Agricultural and Biological Sciences,Plant Science,131454
+T11916,Legionella and Acanthamoeba research,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Endocrinology,28653
+T12934,Plant and fungal interactions,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",10528
+T10929,Wnt/β-catenin signaling in development and cancer,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,31981
+T13069,Cocoa and Sweet Potato Agronomy,Life Sciences,Agricultural and Biological Sciences,Horticulture,53852
+T11533,Melanoma and MAPK Pathways,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,25039
+T11706,Forensic Entomology and Diptera Studies,Life Sciences,Agricultural and Biological Sciences,Insect Science,20793
+T10631,"Cancer, Hypoxia, and Metabolism",Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cancer Research,59378
+T10750,Fermentation and Sensory Analysis,Life Sciences,Agricultural and Biological Sciences,Food Science,104851
+T12561,bioluminescence and chemiluminescence research,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,25520
+T12003,Bioenergy crop production and management,Life Sciences,Agricultural and Biological Sciences,Agronomy and Crop Science,30158
+T10587,Autophagy in Disease and Therapy,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cell Biology,58828
+T12968,Research on scale insects,Life Sciences,Agricultural and Biological Sciences,Insect Science,33336
+T10066,Gut microbiota and health,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,166564
+T10838,Animal Behavior and Welfare Studies,Life Sciences,Agricultural and Biological Sciences,Animal Science and Zoology,108752
+T10261,Genetic Associations and Epidemiology,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,153435
+T13798,Hops Chemistry and Applications,Life Sciences,Agricultural and Biological Sciences,Food Science,8198
+T12856,Transgenic Plants and Applications,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Biotechnology,13918
+T14054,Humic Substances and Bio-Organic Studies,Life Sciences,Agricultural and Biological Sciences,Soil Science,9464
+T11340,Marine Sponges and Natural Products,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Biotechnology,58362
+T12181,Agricultural and Biological Research,Life Sciences,Agricultural and Biological Sciences,Food Science,19288
+T11772,Genetics and Neurodevelopmental Disorders,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,35624
+T12742,Sunflower and Safflower Cultivation,Life Sciences,Agricultural and Biological Sciences,Plant Science,31410
+T11844,Lipid metabolism and biosynthesis,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Biochemistry,82095
+T12407,Plant Growth Enhancement Techniques,Life Sciences,Agricultural and Biological Sciences,Plant Science,50768
+T12620,Signaling Pathways in Disease,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,11873
+T13679,Tardigrade Biology and Ecology,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",9232
+T11213,Genomic variations and chromosomal abnormalities,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,66001
+T14195,Plant Names and Ethnobotany,Life Sciences,Agricultural and Biological Sciences,Plant Science,57230
+T10062,MicroRNA in disease regulation,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cancer Research,119949
+T12660,Plant Disease Management Techniques,Life Sciences,Agricultural and Biological Sciences,Plant Science,40422
+T11617,Enzyme Production and Characterization,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Biotechnology,129128
+T12161,Plant Surface Properties and Treatments,Life Sciences,Agricultural and Biological Sciences,Plant Science,10266
+T12009,Hedgehog Signaling Pathway Studies,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,14037
+T10135,Insect-Plant Interactions and Control,Life Sciences,Agricultural and Biological Sciences,Insect Science,253226
+T11764,Evolution and Genetic Dynamics,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,79161
+T14438,Advanced Scientific Research Methods,Life Sciences,Agricultural and Biological Sciences,Food Science,46348
+T10594,Genetic and phenotypic traits in livestock,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,252661
+T12630,African Botany and Ecology Studies,Life Sciences,Agricultural and Biological Sciences,Forestry,46766
+T11924,Polyamine Metabolism and Applications,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,29295
+T13508,Agricultural Economics and Practices,Life Sciences,Agricultural and Biological Sciences,General Agricultural and Biological Sciences,59898
+T10123,DNA Repair Mechanisms,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,119741
+T12417,Morphological variations and asymmetry,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",46541
+T11882,Plant biochemistry and biosynthesis,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,53669
+T12243,Research in Cotton Cultivation,Life Sciences,Agricultural and Biological Sciences,Plant Science,38719
+T11591,NF-κB Signaling Pathways,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cancer Research,27065
+T12566,Nitrogen and Sulfur Effects on Brassica,Life Sciences,Agricultural and Biological Sciences,Agronomy and Crop Science,17500
+T10433,Carcinogens and Genotoxicity Assessment,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cancer Research,166301
+T13992,Cynara cardunculus studies,Life Sciences,Agricultural and Biological Sciences,Plant Science,3609
+T10957,Photodynamic Therapy Research Studies,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Cancer Research,59764
+T12431,Sugarcane Cultivation and Processing,Life Sciences,Agricultural and Biological Sciences,Plant Science,34729
+T11124,Protein purification and stability,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,55201
+T11386,Bee Products Chemical Analysis,Life Sciences,Agricultural and Biological Sciences,Insect Science,47747
+T11332,"Genomics, phytochemicals, and oxidative stress",Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,20479
+T12713,Forest Ecology and Biodiversity Studies,Life Sciences,Agricultural and Biological Sciences,Insect Science,32104
+T10932,Microbial Metabolic Engineering and Bioproduction,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,85100
+T11836,Bryophyte Studies and Records,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",166415
+T10602,Glycosylation and Glycoproteins Research,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,104371
+T12754,Plant Growth and Agriculture Techniques,Life Sciences,Agricultural and Biological Sciences,Soil Science,181701
+T10434,Chromosomal and Genetic Variations,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,157521
+T12606,Diptera species taxonomy and behavior,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",285521
+T14135,Cancer and biochemical research,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,24066
+T14050,Forest Ecology and Conservation,Life Sciences,Agricultural and Biological Sciences,Forestry,26573
+T12370,Advances in Cucurbitaceae Research,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Genetics,47938
+T13506,Botanical Research and Chemistry,Life Sciences,Agricultural and Biological Sciences,"Ecology, Evolution, Behavior and Systematics",15134
+T11319,Curcumin's Biomedical Applications,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Medicine,26387
+T11796,Horticultural and Viticultural Research,Life Sciences,Agricultural and Biological Sciences,Plant Science,98217
+T11051,Sirtuins and Resveratrol in Medicine,Life Sciences,"Biochemistry, Genetics and Molecular Biology",Molecular Biology,25621
+T12093,Greenhouse Technology and Climate Control,Life Sciences,Agricultural and Biological Sciences,Plant Science,43944
+T12163,Aerosol Filtration and Electrostatic Precipitation,Physical Sciences,Engineering,Electrical and Electronic Engineering,46730
+T10330,Hydrology and Watershed Management Studies,Physical Sciences,Environmental Science,Water Science and Technology,181682
+T10310,Corrosion Behavior and Inhibition,Physical Sciences,Materials Science,Materials Chemistry,214048
+T13080,Advanced Differential Geometry Research,Physical Sciences,Mathematics,Geometry and Topology,87539
+T10642,Atmospheric-Pressure Plasma Applications,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",78359
+T10104,Nanofluid Flow and Heat Transfer,Physical Sciences,Chemical Engineering,Fluid Flow and Transfer Processes,55612
+T12852,Chemical Thermodynamics and Molecular Structure,Physical Sciences,Chemistry,Organic Chemistry,63243
+T10054,Parallel Computing and Optimization Techniques,Physical Sciences,Computer Science,Hardware and Architecture,270304
+T10017,Geology and Paleoclimatology Research,Physical Sciences,Earth and Planetary Sciences,Atmospheric Science,374437
+T10284,Anaerobic Digestion and Biogas Production,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",130809
+T13261,Elasticity and Wave Propagation,Physical Sciences,Engineering,Mechanics of Materials,92795
+T11656,Turtle Biology and Conservation,Physical Sciences,Environmental Science,Nature and Landscape Conservation,60578
+T10811,Hydrogen Storage and Materials,Physical Sciences,Materials Science,Materials Chemistry,78727
+T10194,Nonlinear Partial Differential Equations,Physical Sciences,Mathematics,Applied Mathematics,90535
+T10946,Radioactivity and Radon Measurements,Physical Sciences,Physics and Astronomy,Radiation,90738
+T12350,Particle Dynamics in Fluid Flows,Physical Sciences,Chemical Engineering,Fluid Flow and Transfer Processes,45041
+T13239,Phosphorus compounds and reactions,Physical Sciences,Chemistry,Organic Chemistry,19032
+T10812,Human Pose and Action Recognition,Physical Sciences,Computer Science,Computer Vision and Pattern Recognition,47532
+T10572,Geophysical and Geoelectrical Methods,Physical Sciences,Earth and Planetary Sciences,Geophysics,135494
+T10635,Hydraulic Fracturing and Reservoir Analysis,Physical Sciences,Energy,Fuel Technology,60413
+T10944,Turbomachinery Performance and Optimization,Physical Sciences,Engineering,Aerospace Engineering,130211
+T12577,Geography and Environmental Studies,Physical Sciences,Environmental Science,Water Science and Technology,86416
+T13039,Magnesium Oxide Properties and Applications,Physical Sciences,Materials Science,Materials Chemistry,9128
+T12062,Approximation Theory and Sequence Spaces,Physical Sciences,Mathematics,Applied Mathematics,40022
+T13638,Human auditory perception and evaluation,Physical Sciences,Physics and Astronomy,Acoustics and Ultrasonics,2976
+T11351,Catalysis and Hydrodesulfurization Studies,Physical Sciences,Chemical Engineering,Catalysis,38194
+T14068,Organic and Inorganic Chemical Reactions,Physical Sciences,Chemistry,Organic Chemistry,24995
+T11896,Opportunistic and Delay-Tolerant Networks,Physical Sciences,Computer Science,Computer Networks and Communications,13449
+T10955,Paleontology and Evolutionary Biology,Physical Sciences,Earth and Planetary Sciences,Paleontology,116904
+T13045,Industrial Engineering and Technologies,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",828
+T12080,Injection Molding Process and Properties,Physical Sciences,Engineering,Mechanical Engineering,54463
+T12543,Groundwater and Watershed Analysis,Physical Sciences,Environmental Science,Environmental Engineering,26319
+T11200,Electrodeposition and Electroless Coatings,Physical Sciences,Materials Science,"Surfaces, Coatings and Films",90196
+T11829,Mathematical Biology Tumor Growth,Physical Sciences,Mathematics,Modeling and Simulation,27761
+T10921,Neutrino Physics Research,Physical Sciences,Physics and Astronomy,Nuclear and High Energy Physics,74629
+T11936,Chemical and Physical Properties in Aqueous Solutions,Physical Sciences,Chemical Engineering,Filtration and Separation,46661
+T10871,Catalytic Alkyne Reactions,Physical Sciences,Chemistry,Organic Chemistry,38019
+T10470,Usability and User Interface Design,Physical Sciences,Computer Science,Human-Computer Interaction,149835
+T13442,Geochemistry and Geochronology of Asian Mineral Deposits,Physical Sciences,Earth and Planetary Sciences,Geochemistry and Petrology,26734
+T14224,"Oil, Gas, and Environmental Issues",Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",12312
+T12277,Frequency Control in Power Systems,Physical Sciences,Engineering,Electrical and Electronic Engineering,20203
+T12697,Water Quality Monitoring Technologies,Physical Sciences,Environmental Science,Water Science and Technology,29327
+T11341,Boron and Carbon Nanomaterials Research,Physical Sciences,Materials Science,Materials Chemistry,31684
+T10899,Advanced Operator Algebra Research,Physical Sciences,Mathematics,Mathematical Physics,57600
+T13049,Surface Roughness and Optical Measurements,Physical Sciences,Physics and Astronomy,Instrumentation,30438
+T11009,Catalysis for Biomass Conversion,Physical Sciences,Chemical Engineering,Catalysis,42750
+T10817,Multicomponent Synthesis of Heterocycles,Physical Sciences,Chemistry,Organic Chemistry,43057
+T11512,Anomaly Detection Techniques and Applications,Physical Sciences,Computer Science,Artificial Intelligence,34991
+T11061,Ocean Waves and Remote Sensing,Physical Sciences,Earth and Planetary Sciences,Oceanography,61744
+T12271,Renewable energy and sustainable power systems,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",105242
+T14158,Optical Systems and Laser Technology,Physical Sciences,Engineering,Electrical and Electronic Engineering,28385
+T14177,Water Resources and Management,Physical Sciences,Environmental Science,Ecology,3442
+T11286,Polyoxometalates: Synthesis and Applications,Physical Sciences,Materials Science,Materials Chemistry,34331
+T12404,Mathematical Approximation and Integration,Physical Sciences,Mathematics,Numerical Analysis,15237
+T10591,Theoretical and Computational Physics,Physical Sciences,Physics and Astronomy,Condensed Matter Physics,127484
+T10553,Combustion and flame dynamics,Physical Sciences,Chemical Engineering,Fluid Flow and Transfer Processes,98197
+T10835,Carbohydrate Chemistry and Synthesis,Physical Sciences,Chemistry,Organic Chemistry,119469
+T11125,Petri Nets in System Modeling,Physical Sciences,Computer Science,Computational Theory and Mathematics,42547
+T11234,Precipitation Measurement and Analysis,Physical Sciences,Earth and Planetary Sciences,Atmospheric Science,87598
+T11802,Chemical Looping and Thermochemical Processes,Physical Sciences,Energy,Fuel Technology,21096
+T12959,Automotive Lightweight Materials and Body Structures,Physical Sciences,Engineering,Mechanical Engineering,35043
+T10197,Membrane Separation Technologies,Physical Sciences,Environmental Science,Water Science and Technology,150918
+T10530,Magnesium Alloys: Properties and Applications,Physical Sciences,Materials Science,Biomaterials,62514
+T11716,Random Matrices and Applications,Physical Sciences,Mathematics,Statistics and Probability,15316
+T12836,History and Developments in Astronomy,Physical Sciences,Physics and Astronomy,Astronomy and Astrophysics,174754
+T11362,Membrane Separation and Gas Transport,Physical Sciences,Chemical Engineering,Filtration and Separation,56206
+T10480,Ionic liquids properties and applications,Physical Sciences,Chemistry,Physical and Theoretical Chemistry,57612
+T12797,History of Computing Technologies,Physical Sciences,Computer Science,Computer Science Applications,67684
+T11333,Climate change and permafrost,Physical Sciences,Earth and Planetary Sciences,Atmospheric Science,49124
+T12008,Solar-Powered Water Purification Methods,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",23683
+T13941,Geotechnical and Mining Engineering,Physical Sciences,Engineering,Civil and Structural Engineering,12711
+T14329,Science and Climate Studies,Physical Sciences,Environmental Science,Global and Planetary Change,873
+T10886,Multiferroics and related materials,Physical Sciences,Materials Science,"Electronic, Optical and Magnetic Materials",41105
+T10229,Geometric Analysis and Curvature Flows,Physical Sciences,Mathematics,Applied Mathematics,63289
+T13928,Advanced Sensor Technologies Research,Physical Sciences,Physics and Astronomy,Instrumentation,21198
+T10967,Carbon Dioxide Capture Technologies,Physical Sciences,Chemical Engineering,Filtration and Separation,62283
+T13079,Heavy Metals in Plants,Physical Sciences,Chemistry,Analytical Chemistry,19335
+T13282,Automated Road and Building Extraction,Physical Sciences,Computer Science,Computer Vision and Pattern Recognition,16222
+T10001,Geological and Geochemical Analysis,Physical Sciences,Earth and Planetary Sciences,Geochemistry and Petrology,806986
+T13975,"Energy, Economy, and Technology Trends",Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",2873
+T11417,Advancements in PLL and VCO Technologies,Physical Sciences,Engineering,Electrical and Electronic Engineering,39852
+T11002,Indoor Air Quality and Microbial Exposure,Physical Sciences,Environmental Science,"Health, Toxicology and Mutagenesis",100017
+T11837,Iron and Steelmaking Processes,Physical Sciences,Materials Science,Metals and Alloys,77282
+T11703,"Rings, Modules, and Algebras",Physical Sciences,Mathematics,Algebra and Number Theory,68714
+T11666,Color Science and Applications,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",70198
+T10495,Catalysts for Methane Reforming,Physical Sciences,Chemical Engineering,Catalysis,90386
+T11947,Molten salt chemistry and electrochemical processes,Physical Sciences,Chemistry,Electrochemistry,40806
+T14351,Statistical and Computational Modeling,Physical Sciences,Computer Science,Artificial Intelligence,699
+T13885,Geophysics and Sensor Technology,Physical Sciences,Earth and Planetary Sciences,Geophysics,12836
+T14428,Coal and Coke Industries Research,Physical Sciences,Energy,Fuel Technology,54626
+T10361,Silicon Carbide Semiconductor Technologies,Physical Sciences,Engineering,Electrical and Electronic Engineering,77915
+T13148,Environmental and Air Quality Management,Physical Sciences,Environmental Science,Environmental Engineering,28465
+T10321,Quantum Dots Synthesis And Properties,Physical Sciences,Materials Science,Materials Chemistry,64957
+T11416,Numerical Solvers for Ordinary Differential Equations,Physical Sciences,Mathematics,Numerical Analysis,54999
+T11044,Particle Detector Development and Performance,Physical Sciences,Physics and Astronomy,Nuclear and High Energy Physics,170373
+T11821,Odor and Emission Control Technologies,Physical Sciences,Chemical Engineering,Process Chemistry and Technology,34843
+T13105,Synthesis and pharmacology of benzodiazepine derivatives,Physical Sciences,Chemistry,Organic Chemistry,9890
+T14484,Technology and Data Analysis,Physical Sciences,Computer Science,Information Systems,144
+T10413,High-pressure geophysics and materials,Physical Sciences,Earth and Planetary Sciences,Geophysics,99896
+T10078,Advanced Photocatalysis Techniques,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",182170
+T11607,Microwave and Dielectric Measurement Techniques,Physical Sciences,Engineering,Electrical and Electronic Engineering,44735
+T12640,Environmental DNA in Biodiversity Studies,Physical Sciences,Environmental Science,Ecology,25514
+T14382,Electrophoretic Deposition in Materials Science,Physical Sciences,Materials Science,"Surfaces, Coatings and Films",4820
+T10948,Advanced Combinatorial Mathematics,Physical Sciences,Mathematics,Discrete Mathematics and Combinatorics,108996
+T11603,Dust and Plasma Wave Phenomena,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",53583
+T11379,Rheology and Fluid Dynamics Studies,Physical Sciences,Chemical Engineering,Fluid Flow and Transfer Processes,107133
+T14318,Polydiacetylene-based materials and applications,Physical Sciences,Chemistry,Organic Chemistry,5068
+T12203,Mobile Agent-Based Network Management,Physical Sciences,Computer Science,Computer Networks and Communications,33607
+T12456,Geotourism and Geoheritage Conservation,Physical Sciences,Earth and Planetary Sciences,Geology,47060
+T10507,Biodiesel Production and Applications,Physical Sciences,Energy,Fuel Technology,76593
+T13470,Surface Treatment and Coatings,Physical Sciences,Engineering,Mechanical Engineering,111224
+T12643,Sustainability and Ecological Systems Analysis,Physical Sciences,Environmental Science,Environmental Engineering,19139
+T12875,Thermal Expansion and Ionic Conductivity,Physical Sciences,Materials Science,Materials Chemistry,17723
+T11822,Analytic and geometric function theory,Physical Sciences,Mathematics,Geometry and Topology,54468
+T11177,Spectroscopy and Quantum Chemical Studies,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",82022
+T11825,Catalysis and Oxidation Reactions,Physical Sciences,Chemical Engineering,Catalysis,49555
+T11298,Synthesis and Properties of Aromatic Compounds,Physical Sciences,Chemistry,Organic Chemistry,72917
+T11181,Advanced Data Storage Technologies,Physical Sciences,Computer Science,Computer Networks and Communications,73899
+T11594,Tree-ring climate responses,Physical Sciences,Earth and Planetary Sciences,Atmospheric Science,101663
+T11276,Solar Radiation and Photovoltaics,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",69262
+T10228,Multilevel Inverters and Converters,Physical Sciences,Engineering,Electrical and Electronic Engineering,79909
+T13082,Water and Land Management,Physical Sciences,Environmental Science,"Management, Monitoring, Policy and Law",13430
+T12084,Synthesis and properties of polymers,Physical Sciences,Materials Science,Polymers and Plastics,44506
+T12288,Optimization and Search Problems,Physical Sciences,Mathematics,Theoretical Computer Science,14432
+T11993,Atomic and Subatomic Physics Research,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",16382
+T12381,Electron Spin Resonance Studies,Physical Sciences,Chemistry,Spectroscopy,63577
+T13935,Mathematical Control Systems and Analysis,Physical Sciences,Computer Science,Artificial Intelligence,4351
+T10255,Oceanographic and Atmospheric Processes,Physical Sciences,Earth and Planetary Sciences,Oceanography,367606
+T13331,Energy and Environmental Sustainability,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",2309
+T11774,Adsorption and Cooling Systems,Physical Sciences,Engineering,Mechanical Engineering,29517
+T10347,Atmospheric aerosols and clouds,Physical Sciences,Environmental Science,Global and Planetary Change,168816
+T13463,Nanoporous metals and alloys,Physical Sciences,Materials Science,Materials Chemistry,2425
+T12135,Fuzzy Systems and Optimization,Physical Sciences,Mathematics,Statistics and Probability,18523
+T10818,Astrophysics and Cosmic Phenomena,Physical Sciences,Physics and Astronomy,Nuclear and High Energy Physics,127157
+T12967,Molecular Spectroscopy and Structure,Physical Sciences,Chemistry,Spectroscopy,103521
+T12536,Topological and Geometric Data Analysis,Physical Sciences,Computer Science,Computational Theory and Mathematics,15114
+T12821,Geological Formations and Processes Exploration,Physical Sciences,Earth and Planetary Sciences,Geophysics,19081
+T10024,TiO2 Photocatalysis and Solar Cells,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",154436
+T10160,Seismic Performance and Analysis,Physical Sciences,Engineering,Civil and Structural Engineering,253385
+T14178,Environmental Science and Water Management,Physical Sciences,Environmental Science,Water Science and Technology,32959
+T12099,Advanced materials and composites,Physical Sciences,Materials Science,Ceramics and Composites,28072
+T11680,Advanced Algebra and Geometry,Physical Sciences,Mathematics,Algebra and Number Theory,81922
+T13769,Fusion and Plasma Physics Studies,Physical Sciences,Physics and Astronomy,Statistical and Nonlinear Physics,4103
+T10721,Surfactants and Colloidal Systems,Physical Sciences,Chemistry,Physical and Theoretical Chemistry,159857
+T11158,Wireless Networks and Protocols,Physical Sciences,Computer Science,Computer Networks and Communications,64897
+T14047,Marine and environmental studies,Physical Sciences,Earth and Planetary Sciences,Oceanography,18992
+T10491,Enhanced Oil Recovery Techniques,Physical Sciences,Energy,Fuel Technology,81289
+T11870,Structural Analysis and Optimization,Physical Sciences,Engineering,Civil and Structural Engineering,48116
+T10895,Species Distribution and Climate Change,Physical Sciences,Environmental Science,Ecological Modeling,1592862
+T13440,Electromagnetic Effects on Materials,Physical Sciences,Materials Science,Metals and Alloys,7838
+T11673,Advanced Topics in Algebra,Physical Sciences,Mathematics,Algebra and Number Theory,40069
+T10295,Plasmonic and Surface Plasmon Research,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",94842
+T11281,Asymmetric Hydrogenation and Catalysis,Physical Sciences,Chemistry,Inorganic Chemistry,30992
+T10430,Software Engineering Techniques and Practices,Physical Sciences,Computer Science,Information Systems,193550
+T10271,Seismic Imaging and Inversion Techniques,Physical Sciences,Earth and Planetary Sciences,Geophysics,133502
+T13050,Oil and Gas Production Techniques,Physical Sciences,Energy,Fuel Technology,30323
+T10370,Traffic and Road Safety,Physical Sciences,Engineering,"Safety, Risk, Reliability and Quality",274991
+T13811,Earth Systems and Cosmic Evolution,Physical Sciences,Environmental Science,Global and Planetary Change,12448
+T10903,Porphyrin and Phthalocyanine Chemistry,Physical Sciences,Materials Science,Materials Chemistry,76190
+T13546,Census and Population Estimation,Physical Sciences,Mathematics,Statistics and Probability,24681
+T12004,Advanced Frequency and Time Standards,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",32275
+T12270,Microwave-Assisted Synthesis and Applications,Physical Sciences,Chemistry,Organic Chemistry,29042
+T14330,Library Science and Information Systems,Physical Sciences,Computer Science,Information Systems,86711
+T10643,Marine and coastal plant biology,Physical Sciences,Earth and Planetary Sciences,Oceanography,140414
+T14481,Renewable Energy and Sustainability,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",48844
+T11254,Fluid Dynamics and Vibration Analysis,Physical Sciences,Engineering,Computational Mechanics,58887
+T14452,Mexican Socioeconomic and Environmental Dynamics,Physical Sciences,Environmental Science,"Management, Monitoring, Policy and Law",1008
+T11145,Epoxy Resin Curing Processes,Physical Sciences,Materials Science,Polymers and Plastics,51706
+T12037,Algebraic and Geometric Analysis,Physical Sciences,Mathematics,Applied Mathematics,18546
+T11960,Relativity and Gravitational Theory,Physical Sciences,Physics and Astronomy,Astronomy and Astrophysics,172271
+T13128,Chromatography in Natural Products,Physical Sciences,Chemistry,Analytical Chemistry,18307
+T10764,Privacy-Preserving Technologies in Data,Physical Sciences,Computer Science,Artificial Intelligence,95834
+T10577,Hydrology and Sediment Transport Processes,Physical Sciences,Earth and Planetary Sciences,Earth-Surface Processes,132822
+T12560,Nuclear Engineering Thermal-Hydraulics,Physical Sciences,Energy,Nuclear Energy and Engineering,81163
+T12386,Advanced X-ray and CT Imaging,Physical Sciences,Engineering,Biomedical Engineering,23878
+T12724,Water-Energy-Food Nexus Studies,Physical Sciences,Environmental Science,Water Science and Technology,14291
+T10311,Advancements in Solid Oxide Fuel Cells,Physical Sciences,Materials Science,Materials Chemistry,96000
+T13400,Mathematical and Theoretical Analysis,Physical Sciences,Mathematics,Mathematical Physics,40263
+T11262,Quantum Mechanics and Non-Hermitian Physics,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",18701
+T11434,Electrochemical Analysis and Applications,Physical Sciences,Chemistry,Electrochemistry,105291
+T11596,Constraint Satisfaction and Optimization,Physical Sciences,Computer Science,Artificial Intelligence,29411
+T11852,Clay minerals and soil interactions,Physical Sciences,Earth and Planetary Sciences,Geochemistry and Petrology,44377
+T10088,Thermochemical Biomass Conversion Processes,Physical Sciences,Energy,Fuel Technology,135311
+T11739,Microwave Imaging and Scattering Analysis,Physical Sciences,Engineering,Biomedical Engineering,19391
+T12120,Air Quality Monitoring and Forecasting,Physical Sciences,Environmental Science,Environmental Engineering,57654
+T12200,Heusler alloys: electronic and magnetic properties,Physical Sciences,Materials Science,"Electronic, Optical and Magnetic Materials",15693
+T12661,Iterative Methods for Nonlinear Equations,Physical Sciences,Mathematics,Numerical Analysis,19000
+T11367,Particle accelerators and beam dynamics,Physical Sciences,Physics and Astronomy,Nuclear and High Energy Physics,3882505
+T12251,Synthesis and Catalytic Reactions,Physical Sciences,Chemistry,Organic Chemistry,12393
+T10100,Metaheuristic Optimization Algorithms Research,Physical Sciences,Computer Science,Artificial Intelligence,148846
+T10644,Cryospheric studies and observations,Physical Sciences,Earth and Planetary Sciences,Atmospheric Science,177678
+T10468,Photovoltaic System Optimization Techniques,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",88781
+T12371,Electrical Contact Performance and Analysis,Physical Sciences,Engineering,Mechanical Engineering,27169
+T11972,Chromium effects and bioremediation,Physical Sciences,Environmental Science,"Health, Toxicology and Mutagenesis",21197
+T11025,Nonlinear Optical Crystals and Chromophores,Physical Sciences,Materials Science,"Electronic, Optical and Magnetic Materials",40172
+T13234,p-Adic Analysis and Mathematical Physics,Physical Sciences,Mathematics,Mathematical Physics,5573
+T13126,Scientific Research and Discoveries,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",50402
+T13230,Synthesis and Reactivity of Heterocycles,Physical Sciences,Chemistry,Organic Chemistry,10016
+T12389,Infrared Target Detection Methodologies,Physical Sciences,Computer Science,Computer Vision and Pattern Recognition,13710
+T10466,Meteorological Phenomena and Simulations,Physical Sciences,Earth and Planetary Sciences,Atmospheric Science,300490
+T11225,Geothermal Energy Systems and Applications,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",69146
+T11637,Advanced Semiconductor Detectors and Materials,Physical Sciences,Engineering,Electrical and Electronic Engineering,65633
+T11869,Per- and polyfluoroalkyl substances research,Physical Sciences,Environmental Science,Environmental Chemistry,33490
+T11471,Block Copolymer Self-Assembly,Physical Sciences,Materials Science,Materials Chemistry,28444
+T10845,Advanced Causal Inference Techniques,Physical Sciences,Mathematics,Statistics and Probability,49527
+T10382,Quantum and electron transport phenomena,Physical Sciences,Physics and Astronomy,Condensed Matter Physics,116842
+T10092,Organometallic Complex Synthesis and Catalysis,Physical Sciences,Chemistry,Organic Chemistry,184722
+T12031,Speech and dialogue systems,Physical Sciences,Computer Science,Artificial Intelligence,52214
+T12083,Karst Systems and Hydrogeology,Physical Sciences,Earth and Planetary Sciences,Earth-Surface Processes,53786
+T10476,Algal biology and biofuel production,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",79944
+T13290,Diverse Industrial Engineering Technologies,Physical Sciences,Engineering,Industrial and Manufacturing Engineering,82155
+T10753,Microplastics and Plastic Pollution,Physical Sciences,Environmental Science,Pollution,94023
+T11708,Photochromic and Fluorescence Chemistry,Physical Sciences,Materials Science,Materials Chemistry,30408
+T11545,Advanced Banach Space Theory,Physical Sciences,Mathematics,Mathematical Physics,83069
+T10923,Force Microscopy Techniques and Applications,Physical Sciences,Physics and Astronomy,"Atomic and Molecular Physics, and Optics",56330
+T13253,Photolysis and Reactive Intermediates,Physical Sciences,Chemistry,Physical and Theoretical Chemistry,48402
+T10951,Cryptographic Implementations and Security,Physical Sciences,Computer Science,Hardware and Architecture,69625
+T13067,Geological Modeling and Analysis,Physical Sciences,Earth and Planetary Sciences,Geology,64931
+T13870,Environmental and Ecological Studies,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",1991
+T12791,Full-Duplex Wireless Communications,Physical Sciences,Engineering,Electrical and Electronic Engineering,6000
+T10139,Heavy metals in environment,Physical Sciences,Environmental Science,Pollution,222101
+T10275,2D Materials and Applications,Physical Sciences,Materials Science,Materials Chemistry,93331
+T11777,Fixed Point Theorems Analysis,Physical Sciences,Mathematics,Geometry and Topology,37491
+T10037,Physics of Superconductivity and Magnetism,Physical Sciences,Physics and Astronomy,Condensed Matter Physics,246867
+T11472,Analytical Chemistry and Sensors,Physical Sciences,Chemistry,Analytical Chemistry,66988
+T12357,Digital Media Forensic Detection,Physical Sciences,Computer Science,Computer Vision and Pattern Recognition,25207
+T12218,Coal and Its By-products,Physical Sciences,Earth and Planetary Sciences,Geochemistry and Petrology,30263
+T12129,Global Energy Security and Policy,Physical Sciences,Energy,General Energy,122539
+T11687,Teleoperation and Haptic Systems,Physical Sciences,Engineering,Mechanical Engineering,47618
+T11188,Coagulation and Flocculation Studies,Physical Sciences,Environmental Science,Water Science and Technology,79559
+T13232,Laser-Ablation Synthesis of Nanoparticles,Physical Sciences,Materials Science,Materials Chemistry,10088
+T13500,Probability and Statistical Research,Physical Sciences,Mathematics,Statistics and Probability,170951
+T13458,Astronomical and nuclear sciences,Physical Sciences,Physics and Astronomy,Nuclear and High Energy Physics,17749
+T12603,NMR spectroscopy and applications,Physical Sciences,Chemistry,Spectroscopy,21266
+T10741,Video Coding and Compression Technologies,Physical Sciences,Computer Science,Signal Processing,82800
+T11405,Geophysics and Gravity Measurements,Physical Sciences,Earth and Planetary Sciences,Geophysics,65519
+T11784,CO2 Reduction Techniques and Catalysts,Physical Sciences,Energy,"Renewable Energy, Sustainability and the Environment",31872
+T11192,Underwater Vehicles and Communication Systems,Physical Sciences,Engineering,Ocean Engineering,71896
+T13548,Environmental and biological studies,Physical Sciences,Environmental Science,Ecology,19585
+T10612,Magnetism in coordination complexes,Physical Sciences,Materials Science,"Electronic, Optical and Magnetic Materials",80098
+T13487,Statistical and numerical algorithms,Physical Sciences,Mathematics,Applied Mathematics,34919
+T10093,Nuclear physics research studies,Physical Sciences,Physics and Astronomy,Nuclear and High Energy Physics,364163
+T10807,Synthesis and characterization of novel inorganic/organometallic compounds,Physical Sciences,Chemistry,Inorganic Chemistry,90539
+T12549,Image and Object Detection Techniques,Physical Sciences,Computer Science,Computer Vision and Pattern Recognition,23457
+T11643,Building materials and conservation,Physical Sciences,Earth and Planetary Sciences,Earth-Surface Processes,41363
+T13856,Advanced Power Generation Technologies,Physical Sciences,Energy,Energy Engineering and Power Technology,107957
+T10558,Advancements in Semiconductor Devices and Circuit Design,Physical Sciences,Engineering,Electrical and Electronic Engineering,103512
+T13790,Waste Management and Environmental Impact,Physical Sciences,Environmental Science,Waste Management and Disposal,17359
+T13917,Oxygen Compatibility and Material Flammability,Physical Sciences,Materials Science,General Materials Science,6221
+T11152,Stochastic processes and statistical mechanics,Physical Sciences,Mathematics,Mathematical Physics,63659
+T13502,Community and Sustainable Development,Social Sciences,Social Sciences,Development,51188
+T13268,Photographic and Visual Arts,Social Sciences,Arts and Humanities,Museology,618931
+T13276,University-Industry-Government Innovation Models,Social Sciences,"Business, Management and Accounting",Management of Technology and Innovation,57089
+T10467,Psychometric Methodologies and Testing,Social Sciences,Decision Sciences,Management Science and Operations Research,170002
+T11499,ICT Impact and Policies,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,125726
+T11795,Humor Studies and Applications,Social Sciences,Psychology,Social Psychology,89003
+T12927,"Memory, History, Trauma, Identity",Social Sciences,Social Sciences,Cultural Studies,66959
+T12966,Russian Literature and Bakhtin Studies,Social Sciences,Arts and Humanities,Literature and Literary Theory,149174
+T13149,Organizational Change and Leadership,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,71916
+T11918,Forecasting Techniques and Applications,Social Sciences,Decision Sciences,Management Science and Operations Research,99569
+T10503,Global Financial Crisis and Policies,Social Sciences,"Economics, Econometrics and Finance",Finance,193185
+T14085,Student Stress and Coping,Social Sciences,Psychology,Developmental and Educational Psychology,89832
+T14348,Marriage and Family Dynamics,Social Sciences,Social Sciences,Sociology and Political Science,67054
+T10383,"Language, Discourse, Communication Strategies",Social Sciences,Arts and Humanities,Language and Linguistics,118554
+T14293,Biotechnology and Related Fields,Social Sciences,"Business, Management and Accounting",Management of Technology and Innovation,25156
+T12028,Knowledge Management and Sharing,Social Sciences,Decision Sciences,Information Systems and Management,63549
+T13897,Historical Economic and Legal Thought,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,120845
+T11388,"Grief, Bereavement, and Mental Health",Social Sciences,Psychology,Clinical Psychology,70763
+T11076,Policing Practices and Perceptions,Social Sciences,Social Sciences,Political Science and International Relations,247963
+T13593,Viking Age and Medieval Scandinavia,Social Sciences,Arts and Humanities,History,75253
+T14139,E-commerce and Technology Innovations,Social Sciences,"Business, Management and Accounting",Business and International Management,45300
+T12368,Grey System Theory Applications,Social Sciences,Decision Sciences,Management Science and Operations Research,17994
+T13473,Economic Zones and Regional Development,Social Sciences,"Economics, Econometrics and Finance","General Economics, Econometrics and Finance",29837
+T10636,Innovative Teaching and Learning Methods,Social Sciences,Psychology,Developmental and Educational Psychology,159877
+T13395,"Education, Leadership, and Health Research",Social Sciences,Social Sciences,Education,9145
+T13427,Latin American Literature Analysis,Social Sciences,Arts and Humanities,Literature and Literary Theory,237915
+T10006,Job Satisfaction and Organizational Behavior,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,217496
+T11671,Fuzzy and Soft Set Theory,Social Sciences,Decision Sciences,Management Science and Operations Research,30521
+T14424,Economic Analysis and Policy,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,554
+T10708,Mindfulness and Compassion Interventions,Social Sciences,Psychology,Clinical Psychology,99014
+T14277,Social Skills and Education,Social Sciences,Social Sciences,Education,73578
+T12977,Spanish Literature and Culture Studies,Social Sciences,Arts and Humanities,Literature and Literary Theory,352053
+T11552,"Global trade, sustainability, and social impact",Social Sciences,"Business, Management and Accounting",Strategy and Management,41690
+T12659,Innovation Diffusion and Forecasting,Social Sciences,Decision Sciences,Management Science and Operations Research,25026
+T12851,Firm Innovation and Growth,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,72047
+T10485,"Bullying, Victimization, and Aggression",Social Sciences,Psychology,Social Psychology,134696
+T13692,Italian Social Issues and Migration,Social Sciences,Social Sciences,Sociology and Political Science,21232
+T12868,Photography and Visual Culture,Social Sciences,Arts and Humanities,History,97130
+T14185,"Research, Science, and Academia",Social Sciences,"Business, Management and Accounting",Management of Technology and Innovation,357716
+T11195,Simulation Techniques and Applications,Social Sciences,Decision Sciences,Management Science and Operations Research,66449
+T14129,Economic and Business Studies,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,11013
+T10826,Behavioral and Psychological Studies,Social Sciences,Psychology,Developmental and Educational Psychology,128785
+T11895,Cultural Capital and Social Class,Social Sciences,Social Sciences,Sociology and Political Science,47518
+T13902,Indian History and Philosophy,Social Sciences,Arts and Humanities,Philosophy,23575
+T11530,Business and Management Studies,Social Sciences,"Business, Management and Accounting",Business and International Management,19583
+T11810,Complex Systems and Decision Making,Social Sciences,Decision Sciences,Management Science and Operations Research,42021
+T10632,Housing Market and Economics,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,240487
+T12313,Emotions and Moral Behavior,Social Sciences,Psychology,Social Psychology,34035
+T14125,"Education, Sociology, Communication Studies",Social Sciences,Social Sciences,Education,15518
+T14001,Evelyn Waugh and Hans Urs von Balthasar Studies,Social Sciences,Arts and Humanities,Literature and Literary Theory,11980
+T13580,Management and Performance Evaluation,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,48476
+T10357,Efficiency Analysis Using DEA,Social Sciences,Decision Sciences,Management Science and Operations Research,92933
+T14019,Socioeconomic and Demographic Analysis,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,19808
+T12372,Art Therapy and Mental Health,Social Sciences,Psychology,Clinical Psychology,62095
+T12961,Regional Development and Policy,Social Sciences,Social Sciences,Political Science and International Relations,58778
+T14371,David Hume Studies,Social Sciences,Arts and Humanities,Philosophy,11886
+T10910,Corporate Governance and Management,Social Sciences,"Business, Management and Accounting",Strategy and Management,16115
+T12177,Resource-Constrained Project Scheduling,Social Sciences,Decision Sciences,Management Science and Operations Research,23628
+T10208,Labor market dynamics and wage inequality,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,212639
+T12844,Psychology and Mental Health,Social Sciences,Psychology,Clinical Psychology,82138
+T12636,Regional Development and Innovation,Social Sciences,Social Sciences,Development,60526
+T13558,Logic and Philosophy of Science,Social Sciences,Arts and Humanities,History and Philosophy of Science,83615
+T13603,Corporate Social Responsibility and Sustainability,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,74011
+T14406,Multidisciplinary Science and Engineering Research,Social Sciences,Decision Sciences,"Statistics, Probability and Uncertainty",6122
+T11805,Farm Economics and Agricultural Markets,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,328127
+T13944,Psychiatric care and mental health services,Social Sciences,Psychology,Clinical Psychology,126317
+T12690,Cross-Border Cooperation and Integration,Social Sciences,Social Sciences,Political Science and International Relations,48914
+T12341,Spanish Linguistics and Language Studies,Social Sciences,Arts and Humanities,Language and Linguistics,98266
+T13616,"Governance, Compliance, and Sustainability",Social Sciences,"Business, Management and Accounting",Strategy and Management,11071
+T10328,Supply Chain and Inventory Management,Social Sciences,Decision Sciences,Management Science and Operations Research,161712
+T11762,"Law, Economics, and Judicial Systems",Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,55289
+T12666,Historical Psychiatry and Medical Practices,Social Sciences,Psychology,Clinical Psychology,135721
+T14229,Physical education and sports games research,Social Sciences,Social Sciences,Education,21757
+T13863,Cultural History and Identity Formation,Social Sciences,Arts and Humanities,History,25570
+T12786,Innovation and Socioeconomic Development,Social Sciences,"Business, Management and Accounting",Business and International Management,17688
+T14369,Diverse Interdisciplinary Research Innovations,Social Sciences,Decision Sciences,Management Science and Operations Research,647
+T14370,"Economic, Social, and Health Studies",Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,1349
+T12245,"Counseling, Therapy, and Family Dynamics",Social Sciences,Psychology,Clinical Psychology,55118
+T12060,Child Development and Digital Technology,Social Sciences,Social Sciences,Education,60071
+T12377,Digital Humanities and Scholarship,Social Sciences,Arts and Humanities,Literature and Literary Theory,130504
+T11696,Conflict Management and Negotiation,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,75945
+T11502,Facility Location and Emergency Management,Social Sciences,Decision Sciences,Management Science and Operations Research,44189
+T13825,Economic Policies and Impacts,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,9635
+T14308,Psychological and Educational Research Studies,Social Sciences,Psychology,Experimental and Cognitive Psychology,10573
+T14440,Quality of Life Measurement,Social Sciences,Social Sciences,Sociology and Political Science,28448
+T12957,"War, Ethics, and Justification",Social Sciences,Arts and Humanities,Philosophy,32803
+T13366,Accounting Theory and Financial Reporting,Social Sciences,"Business, Management and Accounting",Accounting,226458
+T10974,Advanced Queuing Theory Analysis,Social Sciences,Decision Sciences,Management Science and Operations Research,56857
+T11976,Capital Investment and Risk Analysis,Social Sciences,"Economics, Econometrics and Finance",Finance,91837
+T10182,Child and Adolescent Psychosocial and Emotional Development,Social Sciences,Psychology,Clinical Psychology,189709
+T13441,Ottoman Empire History and Society,Social Sciences,Social Sciences,Sociology and Political Science,32689
+T12559,French Literature and Critical Theory,Social Sciences,Arts and Humanities,Literature and Literary Theory,228715
+T14450,Employee Welfare and Language Studies,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,4625
+T12607,Personal Information Management and User Behavior,Social Sciences,Decision Sciences,Information Systems and Management,26456
+T14261,Herbal Medicine and Trade Cooperation,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,2213
+T14434,Historical and Modern Theater Studies,Social Sciences,Psychology,Clinical Psychology,5348
+T13273,Knowledge Management in Higher Education,Social Sciences,Social Sciences,Education,10836
+T14197,Historical Studies of Medieval Iberia,Social Sciences,Arts and Humanities,Archeology (arts and humanities),42023
+T13384,Regional Economic Development and Innovation,Social Sciences,"Business, Management and Accounting",Strategy and Management,24370
+T13955,Evaluation Methods in Various Fields,Social Sciences,Decision Sciences,Management Science and Operations Research,12867
+T10471,Climate Change Policy and Economics,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,172791
+T11761,Resilience and Mental Health,Social Sciences,Psychology,Clinical Psychology,64149
+T11147,Misinformation and Its Impacts,Social Sciences,Social Sciences,Sociology and Political Science,114276
+T13538,Linguistics and Language Analysis,Social Sciences,Arts and Humanities,Language and Linguistics,60812
+T11543,Employee Performance and Motivation,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,22722
+T11326,Stock Market Forecasting Methods,Social Sciences,Decision Sciences,Management Science and Operations Research,65895
+T12052,Polish socio-economic development,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,19615
+T12787,Human Behavior and Motivation,Social Sciences,Psychology,Applied Psychology,27837
+T13534,"Migration, Identity, and Health",Social Sciences,Social Sciences,Sociology and Political Science,12662
+T13245,Samuel Beckett and Modernism,Social Sciences,Arts and Humanities,Literature and Literary Theory,16397
+T12393,Workplace Spirituality and Leadership,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,22997
+T11773,Healthcare Operations and Scheduling Optimization,Social Sciences,Decision Sciences,Management Science and Operations Research,49341
+T10128,Global trade and economics,Social Sciences,"Economics, Econometrics and Finance","General Economics, Econometrics and Finance",279183
+T13574,Family Support in Illness,Social Sciences,Psychology,Clinical Psychology,18485
+T14000,"Cultural, Social, and Media Studies",Social Sciences,Social Sciences,Sociology and Political Science,19541
+T10165,Classical Antiquity Studies,Social Sciences,Arts and Humanities,Classics,1080077
+T11653,Financial Distress and Bankruptcy Prediction,Social Sciences,"Business, Management and Accounting",Accounting,53066
+T14465,"Leadership, Behavior, and Decision-Making Studies",Social Sciences,Decision Sciences,Management Science and Operations Research,16451
+T11599,Aviation Industry Analysis and Trends,Social Sciences,"Economics, Econometrics and Finance","General Economics, Econometrics and Finance",106206
+T12980,Family Caregiving in Mental Illness,Social Sciences,Psychology,Clinical Psychology,22929
+T13627,Cultural and Educational Studies,Social Sciences,Social Sciences,Education,1420
+T13297,History and advancements in chemistry,Social Sciences,Arts and Humanities,History and Philosophy of Science,37989
+T13053,SMEs Development and Digital Marketing,Social Sciences,"Business, Management and Accounting",Business and International Management,94337
+T11720,Probability and Risk Models,Social Sciences,Decision Sciences,Management Science and Operations Research,31507
+T12781,Global Health Care Issues,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,18593
+T13419,Ego Development and Educational Practices,Social Sciences,Psychology,Developmental and Educational Psychology,3693
+T13958,"Education, Innovation and Language Studies",Social Sciences,Social Sciences,Education,34787
+T13784,Jewish Identity and Society,Social Sciences,Arts and Humanities,Religious studies,63553
+T11995,"FinTech, Crowdfunding, Digital Finance",Social Sciences,"Business, Management and Accounting",Management Information Systems,73047
+T10067,Stochastic processes and financial applications,Social Sciences,"Economics, Econometrics and Finance",Finance,126136
+T11542,Behavioral Health and Interventions,Social Sciences,Psychology,Applied Psychology,40023
+T13360,Economic and Social Issues,Social Sciences,Social Sciences,Sociology and Political Science,13932
+T13179,"Literature, Culture, and Criticism",Social Sciences,Arts and Humanities,Literature and Literary Theory,124098
+T13706,Management and Optimization Techniques,Social Sciences,"Business, Management and Accounting",Strategy and Management,157668
+T11742,Economic Theory and Policy,Social Sciences,"Economics, Econometrics and Finance","General Economics, Econometrics and Finance",144862
+T11998,Youth Development and Social Support,Social Sciences,Psychology,Developmental and Educational Psychology,83588
+T13783,"Feminism, Gender, and Intersectionality",Social Sciences,Social Sciences,Sociology and Political Science,18461
+T13150,Study and Philosophy of Religion,Social Sciences,Arts and Humanities,Philosophy,192525
+T11849,Intellectual Capital and Performance Analysis,Social Sciences,"Business, Management and Accounting",Strategy and Management,42366
+T10991,Game Theory and Voting Systems,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,73087
+T10156,"LGBTQ Health, Identity, and Policy",Social Sciences,Psychology,Social Psychology,159240
+T13703,Attention Economy in Education and Business,Social Sciences,Social Sciences,Education,1056
+T13750,"Mormonism, Religion, and History",Social Sciences,Arts and Humanities,History,51767
+T12384,Customer churn and segmentation,Social Sciences,"Business, Management and Accounting",Marketing,30441
+T13346,Digital Transformation in Financial Services,Social Sciences,"Economics, Econometrics and Finance","General Economics, Econometrics and Finance",66749
+T11433,Emotional Intelligence and Performance,Social Sciences,Psychology,Social Psychology,51085
+T14342,"Military, Security, and Education Studies",Social Sciences,Social Sciences,Sociology and Political Science,26008
+T12525,Australian History and Society,Social Sciences,Arts and Humanities,History,65552
+T12738,Corporate Identity and Reputation,Social Sciences,"Business, Management and Accounting",Strategy and Management,43858
+T13399,Unemployment and Economic Growth,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,23394
+T13777,Cognitive and psychological constructs research,Social Sciences,Psychology,Social Psychology,2488
+T13424,"Ukraine: War, Education, Health",Social Sciences,Social Sciences,Education,5215
+T14355,Historical Studies of British Isles,Social Sciences,Arts and Humanities,History,81316
+T12958,Digital Economy and Transformation,Social Sciences,"Business, Management and Accounting",Strategy and Management,39698
+T13172,Economic Issues in Ukraine,Social Sciences,"Economics, Econometrics and Finance","General Economics, Econometrics and Finance",65903
+T13272,Psychological Treatments and Assessments,Social Sciences,Psychology,Clinical Psychology,30631
+T13818,Cultural Studies and Colonialism,Social Sciences,Social Sciences,Cultural Studies,21388
+T12778,History of Medicine and Tropical Health,Social Sciences,Arts and Humanities,History,97800
+T13235,Management Theory and Practice,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,79843
+T13867,Economic Growth and Development,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,9414
+T10475,Psychological Well-being and Life Satisfaction,Social Sciences,Psychology,Social Psychology,115839
+T10574,Crime Patterns and Interventions,Social Sciences,Social Sciences,Sociology and Political Science,155400
+T12678,Themes in Literature Analysis,Social Sciences,Arts and Humanities,Literature and Literary Theory,320464
+T12276,Risk Management in Financial Firms,Social Sciences,"Business, Management and Accounting",Accounting,51778
+T11711,COVID-19 Pandemic Impacts,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,59706
+T13841,Psychology of Social Influence,Social Sciences,Psychology,Social Psychology,19334
+T13161,Ideological and Political Education,Social Sciences,Social Sciences,Education,138218
+T13409,Paleopathology and ancient diseases,Social Sciences,Arts and Humanities,Archeology (arts and humanities),15376
+T11938,ERP Systems Implementation and Impact,Social Sciences,"Business, Management and Accounting",Management Information Systems,71149
+T14051,Regional Economic Trends and Sectoral Structure,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,70594
+T11295,Counseling Practices and Supervision,Social Sciences,Psychology,Clinical Psychology,103574
+T14402,Arab Spring and North African Politics,Social Sciences,Social Sciences,Political Science and International Relations,11626
+T13707,"Literature, Language, and Rhetoric Studies",Social Sciences,Arts and Humanities,Literature and Literary Theory,157
+T11734,Decision Support System Applications,Social Sciences,"Business, Management and Accounting",Management Information Systems,128741
+T11014,Agglomeration and Urban Systems,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,143069
+T12684,Stuttering Research and Treatment,Social Sciences,Psychology,Clinical Psychology,19368
+T13788,Cultural Identity and Representation,Social Sciences,Social Sciences,Cultural Studies,34576
+T13356,Early Modern Women Writers,Social Sciences,Arts and Humanities,Religious studies,37323
+T12376,Corporate Management and Leadership,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,24662
+T14501,Global Economic and Social Development,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,5162
+T10762,"Migration, Health and Trauma",Social Sciences,Psychology,Clinical Psychology,54309
+T13993,Historical Geopolitical and Social Dynamics,Social Sciences,Social Sciences,Political Science and International Relations,58008
+T10034,"Syntax, Semantics, Linguistic Variation",Social Sciences,Arts and Humanities,Language and Linguistics,602670
+T12926,Business Strategies and Management Research,Social Sciences,"Business, Management and Accounting",Strategy and Management,17366
+T12137,Economic theories and models,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,57537
+T11983,"Identity, Memory, and Therapy",Social Sciences,Psychology,Developmental and Educational Psychology,27461
+T14142,Multicultural Socio-Legal Studies,Social Sciences,Social Sciences,Sociology and Political Science,7464
+T12514,Fashion and Cultural Textiles,Social Sciences,Arts and Humanities,Visual Arts and Performing Arts,216050
+T12815,Management and Organizational Practices,Social Sciences,"Business, Management and Accounting",Strategy and Management,85699
+T10804,"Health Systems, Economic Evaluations, Quality of Life",Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,119946
+T12887,Educational Strategies and Epistemologies,Social Sciences,Psychology,Developmental and Educational Psychology,12949
+T11300,Global Educational Policies and Reforms,Social Sciences,Social Sciences,Political Science and International Relations,92719
+T14426,"Religion, Gender, and Enlightenment",Social Sciences,Arts and Humanities,Religious studies,19581
+T13810,Legal Systems and Institutions,Social Sciences,"Business, Management and Accounting",Strategy and Management,18577
+T13472,Brazilian History and Foreign Policy,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,24245
+T10709,Social Robot Interaction and HRI,Social Sciences,Psychology,Social Psychology,66599
+T11548,Sexual Assault and Victimization Studies,Social Sciences,Social Sciences,Gender Studies,71450
+T12890,Eurasian Exchange Networks,Social Sciences,Arts and Humanities,History,73284
+T10703,Business Process Modeling and Analysis,Social Sciences,"Business, Management and Accounting",Management Information Systems,90607
+T11674,Sports Analytics and Performance,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,57669
+T14313,Health and Well-being Studies,Social Sciences,Psychology,Clinical Psychology,16429
+T12671,Management and Marketing Education,Social Sciences,Social Sciences,Education,69597
+T13622,Historical and Environmental Studies,Social Sciences,Arts and Humanities,History,31295
+T13492,"Science, Technology, and Education in Latin America",Social Sciences,"Business, Management and Accounting",Management of Technology and Innovation,29875
+T13042,Economic and Fiscal Studies,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,287633
+T11454,Cultural Differences and Values,Social Sciences,Psychology,Social Psychology,46232
+T14228,Religion and Sociopolitical Dynamics in Nigeria,Social Sciences,Social Sciences,General Social Sciences,7549
+T12471,History of Science and Natural History,Social Sciences,Arts and Humanities,History and Philosophy of Science,211362
+T12779,Public Procurement and Policy,Social Sciences,"Business, Management and Accounting",Strategy and Management,117876
+T14166,European Monetary and Fiscal Policies,Social Sciences,"Economics, Econometrics and Finance",Finance,50024
+T12694,"Categorization, perception, and language",Social Sciences,Psychology,Experimental and Cognitive Psychology,72654
+T14248,Social impacts of COVID-19,Social Sciences,Social Sciences,Sociology and Political Science,15181
+T11137,Historical Philosophy and Science,Social Sciences,Arts and Humanities,History and Philosophy of Science,116944
+T11939,Public-Private Partnership Projects,Social Sciences,"Business, Management and Accounting",Strategy and Management,63684
+T14503,"Globalization, Economics, and Policies",Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,30025
+T12593,Communication in Education and Healthcare,Social Sciences,Psychology,Social Psychology,33096
+T13139,Polish Legal and Social Issues,Social Sciences,Social Sciences,Law,10260
+T13577,Sephardic Jews and Inquisition Studies,Social Sciences,Arts and Humanities,History,22953
+T14030,Taxation and Legal Issues,Social Sciences,"Business, Management and Accounting",Accounting,318321
+T13389,German Economic Analysis & Policies,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,47359
+T10726,Career Development and Diversity,Social Sciences,Psychology,Applied Psychology,151233
+T12185,Regulation and Compliance Studies,Social Sciences,Social Sciences,Public Administration,76025
+T11997,Free Will and Agency,Social Sciences,Arts and Humanities,Philosophy,25571
+T12378,Accounting Education and Careers,Social Sciences,"Business, Management and Accounting",Accounting,64241
+T10438,"Energy, Environment, Economic Growth",Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,91633
+T10214,Psychotherapy Techniques and Applications,Social Sciences,Psychology,Clinical Psychology,109981
+T14200,"Medical, Sociocultural, and Biopolitical Studies",Social Sciences,Social Sciences,Political Science and International Relations,2938
+T13178,Theology and Canon Law Studies,Social Sciences,Arts and Humanities,Religious studies,135709
+T14055,Consumer Packaging Perceptions and Trends,Social Sciences,"Business, Management and Accounting",Marketing,35454
+T13074,Global Financial Regulation and Crises,Social Sciences,"Economics, Econometrics and Finance",Finance,30793
+T12889,"Psychoanalysis, Philosophy, and Politics",Social Sciences,Psychology,Clinical Psychology,52161
+T14052,Galician and Iberian cultural studies,Social Sciences,Social Sciences,Cultural Studies,23317
+T12680,Cultural and Mythological Studies,Social Sciences,Arts and Humanities,General Arts and Humanities,55060
+T12415,Employer Branding and e-HRM,Social Sciences,"Business, Management and Accounting",Organizational Behavior and Human Resource Management,74407
+T14112,"Economic, financial, and policy analysis",Social Sciences,"Economics, Econometrics and Finance","General Economics, Econometrics and Finance",59651
+T11093,Personality Disorders and Psychopathology,Social Sciences,Psychology,Clinical Psychology,49001
+T10712,Library Science and Information Literacy,Social Sciences,Social Sciences,Library and Information Sciences,195077
+T12266,Byzantine Studies and History,Social Sciences,Arts and Humanities,Classics,166869
+T10115,Corporate Social Responsibility Reporting,Social Sciences,"Business, Management and Accounting",Strategy and Management,198889
+T11898,Economics of Agriculture and Food Markets,Social Sciences,"Economics, Econometrics and Finance",Economics and Econometrics,147698
+T12704,Stress and Burnout Research,Social Sciences,Psychology,Social Psychology,89061
+T13888,Social Policies and Family,Social Sciences,Social Sciences,Sociology and Political Science,32286
+T13006,Spanish History and Politics,Social Sciences,Arts and Humanities,History,193345
+T13060,Adventure Sports and Sensation Seeking,Social Sciences,"Business, Management and Accounting","Tourism, Leisure and Hospitality Management",21842
+T14317,"Finance, Markets, and Regulation",Social Sciences,"Economics, Econometrics and Finance",Finance,72446
+T11079,Creativity in Education and Neuroscience,Social Sciences,Psychology,Experimental and Cognitive Psychology,105215
+T14181,Academic Freedom and Politics,Social Sciences,Social Sciences,Political Science and International Relations,24097
+T13606,Umberto Eco and Semiotics,Social Sciences,Arts and Humanities,Language and Linguistics,2850
+T11572,Information Technology Governance and Strategy,Social Sciences,"Business, Management and Accounting",Management Information Systems,94524
+T10127,"Banking stability, regulation, efficiency",Social Sciences,"Economics, Econometrics and Finance",Finance,310377

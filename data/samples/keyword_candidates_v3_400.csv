@@ -1,0 +1,402 @@
+﻿keyword_id,keyword_name,catalog_works_count,sampling_band
+prompt-engineering,Prompt Engineering,-1,anchor
+adolescent-girls,adolescent girls,105564,50000+
+androstenedione,androstenedione,12262,10000-49999
+carbon-coating,carbon coating,11858,10000-49999
+cardiac-atrophy,cardiac atrophy,571,100-999
+cerebrovascular-disease,cerebrovascular disease,63139,50000+
+consumer-empowerment,consumer empowerment,4088,1000-9999
+digital-commons,digital commons,2442,1000-9999
+economic-development,economic development,372401,50000+
+embedded-interfaces,embedded interfaces,198,100-999
+english-history,English history,11998,10000-49999
+eu-enlargement,EU enlargement,57387,50000+
+fall-risk-assessment,fall risk assessment,9788,1000-9999
+hybrid-systems,hybrid systems,15934,10000-49999
+investigative-methods,investigative techniques,2503,1000-9999
+leaf-proportion,leaf proportion,112,100-999
+magnetic-structure,magnetic structure,14665,10000-49999
+mammals,mammals,147137,50000+
+management-studies,management studies,2303,1000-9999
+milk-production-decline,milk production decline,294,100-999
+muscle-relaxants,muscle relaxants,12484,10000-49999
+nanowires,nanowires,16850,10000-49999
+neurofeedback,neurofeedback,11588,10000-49999
+photosynthetic-oxygen-production,photosynthetic oxygen production,390,100-999
+pore-filling,pore filling,4288,1000-9999
+qualitative-research,qualitative research,56225,50000+
+sheep,sheep,142876,50000+
+social-and-environmental-performance,environmental and social performance,1106,1000-9999
+soil-erosion,soil erosion,112565,50000+
+spontaneous-pneumomediastinum,spontaneous pneumomediastinum,2217,1000-9999
+supercell-method,supercell method,302,100-999
+tokyo-olympics,Tokyo Olympics,722,100-999
+triaxially-braided-composites,triaxially braided composites,153,100-999
+islamic-new-year,Islamic New Year,121,100-999
+history-of-addiction-research,history of addiction research,273,100-999
+cellular-scaffolds,cellular scaffolds,113,100-999
+timing-of-instruction,timing of instruction,114,100-999
+pfas-removal-from-water,PFAS removal from water,113,100-999
+carboxypeptidase-activity,carboxypeptidase activity,203,100-999
+amenity-migration,amenity migration,483,100-999
+safety-optimization,safety optimization,196,100-999
+halococcus,Halococcus,186,100-999
+histological-image-segmentation,histological image segmentation,110,100-999
+salt-induced-gelation,salt-induced gelation,122,100-999
+acth-analogs,ACTH analogs,169,100-999
+three-gunas,three gunas,113,100-999
+cubist-model,Cubist model,102,100-999
+polish-volunteers,Polish volunteers,128,100-999
+history-of-experimental-science,history of experimental science,204,100-999
+higher-vocational-accounting-education,higher vocational accounting education,160,100-999
+family-reading-habits,family reading habits,129,100-999
+heat-pipe-orientation,heat pipe orientation,167,100-999
+crl-2688,CRL 2688,134,100-999
+pulmonary-embolism-surgery,pulmonary embolism surgery,166,100-999
+import-permits,import permits,266,100-999
+business-it-collaboration,business-IT collaboration,350,100-999
+sudden-load-variation,sudden load variation,111,100-999
+microsphere-encapsulation,microsphere encapsulation,122,100-999
+high-resolution-eeg,high-resolution EEG,318,100-999
+andrzej-walicki,Andrzej Walicki,176,100-999
+vp1-gene-sequencing,VP1 gene sequencing,117,100-999
+wind-assisted-propulsion,wind-assisted propulsion,204,100-999
+humidity-sensing-mechanism,humidity sensing mechanism,188,100-999
+transmit-and-receive-beamforming,transmit and receive beamforming,242,100-999
+tuition-policy,tuition policy,728,100-999
+railway-track-inspection,railway track inspection,2710,1000-9999
+aggressive-driving,aggressive driving,3686,1000-9999
+sex-differences-in-immunity,sex differences in immunity,1149,1000-9999
+concentric-remodeling,concentric remodeling,1331,1000-9999
+bird-nests,bird nests,4098,1000-9999
+attitudes-toward-aging,attitudes toward aging,3783,1000-9999
+scorodite,scorodite,1059,1000-9999
+dependent-elderly,dependent elderly,4032,1000-9999
+ancient-villages,ancient villages,1030,1000-9999
+assistentialism,assistentialism,1006,1000-9999
+local-needs,local needs,1009,1000-9999
+fractal-surfaces,fractal surfaces,1711,1000-9999
+hospital-discharge-data,hospital discharge data,6821,1000-9999
+textual-strategies,textual strategies,1320,1000-9999
+knowledge-protection,knowledge protection,1532,1000-9999
+women-s-religious-practice,women's religious practice,1060,1000-9999
+eighteenth-century-european-culture,eighteenth-century European culture,1670,1000-9999
+ambient-pressure-effects,ambient pressure effects,1155,1000-9999
+slip-planes,slip planes,1882,1000-9999
+hyperhidrosis,hyperhidrosis,5898,1000-9999
+radiofrequency-plasma,RF plasma,5219,1000-9999
+online-health-communities,online health communities,3864,1000-9999
+surfactant-effects,surfactant effects,3565,1000-9999
+late-iron-age,Late Iron Age,8038,1000-9999
+medieval-metalwork,medieval metalwork,3612,1000-9999
+asteroid-photometry,asteroid photometry,2772,1000-9999
+aarp,AARP,1110,1000-9999
+transmission-pricing,transmission pricing,1288,1000-9999
+shooting-sports,shooting sports,1857,1000-9999
+accounting-concepts,accounting concepts,1979,1000-9999
+history-of-christianity,history of Christianity,7800,1000-9999
+gastrointestinal-nematode-infection,gastrointestinal nematode infection,1042,1000-9999
+information-and-communication-technology-in-education,information and communication technology in education,7909,1000-9999
+generator-modeling,generator modeling,1667,1000-9999
+methacholine,methacholine,3101,1000-9999
+mineral-soils,mineral soils,3191,1000-9999
+eyestalk,eyestalk,1450,1000-9999
+allosteric-binding,allosteric binding,1088,1000-9999
+nature-study,nature study,6755,1000-9999
+forest-fire-suppression,forest fire suppression,1401,1000-9999
+cardiac-excitation-contraction-coupling,cardiac excitation-contraction coupling,1298,1000-9999
+pima-indians,Pima Indians,1333,1000-9999
+trinuclear-complexes,trinuclear complexes,1575,1000-9999
+printing-services,printing services,1333,1000-9999
+sycamore,sycamore,3070,1000-9999
+hbsag-carriers,HBsAg carriers,2060,1000-9999
+unstimulated-saliva,unstimulated saliva,1663,1000-9999
+collaboration-networks,collaboration networks,5641,1000-9999
+urinary-acidification,urinary acidification,1400,1000-9999
+scoring,scoring,2077,1000-9999
+operating-voltage,operating voltage,3231,1000-9999
+work-in-progress,work-in-process inventory,6037,1000-9999
+antibody-selection,antibody selection,1814,1000-9999
+laser-shock-peening,laser shock peening,3964,1000-9999
+restraint,restraint,6109,1000-9999
+occupational-gender-segregation,occupational gender segregation,3007,1000-9999
+craniofacial-anatomy,craniofacial anatomy,2013,1000-9999
+nineteenth-century-polish-literature,19th-century Polish literature,2656,1000-9999
+place-meaning,place meaning,1793,1000-9999
+screening-procedures,screening practices,2744,1000-9999
+mean-radiant-temperature,mean radiant temperature,2936,1000-9999
+thermophilic-enzymes,thermophilic enzymes,2293,1000-9999
+passive-microwave-remote-sensing,passive microwave remote sensing,2947,1000-9999
+omentum,omentum,3069,1000-9999
+altitudinal-zonation,altitudinal zonation,1921,1000-9999
+thoracic-aortic-surgery,thoracic aortic surgery,1434,1000-9999
+impedance-sensing,impedance sensing,1072,1000-9999
+soria,Soria,2852,1000-9999
+polymer-light-emitting-diodes,polymer light-emitting diodes,4510,1000-9999
+magnetic-instability,magnetic instability,1298,1000-9999
+european-electricity-market,European electricity market,3037,1000-9999
+social-funds,social funds,1073,1000-9999
+tracheobronchomalacia,tracheobronchomalacia,1439,1000-9999
+circular-tube-flow,circular pipe flow,1645,1000-9999
+kahler-einstein-metrics,Kähler-Einstein metrics,1604,1000-9999
+kirov-region,Kirov region,1331,1000-9999
+addition-and-subtraction,addition and subtraction,3494,1000-9999
+celtic-numismatics,Celtic numismatics,2420,1000-9999
+fracture-reduction-quality,fracture reduction quality,1138,1000-9999
+transcription-factor-dna-binding,transcription factor-DNA binding,1208,1000-9999
+purges,purges,1293,1000-9999
+phosphorus-enrichment,phosphorus enrichment,1483,1000-9999
+composite-aerogels,composite aerogels,1762,1000-9999
+deuterium-retention,deuterium retention,1743,1000-9999
+mirabegron,mirabegron,2366,1000-9999
+black-boys,Black boys,1290,1000-9999
+turpentine,turpentine,3346,1000-9999
+japanese-economic-policy,Japanese economic policy,2876,1000-9999
+schiff-base-synthesis,imine synthesis,3875,1000-9999
+vibration-absorber,vibration absorber,1648,1000-9999
+vip,VIP,1942,1000-9999
+open-door-policy,open door policy,3399,1000-9999
+hindi-translation,Hindi translation,2026,1000-9999
+anisometropia,anisometropia,4024,1000-9999
+therapeutic-physical-culture,therapeutic physical culture,1176,1000-9999
+authenticated-key-exchange,authenticated key agreement,2564,1000-9999
+morpholino-knockdown,morpholino knockdown,3132,1000-9999
+asymptomatic-transmission,asymptomatic transmission,2827,1000-9999
+gas-phase-fragmentation,gas-phase fragmentation,1011,1000-9999
+misappropriation,misappropriation,1110,1000-9999
+fribourg,Fribourg,3773,1000-9999
+patronage-networks,patronage networks,2410,1000-9999
+non-markovian-processes,non-Markovian processes,1852,1000-9999
+inertial-measurements,inertial measurements,1068,1000-9999
+photothermal-conversion,photothermal conversion,9779,1000-9999
+masculinism,masculinism,1752,1000-9999
+henry-vi,Henry VI,3119,1000-9999
+aortic-root,aortic root,4365,1000-9999
+electoral-fraud,electoral fraud,6500,1000-9999
+glacial-geomorphology,glacial geomorphology,5449,1000-9999
+entrectinib,entrectinib,1179,1000-9999
+ccn1,CYR61,2539,1000-9999
+campus-events,campus events,21370,10000-49999
+temporary-employment,temporary employment,12606,10000-49999
+scientific-approach,scientific approach,12482,10000-49999
+pyrethroid-insecticides,pyrethroid insecticides,20235,10000-49999
+aerosol-size-distribution,aerosol size distribution,13000,10000-49999
+injection-drug-use,intravenous drug use,24885,10000-49999
+icam-1,ICAM-1,40296,10000-49999
+conservation,conservation,45333,10000-49999
+intermolecular-interactions,intermolecular interactions,44763,10000-49999
+neutron-activation-analysis,neutron activation analysis,14618,10000-49999
+paddy-rice,paddy rice,34774,10000-49999
+reservoir-characterization,reservoir characterization,32448,10000-49999
+edible-mushrooms,edible mushrooms,16828,10000-49999
+health-care-equity,health care equity,11623,10000-49999
+post-soviet-transition,post-Soviet transition,31573,10000-49999
+market-competition,market competition,48447,10000-49999
+semantic-relations,semantic relations,14795,10000-49999
+historical-truth,historical truth,11795,10000-49999
+pragmatic-competence,pragmatic competence,10091,10000-49999
+pig-farming,pig farming,34569,10000-49999
+coronal-mass-ejections,coronal mass ejections,20106,10000-49999
+policy-recommendations,policy recommendations,23171,10000-49999
+product-liability,product liability,20566,10000-49999
+functional-independence,functional independence,23003,10000-49999
+doppler-echocardiography,Doppler echocardiography,14545,10000-49999
+agglomeration-economies,agglomeration economies,11546,10000-49999
+spectral-classification,spectral classification,10827,10000-49999
+sensory-experience,sensory experience,24843,10000-49999
+mealybugs,mealybugs,10037,10000-49999
+decision-theory,decision theory,17213,10000-49999
+acute-leukemia,acute leukemia,31919,10000-49999
+apoe-deficient-mice,ApoE-deficient mice,15621,10000-49999
+ancien-regime,Ancien Régime,38832,10000-49999
+bronchoscopy,bronchoscopy,30176,10000-49999
+music-and-emotion,music and emotion,11369,10000-49999
+animation,animation,22850,10000-49999
+catalan-poetry,Catalan poetry,11552,10000-49999
+town-history,town history,13613,10000-49999
+cold-climate,cold climate,10315,10000-49999
+buffer-layer,buffer layer,11449,10000-49999
+school-curriculum,school curriculum,42857,10000-49999
+antimony,antimony,22921,10000-49999
+beta-tcp,beta-tricalcium phosphate,10102,10000-49999
+gender-construction,gender construction,17513,10000-49999
+beta-glucosidase,β-glucosidase,17467,10000-49999
+thanksgiving,thanksgiving,12575,10000-49999
+cd56,CD56,13960,10000-49999
+predation-risk,predation risk,15754,10000-49999
+agricultural-markets,agricultural markets,15222,10000-49999
+real-time-data-acquisition,real-time data acquisition,13174,10000-49999
+nitrous-oxide-emissions,nitrous oxide emissions,31124,10000-49999
+injection-molding,injection molding,41978,10000-49999
+simvastatin,simvastatin,25694,10000-49999
+granuloma,granuloma,18694,10000-49999
+plant-pollinator-interactions,plant-pollinator interactions,11712,10000-49999
+civil-registration,civil registration,14553,10000-49999
+orobanchaceae,Orobanchaceae,34999,10000-49999
+participatory-budgeting,participatory budgeting,13443,10000-49999
+quality-function-deployment,quality function deployment,17167,10000-49999
+gene-knockout,gene knockout,10612,10000-49999
+voip,VoIP,13678,10000-49999
+surgeon-experience,surgeon experience,12698,10000-49999
+tree-height,tree height,15587,10000-49999
+legal-principles,legal principles,21052,10000-49999
+materia-medica,materia medica,31512,10000-49999
+agitation,agitation,18047,10000-49999
+morphological-analysis,morphological analysis,19728,10000-49999
+glass-composition,glass composition,10457,10000-49999
+parana,Paraná,26145,10000-49999
+food-preferences,food preferences,20991,10000-49999
+thermal-environment,thermal environment,16437,10000-49999
+virus-isolation,virus isolation,20682,10000-49999
+widows,widows,17471,10000-49999
+low-income-housing,low-income housing,19632,10000-49999
+locus-coeruleus,locus coeruleus,14039,10000-49999
+pressure-distribution,pressure distribution,35496,10000-49999
+low-temperature-operation,low-temperature operation,13794,10000-49999
+carboxymethyl-cellulose,carboxymethyl cellulose,29312,10000-49999
+spectral-clustering,spectral clustering,10450,10000-49999
+au-au-collisions,Au+Au collisions,19049,10000-49999
+skin-temperature,skin temperature,23547,10000-49999
+malachite-green,malachite green,10621,10000-49999
+forensic-identification,forensic identification,20272,10000-49999
+artificial-intelligence-adoption,artificial intelligence adoption,32320,10000-49999
+federal-government,federal government,11638,10000-49999
+poisoning,poisoning,35222,10000-49999
+metal-surfaces,metal surfaces,16502,10000-49999
+network-connectivity,network connectivity,20412,10000-49999
+socialism-with-chinese-characteristics,socialism with Chinese characteristics,24052,10000-49999
+hypopharyngeal-cancer,hypopharyngeal cancer,10296,10000-49999
+potassium-iodide,potassium iodide,12979,10000-49999
+dance-performance,dance performance,20587,10000-49999
+otitis-media-with-effusion,otitis media with effusion,13872,10000-49999
+1000-grain-weight,1000-grain weight,26172,10000-49999
+green-manufacturing,green manufacturing,10270,10000-49999
+quantum-cascade-laser-interferometer,quantum cascade laser interferometer,39797,10000-49999
+adult-patients,adult patients,35474,10000-49999
+paralysis,paralysis,13521,10000-49999
+school-health-education,school-based health education,21267,10000-49999
+chronotope,chronotope,10787,10000-49999
+deep-inelastic-scattering,deep inelastic scattering,26692,10000-49999
+microsurgery,microsurgery,16722,10000-49999
+gaussian-process-regression,Gaussian process regression,19099,10000-49999
+galectin-3,galectin-3,12892,10000-49999
+peritoneal-dialysis,peritoneal dialysis,49489,10000-49999
+cerebral-glucose-metabolism,brain glucose metabolism,10913,10000-49999
+dna-synthesis,DNA synthesis,34848,10000-49999
+cactaceae,Cactaceae,32297,10000-49999
+patient-involvement,patient involvement,14225,10000-49999
+french-cinema,French cinema,27102,10000-49999
+papain,papain,10494,10000-49999
+dielectric-loss,dielectric loss,39256,10000-49999
+synthetic-aperture-radar,synthetic aperture radar,55827,50000+
+gender-relations,gender relations,71779,50000+
+job-satisfaction,job satisfaction,317275,50000+
+authoritarianism,authoritarianism,82726,50000+
+urban-mobility,urban mobility,65748,50000+
+lichen-taxonomy,lichen taxonomy,97311,50000+
+dairy-cows,dairy cattle,192233,50000+
+ion-cyclotron-range-of-frequencies-heating,ion cyclotron range of frequencies heating,772305,50000+
+hemoglobin,hemoglobin,118467,50000+
+oxygen-vacancies,oxygen vacancies,84817,50000+
+gene-expression-profiling,gene expression profiling,153547,50000+
+computed-tomography,computed tomography,217285,50000+
+total-synthesis,total synthesis,125026,50000+
+visual-acuity,visual acuity,66194,50000+
+nutrition-education,nutrition education,80136,50000+
+nitrate,nitrate,97683,50000+
+genetic-association,genetic association,67059,50000+
+criminal-liability,criminal liability,153888,50000+
+hiv-prevention,HIV prevention,119060,50000+
+intelligent-transportation-systems,intelligent transportation systems,72821,50000+
+school-based-intervention,school-based intervention,51369,50000+
+opera-libretto,opera libretto,58428,50000+
+telemedicine,telemedicine,165215,50000+
+basalt,basalt,78232,50000+
+mobile-robots,mobile robots,50152,50000+
+teacher-training-programs,teacher education curriculum,58915,50000+
+type-specimens,type specimens,143066,50000+
+collective-thomson-scattering,collective Thomson scattering,403556,50000+
+left-ventricular-function,left ventricular function,51814,50000+
+tumor-staging,tumor staging,57788,50000+
+university-buildings,university buildings,53717,50000+
+mobile-health,mobile health,53304,50000+
+world-war-i,World War I,276485,50000+
+iron,iron,149828,50000+
+chronic-myeloid-leukemia,chronic myeloid leukemia,64294,50000+
+tumor-microenvironment,tumor microenvironment,240509,50000+
+mushrooms,mushrooms,68065,50000+
+organ-transplantation,organ transplantation,50728,50000+
+immune-response,immune response,98129,50000+
+university-governance,university governance,107163,50000+
+pesantren,pesantren,67625,50000+
+amyloid-beta,amyloid-beta,65704,50000+
+gender-roles,gender roles,231189,50000+
+headache,headache,78847,50000+
+political-ideology,political ideology,97560,50000+
+physical-properties,physical properties,70793,50000+
+natural-convection,natural convection,56608,50000+
+education-legislation,education legislation,51232,50000+
+solar-observation,solar observation,69911,50000+
+pseudo-second-order-kinetics,pseudo-second-order kinetics,51045,50000+
+peripheral-blood-mononuclear-cells,peripheral blood mononuclear cells,72743,50000+
+sub-saharan-africa,sub-Saharan Africa,132685,50000+
+wildlife-conservation,wildlife conservation,56314,50000+
+soil-microbiology,soil microbiology,196591,50000+
+blood-transfusion,blood transfusion,118652,50000+
+teaching-materials,teaching materials,190205,50000+
+cd8-t-cells,CD8+ T cells,118398,50000+
+dna-methylation,DNA methylation,178126,50000+
+constructivism,constructivism,69771,50000+
+functional-recovery,functional recovery,59649,50000+
+energy-metabolism,energy metabolism,86007,50000+
+ion-temperature,ion temperature,900277,50000+
+berlin,Berlin,54499,50000+
+dietary-fiber,dietary fiber,92731,50000+
+child-nutrition,child nutrition,60779,50000+
+public-libraries,public libraries,85301,50000+
+generative-ai,generative AI,127651,50000+
+carbon-dioxide,carbon dioxide,124854,50000+
+carbon-ion-temperature,carbon ion temperature,134154,50000+
+homosexuality,homosexuality,57913,50000+
+psychosis,psychosis,88987,50000+
+magnetic-probes,magnetic probe,424031,50000+
+employee-motivation,employee motivation,256288,50000+
+immunocompromised-patients,immunocompromised patients,80465,50000+
+fairy-tales,fairy tales,73059,50000+
+volunteering,volunteering,69286,50000+
+fairness,fairness,56487,50000+
+art,art,57197,50000+
+philosophy-of-art,philosophy of art,53326,50000+
+community-life,community life,53853,50000+
+post-conflict-reconstruction,post-conflict reconstruction,71642,50000+
+compact-neutral-particle-analyzer,compact neutral particle analyzer,133635,50000+
+eye-tracking,eye tracking,62250,50000+
+acute-myeloid-leukemia,acute myeloid leukemia,139615,50000+
+toponymy,toponymy,84311,50000+
+volatile-compounds,volatile compounds,65452,50000+
+macrobiology,macrobiology,59773,50000+
+fourth-grade-students,fourth grade,105347,50000+
+neutrophils,neutrophils,105596,50000+
+abortion,abortion,127447,50000+
+machine-learning,machine learning,310610,50000+
+x-ray-spectrum-radial-profiles,radial X-ray spectrum profiles,265666,50000+
+general-relativity,general relativity,53770,50000+
+information-management,information management,55512,50000+
+painting,painting,99375,50000+
+family-involvement,family involvement,62505,50000+
+wind-turbines,wind turbines,51359,50000+
+rabbits,rabbits,136855,50000+
+travel-writing,travel writing,181131,50000+
+neuroinflammation,neuroinflammation,212903,50000+
+chemotherapy,chemotherapy,175965,50000+
+rice,rice,416468,50000+
+solid-solutions,solid solutions,56037,50000+
+horses,horses,146971,50000+
+lithium-ion-batteries,lithium-ion batteries,136406,50000+
+cardiotoxicity,cardiotoxicity,50224,50000+
+caspase-3,caspase-3,103970,50000+
+treatment-planning,treatment planning,56815,50000+
+early-childhood,early childhood,119127,50000+
+chlorophyll-content,chlorophyll content,75277,50000+
+outsourcing,outsourcing,56506,50000+
+transaction-costs,transaction costs,60008,50000+

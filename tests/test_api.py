@@ -26,8 +26,8 @@ def test_topics():
 
     data = response.json()
 
-    assert data["total"] == 500
-    assert len(data["topics"]) == 500
+    assert data["total"] == 1500
+    assert len(data["topics"]) == 1500
 
     ids = [
         topic["topic_id"]
