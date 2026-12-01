@@ -1,0 +1,28 @@
+{
+  "training_rows": 1987,
+  "training_keywords": 347,
+  "inference_keywords": 335,
+  "strong_candidate_050": 166,
+  "watch_candidate_0375": 235,
+  "created_utc": "2026-11-29T10:11:53.504034+00:00",
+  "score_is_calibrated_probability": false,
+  "features": [
+    "publication_count",
+    "log_publication_count",
+    "growth_1y_pct",
+    "growth_2y_pct",
+    "growth_3y_pct",
+    "growth_acceleration",
+    "growth_stability",
+    "citation_sample_size",
+    "citation_velocity_1y",
+    "citation_velocity_median",
+    "early_citation_mean"
+  ],
+  "caveats": [
+    "2024 evaluation was previously inspected, not an independent holdout.",
+    "Historical OpenAlex citation counts can be retrospectively revised.",
+    "Targeted 401-keyword sample is not representative of all OpenAlex Keywords.",
+    "Model score is not a calibrated probability."
+  ]
+}

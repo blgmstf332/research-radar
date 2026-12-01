@@ -31,7 +31,6 @@ dist/
 *.py.before_*
 
 # Local model artifacts
-/models/
 
 # Development files
 .vscode/
