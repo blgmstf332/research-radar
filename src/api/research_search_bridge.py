@@ -12,6 +12,9 @@ import re
 import unicodedata
 
 import pandas as pd
+import psycopg
+
+from src.api.repository import fetch_all
 import requests
 from fastapi import APIRouter, HTTPException, Query
 
@@ -106,11 +109,34 @@ def bridge_options(query: str = Query(..., min_length=2, max_length=150)):
             "note": "Benzer adlar aynı araştırma konusu değildir; seçimi kullanıcı yapmalıdır."}
 
 
-@lru_cache(maxsize=1)
 def _v6_scores():
-    if not V6_CSV.is_file():
-        raise HTTPException(status_code=503, detail="V6 kayıtlı tahmin CSV bulunamadı.")
-    df = pd.read_csv(V6_CSV, dtype={"topic_id": str})
+
+    try:
+        rows = fetch_all("""
+            SELECT
+                topic_id,
+                status,
+                score,
+                expert
+            FROM public.topic_predictions_v6
+            WHERE year = 2025
+              AND prediction_year = 2026
+            ORDER BY topic_id
+        """)
+
+    except psycopg.Error as exc:
+        raise HTTPException(
+            status_code=503,
+            detail="V6 tahminleri veritabanindan alinamadi."
+        ) from exc
+
+    if not rows:
+        raise HTTPException(
+            status_code=503,
+            detail="V6 tahmin tablosu bos."
+        )
+
+    df = pd.DataFrame(rows)
     required = {"topic_id", "status", "score"}
     if not required.issubset(df.columns):
         raise HTTPException(status_code=503, detail="V6 tahmin CSV sütunları eksik.")
