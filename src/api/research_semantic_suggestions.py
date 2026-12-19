@@ -12,6 +12,8 @@ from functools import lru_cache
 import requests
 from fastapi import APIRouter, HTTPException, Query
 from src.ingestion.dynamic_topic_research import api_get
+from src.ingestion.resolve_research_query import LONG_QUERY_MIN_TERMS, key_terms
+from src.api.suggestion_predictions import attach_predictions
 
 router = APIRouter(tags=["ResearchRadar related topics"])
 STOP = {
@@ -101,11 +103,84 @@ def _get(session: requests.Session, path: str, params: dict | None = None) -> di
     return data
 
 
+WORKS_BASE_FILTER = "publication_year:2016-2025,type:article|preprint"
+WORKS_GROUP_LABELS = {
+    "topic": "Eşleşen yayınlarda en sık Topic'ler",
+    "keyword": "Eşleşen yayınlarda en sık Keyword'ler",
+}
+MAX_WORKS_OPTIONS = 6
+
+
+def _term_sets(terms: list[str]) -> list[list[str]]:
+    """All key terms first; if nothing matches, one bounded relaxation."""
+    sets = [terms]
+    relaxed = terms[:max(3, (len(terms) + 1) // 2)]
+    if len(relaxed) < len(terms):
+        sets.append(relaxed)
+    return sets
+
+
+def _group_options(kind: str, response: dict, total: int, terms: list[str]) -> list[dict]:
+    options = []
+    for row in response.get("group_by") or []:
+        if not isinstance(row, dict):
+            continue
+        raw_key = str(row.get("key") or "")
+        if raw_key.rstrip("/").split("/")[-1].casefold() == "unknown":
+            continue
+        entity_id = _identity(kind, raw_key)
+        name = str(row.get("key_display_name") or "")
+        try:
+            count = int(row.get("count") or 0)
+        except (TypeError, ValueError):
+            continue
+        if not entity_id or not name or count <= 0:
+            continue
+        options.append({
+            "kind": kind, "id": entity_id, "name": name,
+            "source": "works_aggregation",
+            "matched_works": count,
+            # Share of matching works; descriptive, not a probability.
+            "matched_share": round(count / total, 4) if total else None,
+            "search_terms": terms,
+        })
+    options.sort(key=lambda o: (-o["matched_works"], len(o["name"])))
+    return options[:MAX_WORKS_OPTIONS]
+
+
+def _works_aggregation(session: requests.Session, query: str) -> tuple[list[dict], dict | None]:
+    """Topics/Keywords of works whose title+abstract contain the query's key terms.
+
+    Topic (V6 unit) and Keyword (V8 unit) groups stay separate; counts of
+    different entities are never summed into one series or score.
+    """
+    terms = key_terms(query)
+    if not terms:
+        return [], None
+    for used in _term_sets(terms):
+        flt = WORKS_BASE_FILTER + ",title_and_abstract.search:" + " ".join(used)
+        topics = _get(session, "/works", {"filter": flt, "group_by": "primary_topic.id", "per_page": 50})
+        total = int((topics.get("meta") or {}).get("count") or 0)
+        if total == 0:
+            continue
+        keywords = _get(session, "/works", {"filter": flt, "group_by": "keywords.id", "per_page": 50})
+        groups = [
+            {"component": WORKS_GROUP_LABELS["topic"], "source": "works_aggregation",
+             "options": _group_options("topic", topics, total, used)},
+            {"component": WORKS_GROUP_LABELS["keyword"], "source": "works_aggregation",
+             "options": _group_options("keyword", keywords, total, used)},
+        ]
+        info = {"search_terms": used, "relaxed": used != terms, "matched_works": total}
+        return groups, info
+    return [], {"search_terms": terms, "relaxed": False, "matched_works": 0}
+
+
 @router.get("/research/related")
 def related(query: str = Query(..., min_length=3, max_length=150)):
     query = query.strip()
     components = _parts(query)
     groups = []
+    works_info = None
     with requests.Session() as session:
         for component in components:
             scored: dict[tuple[str, str], dict] = {}
@@ -132,9 +207,21 @@ def related(query: str = Query(..., min_length=3, max_length=150)):
                             scored[key] = new
             opts = sorted(scored.values(), key=lambda row: (-row["name_similarity"], -row["token_overlap"],
                                                          row["kind"] != "topic", len(row["name"])))[:6]
-            groups.append({"component": component, "options": opts})
-    return {"query": query, "components": groups,
-            "notice": "Öneriler metinsel benzerliğe dayanır; aynı bilimsel konu oldukları veya 2026'da yükselecekleri anlamına gelmez."}
+            groups.append({"component": component, "source": "name_similarity", "options": opts})
+        # Long titles rarely share words with short Topic/Keyword names, so the
+        # name match above finds little. Ask which Topics/Keywords the matching
+        # works are classified under instead.
+        no_name_match = not any(g["options"] for g in groups)
+        if len(key_terms(query)) >= LONG_QUERY_MIN_TERMS or no_name_match:
+            works_groups, works_info = _works_aggregation(session, query)
+            groups = works_groups + [g for g in groups if g["options"]]
+    predictions = attach_predictions(groups)
+    return {"query": query, "components": groups, "works_search": works_info,
+            "predictions": predictions,
+            "notice": ("Öneriler, adı sorguya benzeyen Topic/Keyword'lere veya sorgu terimlerini "
+                       "başlık/özetinde içeren yayınların OpenAlex sınıflandırmalarına dayanır. "
+                       "Aynı bilimsel konu oldukları ya da 2026'da yükselecekleri anlamına gelmez; "
+                       "yayın payı bir olasılık değildir.")}
 
 
 @router.get("/research/related/series")
