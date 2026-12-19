@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import {
   Activity, ArrowRight, ArrowUpRight, BarChart3, BookOpen, BookOpenText,
-  CheckCircle2, ChevronDown, ChevronLeft, ChevronRight, CircleHelp, Compass,
+  CheckCircle2, ChevronDown, ChevronLeft, ChevronRight, CircleHelp, Compass, Cpu,
   Database, Download, ExternalLink, Filter, FlaskConical, Globe2, Layers3, LayoutDashboard,
   LibraryBig, Menu, Network, Radar, RefreshCw, Search, ShieldCheck, Sparkles, TrendingUp,
   Zap,
@@ -12,8 +12,8 @@ import {
 } from 'recharts';
 import {
   ApiError, fromTopic, getHealth, getRadar, getRelatedSeries, getSuggestions, getTopics,
-  getTrend, getV6, getV7, getV7Radar, normalizeTrend, predictNewV6, resolveQuery,
-  type PredictionV6, type PredictionV7, type RadarRow, type ResearchResult,
+  getRisingTopics, getTrend, getV6, getV7, getV7Radar, normalizeTrend, predictNewV6, resolveQuery,
+  type PredictionV6, type PredictionV7, type RadarRow, type ResearchResult, type RisingScope, type RisingTopics,
   type SuggestedTopic, type Suggestions, type Topic, type V7RadarRow, type View, type YearPoint,
 } from './lib/api';
 import { count, fixed, growth } from './lib/format';
@@ -23,13 +23,15 @@ import { ShapPanel } from './ShapPanel';
 const yearsRange = '2016–2025';
 const initialView = (): View => {
   const current = window.location.hash.replace('#', '');
-  return current === 'explore' || current === 'catalog' || current === 'radar' ? current : 'overview';
+  return (['explore','catalog','radar','rising-cs','rising-global'] as string[]).includes(current) ? current as View : 'overview';
 };
 const navItems: {key:View;label:string;icon:typeof LayoutDashboard}[] = [
   {key:'overview',label:'Genel Bakış',icon:LayoutDashboard},
   {key:'explore',label:'Konu Keşfi',icon:Compass},
   {key:'catalog',label:'Konu Kataloğu',icon:LibraryBig},
   {key:'radar',label:'2026 Trend Radar',icon:Radar},
+  {key:'rising-cs',label:'CS · Yükselen 10 Konu',icon:Cpu},
+  {key:'rising-global',label:'Dünya · Yükselen 10 Konu',icon:TrendingUp},
 ];
 const COLORS = ['#578dff','#51d0e4','#867aff','#3ba7b6','#e9ad6e','#6d8cac'];
 
@@ -288,6 +290,35 @@ function RadarPage({rows,v7rows,onOpenTopic,onOpenKeyword}:{rows:RadarRow[];v7ro
   </div>;
 }
 
+const RISING_COPY:Record<RisingScope,{label:string;title:string;desc:string}>={
+  'computer-science':{label:'Computer Science · 2026',title:'Computer Science: yükselen 10 konu adayı',desc:"OpenAlex 'Computer Science' alanındaki konular, V6 Topic modelinin 2026 skoruna göre sıralanır. Skor sıralama içindir; olasılık veya kesin sonuç değildir."},
+  global:{label:'Tüm bilim alanları · 2026',title:'Dünyada yükselen ilk 10 konu adayı',desc:'Tüm bilim alanlarındaki konular, V6 Topic modelinin 2026 skoruna göre sıralanır. Skor sıralama içindir; olasılık veya kesin sonuç değildir.'},
+};
+function RisingTopicsPage({scope,onOpenTopic}:{scope:RisingScope;onOpenTopic:(t:Topic)=>void}) {
+  const [data,setData]=useState<RisingTopics|null>(null);
+  const [loading,setLoading]=useState(true);
+  const [error,setError]=useState('');
+  const load=useCallback(()=>{
+    let live=true;setLoading(true);setError('');
+    getRisingTopics(scope,10).then(d=>{if(live)setData(d)}).catch(e=>{if(live){setData(null);setError(e instanceof Error?e.message:'Sıralama alınamadı.')}}).finally(()=>{if(live)setLoading(false)});
+    return ()=>{live=false};
+  },[scope]);
+  useEffect(()=>load(),[load]);
+  const copy=RISING_COPY[scope];
+  const items=data?.items||[];
+  return <div className="page-enter"><HeaderText label={copy.label} title={copy.title} desc={copy.desc}/>
+    <div className="stat-grid three"><StatCard label="Değerlendirilen aday" value={data?count(data.candidate_pool):'—'} sub={scope==='global'?'Tüm alanlar · OpenAlex Topic':'Computer Science · OpenAlex Topic'} icon={Layers3}/><StatCard label="Listelenen" value={data?String(data.returned):'—'} sub="En yüksek V6 sıralama skoru" icon={TrendingUp}/><StatCard label="Tahmin yılı" value={data?String(data.target_year):'2026'} sub={`${data?.feature_year??2025} verisine dayalı`} icon={Radar}/></div>
+    <div className="panel" style={{marginTop:21,padding:20}}>
+      <Notice text={`${scope==='global'?'Alan filtresi uygulanmaz; V6 tahmini bulunan tüm konular sıralanır.':"OpenAlex 'field' değeri 'Computer Science' olan konular (OpenAlex field 17, domain: Physical Sciences)."} Sıralama ResearchRadar'ın 1.500 konuluk OpenAlex Topic örneklemi içindedir (her domain için 375 konu); OpenAlex'teki tüm konular değildir.`}/>
+      {loading?<Loading text="Sıralama veritabanından getiriliyor..."/>:error?<div style={{marginTop:16}}><Notice tone="error" text={error}/><button className="secondary-btn" style={{marginTop:12}} onClick={load}><RefreshCw size={14}/>Tekrar dene</button></div>:
+      <div className="table-wrap" style={{marginTop:16}}><table className="data-table"><thead><tr><th>Sıra</th><th>Araştırma konusu</th><th>{scope==='global'?'Bilim alanı':'Alt alan'}</th><th>Sıralama skoru</th><th>2024 → 2025 yayın</th><th>Sinyal</th><th/></tr></thead><tbody>
+        {items.map(row=>{const sig=rankingSignal(row.score,.5);return <tr key={row.topic_id} onClick={()=>onOpenTopic({topic_id:row.topic_id,topic_name:row.topic_name,domain:row.domain||undefined})}><td style={{color:'#728cb0'}}>{String(row.rank).padStart(2,'0')}</td><td><strong style={{fontWeight:750}}>{row.topic_name}</strong><div className="table-sub">{row.topic_id}</div></td><td style={{color:'#8b9fba'}}>{scope==='global'?row.field:row.subfield||row.field}</td><td style={{color:'#9ac7ff',fontWeight:800,fontFamily:'Space Grotesk'}}>{fixed(row.score,4)}</td><td style={{color:'#8b9fba'}}>{growth(row.growth_2025_pct)}<div className="table-sub">{count(row.publication_count_2024)} → {count(row.publication_count_2025)}</div></td><td><Badge tone={sig.tone}>{sig.label}</Badge></td><td><ArrowUpRight size={15} color="#829ec2"/></td></tr>})}
+      </tbody></table>{!items.length?<Empty title="Sıralama bulunamadı" text="Bu kapsamda V6 tahmini bulunan konu yok."/>:null}</div>}
+      <p className="panel-sub" style={{marginTop:14}}>Hedef: gelecek yıl yayın büyümesinin pozitif ve alan medyanının en az 5 yüzde puan üzerinde olması (V6 Topic). Anahtar kavram (V8 Keyword) skorlarıyla karşılaştırılmaz. Satıra tıklayarak konunun yayın geçmişini ve SHAP açıklamasını açabilirsin.</p>
+    </div>
+  </div>;
+}
+
 export default function App() {
   const [view,setView]=useState<View>(initialView);
   const [sidebarOpen,setSidebarOpen]=useState(false);
@@ -304,7 +335,7 @@ export default function App() {
   const [error,setError]=useState('');
   const [toast,setToast]=useState('');
   const searchToken=useRef(0);
-  const titleMap:Record<View,string>={overview:'Genel Bakış',explore:'Konu Keşfi',catalog:'Konu Kataloğu',radar:'2026 Trend Radar'};
+  const titleMap:Record<View,string>={overview:'Genel Bakış',explore:'Konu Keşfi',catalog:'Konu Kataloğu',radar:'2026 Trend Radar','rising-cs':'CS · Yükselen 10 Konu','rising-global':'Dünya · Yükselen 10 Konu'};
   const navigate=useCallback((v:View)=>{setView(v);window.location.hash=v;setSidebarOpen(false);window.scrollTo({top:0,behavior:'smooth'});},[]);
   useEffect(()=>{const onHash=()=>setView(initialView());window.addEventListener('hashchange',onHash);return()=>window.removeEventListener('hashchange',onHash)},[]);
   useEffect(()=>{
@@ -347,6 +378,7 @@ export default function App() {
         {view==='overview'?<Overview topics={topics} radar={radar} navigate={navigate} onOpenTopic={openTopic} online={online}/>:
          view==='explore'?<Explore query={query} setQuery={setQuery} onSubmit={submitQuery} busy={busy} result={result} suggestions={suggestions} suggestLoading={suggestLoading} onShowSuggestions={()=>void getRelated(result?.query||query)} onPickSuggestion={openRelated} error={error}/>:
          view==='catalog'?<Catalog topics={topics} onOpenTopic={openTopic} loading={catalogLoading}/>:
+         view==='rising-cs'||view==='rising-global'?<RisingTopicsPage key={view} scope={view==='rising-cs'?'computer-science':'global'} onOpenTopic={openTopic}/>:
          <RadarPage rows={radar} v7rows={v7Radar} onOpenTopic={openTopic} onOpenKeyword={openKeyword}/>}
         <div className="footer"><span>© 2026 ResearchRadar · Akademik araştırma keşfi</span><span style={{display:'flex',alignItems:'center',gap:7}}><CircleHelp size={13}/>Tahmin skorları olasılık değildir.</span><span>OpenAlex · {yearsRange}</span></div>
       </div>

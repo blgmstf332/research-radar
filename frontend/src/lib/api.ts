@@ -1,4 +1,5 @@
-export type View = 'overview' | 'explore' | 'catalog' | 'radar';
+export type View = 'overview' | 'explore' | 'catalog' | 'radar' | 'rising-cs' | 'rising-global';
+export type RisingScope = 'computer-science' | 'global';
 export type YearPoint = { year: number; publication_count: number; growth_pct?: number | null };
 export type Topic = { topic_id: string; topic_name: string; domain?: string };
 export type RadarRow = { topic_id: string; topic_name: string; domain: string; score: number; expert?: string };
@@ -106,3 +107,14 @@ export function fromTopic(t: Topic, yearly_data: YearPoint[]): ResearchResult {
 }
 export type V7RadarRow = {threshold?:number; keyword_id: string; keyword_name: string; model_score: number; candidate_status: string; observed_trend?: {growth_2025_pct?:number}};
 export const getV7Radar = () => request<{predictions: V7RadarRow[]}>('/predictions/v8/keywords', {limit:400}, 60000);
+export type RisingTopic = {
+  rank: number; topic_id: string; topic_name: string; domain?: string | null; field?: string | null; subfield?: string | null;
+  score: number; expert?: string | null; prediction?: number | null;
+  publication_count_2024?: number | null; publication_count_2025?: number | null; growth_2025_pct?: number | null; growth_3y_pct?: number | null;
+};
+export type RisingTopics = {
+  scope: RisingScope; scope_label: string; scope_definition: string; model: string; target: string;
+  feature_year: number; target_year: number; score_type: string; score_calibrated: boolean;
+  candidate_pool: number; coverage_note: string; note: string; returned: number; items: RisingTopic[];
+};
+export const getRisingTopics = (scope: RisingScope, limit = 10) => request<RisingTopics>('/rankings/v6/rising-topics', {scope, limit}, 30000);
