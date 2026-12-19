@@ -11,7 +11,7 @@ import {
   XAxis, YAxis,
 } from 'recharts';
 import {
-  ApiError, fromTopic, getHealth, getRadar, getRelatedSeries, getSuggestions, getTopics,
+  ApiError, fromTopic, getHealth, getLiveKeywordVerdict, getRadar, getRelatedSeries, getSuggestions, getTopics,
   getRisingKeywords, getRisingTopics, getTrend, getV6, getV7, getV7Radar, normalizeTrend, predictNewV6, resolveQuery,
   type PredictionV6, type PredictionV7, type RadarRow, type ResearchResult, type RisingKeywords, type RisingScope, type RisingTopics,
   type KeywordVerdict, type SavedPrediction, type SuggestedTopic, type Suggestions, type Topic, type V7RadarRow, type View, type YearPoint,
@@ -177,19 +177,31 @@ const VERDICT_STYLE:Record<KeywordVerdict['verdict'],{color:string;bg:string;bor
   unavailable:{color:'#99abc4',bg:'#141f31',border:'#33445e',icon:Minus},
 };
 
-function KeywordVerdictCard({verdict,loading}:{verdict?:KeywordVerdict;loading:boolean}) {
-  if(loading&&!verdict)return <div className="panel" style={{marginTop:16,padding:'18px 22px',color:'#8ca3c1',fontSize:12}}>Anahtar kelimelere göre 2026 sinyali hesaplanıyor...</div>;
-  if(!verdict)return null;
-  const st=VERDICT_STYLE[verdict.verdict]||VERDICT_STYLE.unavailable;
+function KeywordVerdictCard({verdict:base,loading}:{verdict?:KeywordVerdict;loading:boolean}) {
+  const ids=(base?.live_keyword_ids||[]).join(',');
+  const [live,setLive]=useState<KeywordVerdict|null>(null);
+  const [liveBusy,setLiveBusy]=useState(false);
+  useEffect(()=>{
+    setLive(null);if(!ids){setLiveBusy(false);return;}
+    let alive=true;setLiveBusy(true);
+    getLiveKeywordVerdict(ids).then(v=>{if(alive)setLive(v)}).catch(()=>{}).finally(()=>{if(alive)setLiveBusy(false)});
+    return()=>{alive=false};
+  },[ids]);
+  if(loading&&!base)return <div className="panel" style={{marginTop:16,padding:'18px 22px',color:'#8ca3c1',fontSize:12}}>Anahtar kelimelere göre 2026 sinyali hesaplanıyor...</div>;
+  if(!base)return null;
+  const verdict:KeywordVerdict=live?.available?live:base.available?base:(live||base);
+  const pending=liveBusy&&!verdict.available;
+  const st=pending?VERDICT_STYLE.unavailable:(VERDICT_STYLE[verdict.verdict]||VERDICT_STYLE.unavailable);
   const Icon=st.icon;
   const names=(verdict.keywords||[]).slice(0,4).map(k=>k.name).join(', ');
   return <div className="panel" style={{marginTop:16,padding:'20px 22px',background:st.bg,borderColor:st.border,display:'flex',alignItems:'center',gap:18}}>
-    <span style={{width:46,height:46,borderRadius:13,display:'grid',placeItems:'center',background:'#0b1422',border:`1px solid ${st.border}`,flexShrink:0}}><Icon size={22} color={st.color}/></span>
+    <span style={{width:46,height:46,borderRadius:13,display:'grid',placeItems:'center',background:'#0b1422',border:`1px solid ${st.border}`,flexShrink:0}}>{pending?<RefreshCw size={20} color={st.color} className="spin"/>:<Icon size={22} color={st.color}/>}</span>
     <div style={{minWidth:0}}>
-      <div style={{fontSize:11,letterSpacing:'.08em',textTransform:'uppercase',color:'#8ca3c1',fontWeight:700}}>Anahtar kelimelere göre 2026</div>
-      <div style={{fontFamily:'Space Grotesk',fontSize:24,fontWeight:700,letterSpacing:'-.03em',color:st.color,margin:'3px 0 4px'}}>{verdict.available?`Bu başlık: ${verdict.text}`:verdict.text}</div>
-      <div style={{fontSize:12,color:'#aac3df'}}>{verdict.detail}{names?`: ${names}`:''}</div>
-      <div style={{fontSize:10,color:'#6f87a6',marginTop:5}}>Kayıtlı V8 sıralama sinyali; olasılık değildir.</div>
+      <div style={{fontSize:11,letterSpacing:'.08em',textTransform:'uppercase',color:'#8ca3c1',fontWeight:700}}>{verdict.header||'Anahtar kelimelere göre 2026'}</div>
+      <div style={{fontFamily:'Space Grotesk',fontSize:24,fontWeight:700,letterSpacing:'-.03em',color:st.color,margin:'3px 0 4px'}}>{pending?'Hesaplanıyor…':verdict.available?`Bu başlık: ${verdict.text}`:verdict.text}</div>
+      <div style={{fontSize:12,color:'#aac3df'}}>{pending?'İlgili anahtar kelimeler için mevcut V8 modeli canlı çalıştırılıyor (1-2 dk sürebilir).':<>{verdict.detail}{names?`: ${names}`:''}</>}</div>
+      {liveBusy&&!pending?<div style={{fontSize:10.5,color:'#8aa3c2',marginTop:5}}>Anahtar kelimeler için canlı V8 hesaplanıyor; sonuç gelince bu kart güncellenecek.</div>:null}
+      {pending?null:<div style={{fontSize:10,color:'#6f87a6',marginTop:5}}>{verdict.note||'Sıralama sinyali; olasılık değildir.'}</div>}
     </div>
   </div>;
 }

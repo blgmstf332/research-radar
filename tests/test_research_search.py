@@ -224,3 +224,57 @@ def test_related_returns_keyword_verdict(monkeypatch):
     # diabetic-retinopathy is positive; fundus has no saved V8 prediction.
     assert v["verdict"] == "rising" and v["evaluated"] == 1 and v["positive"] == 1
     assert v["keywords"][0]["id"] == "diabetic-retinopathy"
+
+
+def _tp(label, rank=10, pool=1497):
+    return {"kind": "topic", "id": f"T{rank}", "name": "t",
+            "prediction": {"available": True, "label": label, "rank": rank, "pool": pool}}
+
+
+def test_verdict_falls_back_to_saved_v6_topics_and_requests_live_v8():
+    groups = [
+        {"source": "works_aggregation", "options": [_tp("rising_candidate", 400), _tp("strong_candidate", 20)]},
+        {"source": "works_aggregation", "options": [
+            {"kind": "keyword", "id": "microplastics", "name": "Microplastics", "prediction": {"available": False}},
+            {"kind": "keyword", "id": "marine-pollution", "name": "Marine pollution", "prediction": {"available": False}},
+        ]},
+    ]
+    v = saved.keyword_verdict(groups)
+    assert v["basis"] == "topic_v6_saved" and v["verdict"] == "rising"
+    assert v["live_keyword_ids"] == ["microplastics", "marine-pollution"]
+    assert "V6" in v["note"]
+
+
+def test_saved_v8_evidence_skips_live_request():
+    groups = [{"source": "works_aggregation", "options": [
+        _kw("rising_candidate", 5), {"kind": "keyword", "id": "x", "name": "x", "prediction": {"available": False}}]}]
+    v = saved.keyword_verdict(groups)
+    assert v["basis"] == "keyword_v8_saved" and v["live_keyword_ids"] == []
+
+
+def test_live_keyword_verdict_endpoint_uses_existing_v8(monkeypatch):
+    import src.api.v8_keyword_predictions as v8
+
+    calls = []
+
+    def fake_keyword(slug):
+        calls.append(slug)
+        if slug == "microplastics":
+            return {"prediction_available": True, "model_score": 0.6, "threshold": 0.25, "keyword_name": "microplastics"}
+        if slug == "marine-pollution":
+            return {"prediction_available": True, "model_score": 0.4, "threshold": 0.25, "keyword_name": "marine pollution"}
+        return {"prediction_available": False, "reason": "2025 veya geçmiş yayın verileri yetersiz."}
+
+    monkeypatch.setattr(v8, "keyword", fake_keyword)
+    monkeypatch.setattr(saved, "catalog_rank", lambda score: (10 if score > 0.5 else 120, 335))
+    res = client.get("/research/keyword-verdict/live", params={"ids": "microplastics,marine-pollution,plastic-debris,extra"})
+    assert res.status_code == 200
+    v = res.json()
+    assert calls == ["microplastics", "marine-pollution", "plastic-debris"]  # max 3
+    assert v["basis"] == "keyword_v8_live" and v["verdict"] == "rising"
+    assert v["positive"] == 2 and v["evaluated"] == 2 and len(v["skipped"]) == 1
+    assert {k["label"] for k in v["keywords"]} == {"strong_candidate", "rising_candidate"}
+
+
+def test_live_keyword_verdict_rejects_bad_ids():
+    assert client.get("/research/keyword-verdict/live", params={"ids": "Bad ID!"}).status_code == 400

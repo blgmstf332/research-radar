@@ -181,6 +181,7 @@ button:disabled {cursor:not-allowed;opacity:.48;}
 .empty-state p {font-size:12px;line-height:1.55;margin:0;max-width:340px;}
 .loading-spinner {height:17px;width:17px;border-radius:50%;border:2px solid #83a5d04b;border-top-color:#77b3ff;animation:spin .8s linear infinite;}
 @keyframes spin{to{transform:rotate(360deg)}}
+.spin {animation:spin 1s linear infinite;}
 .skeleton {background:linear-gradient(90deg,#192740,#233654,#192740);background-size:200% 100%;animation:pulse 1.6s ease infinite;border-radius:9px;}
 @keyframes pulse{from{background-position:200% 0}to{background-position:-200% 0}}
 .footer {margin-top:36px;display:flex;gap:10px;align-items:center;justify-content:space-between;border-top:1px solid #1d2a3b;padding-top:19px;font-size:10px;color:#607797;}

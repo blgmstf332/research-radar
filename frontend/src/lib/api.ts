@@ -48,7 +48,7 @@ export type SuggestedTopic = { kind: 'topic' | 'keyword'; id: string; name: stri
 export type SavedPrediction = { available: boolean; model?: 'V6' | 'V8'; score?: number; rank?: number; pool?: number; threshold?: number | null; label?: 'strong_candidate' | 'rising_candidate' | 'lower_signal' | 'unlabeled'; label_text?: string; basis?: string; reason?: string };
 export type RisingItem = { id: string; name: string; label?: string; rank: number; pool: number };
 export type Suggestions = { query: string; components: { component: string; source?: string; options: SuggestedTopic[] }[]; notice?: string; works_search?: { search_terms: string[]; relaxed: boolean; matched_works: number } | null; predictions?: { available: boolean; rising_topics: RisingItem[]; rising_keywords: RisingItem[]; note?: string | null }; keyword_verdict?: KeywordVerdict };
-export type KeywordVerdict = { available: boolean; verdict: 'rising' | 'weak' | 'mixed' | 'unavailable'; text: string; detail: string; positive?: number; evaluated?: number; mean_rank_percentile?: number; keywords?: { id: string; name: string; label: string; rank: number; pool: number }[] };
+export type KeywordVerdict = { available: boolean; basis?: 'keyword_v8_saved' | 'keyword_v8_live' | 'topic_v6_saved' | null; header?: string; note?: string; live_keyword_ids?: string[]; verdict: 'rising' | 'weak' | 'mixed' | 'unavailable'; text: string; detail: string; positive?: number; evaluated?: number; mean_rank_percentile?: number; keywords?: { id: string; name: string; label: string; rank: number; pool: number }[] };
 
 export class ApiError extends Error {
   status: number;
@@ -89,6 +89,7 @@ export const getV6 = (id: string) => request<PredictionV6>(`/predictions/v6/${en
 export const predictNewV6 = (id: string) => request<PredictionV6>('/research/predict-topic-v6', {topic_id: id}, 180000);
 export const getV7 = (id: string) => request<PredictionV7>(`/predictions/v8/keywords/${encodeURIComponent(id)}`, undefined, 180000);
 export const getSuggestions = (query: string) => request<Suggestions>('/research/related', {query}, 150000);
+export const getLiveKeywordVerdict = (ids: string) => request<KeywordVerdict>('/research/keyword-verdict/live', {ids}, 300000);
 export const getRelatedSeries = (kind: string, entity_id: string) => request<ResearchResult>('/research/related/series', {kind,entity_id}, 120000);
 export const getRadar = async (): Promise<RadarRow[]> => {
   const resp = await fetch('/radar-v6.json', {cache:'no-store'});

@@ -9,11 +9,17 @@ import re
 import unicodedata
 from functools import lru_cache
 
+import psycopg
 import requests
 from fastapi import APIRouter, HTTPException, Query
 from src.ingestion.dynamic_topic_research import api_get
 from src.ingestion.resolve_research_query import LONG_QUERY_MIN_TERMS, key_terms
-from src.api.suggestion_predictions import attach_predictions, keyword_verdict
+from src.api.suggestion_predictions import (
+    MAX_LIVE_KEYWORDS,
+    attach_predictions,
+    keyword_verdict,
+    live_keyword_verdict,
+)
 
 router = APIRouter(tags=["ResearchRadar related topics"])
 STOP = {
@@ -266,3 +272,28 @@ def related_series(kind: str = Query(..., pattern="^(topic|keyword)$"),
         "data_status": "ok" if total else "no_publications",
         "source_note": "OpenAlex sınıflandırılmış " + kind + " makaleleri; başlık araması değildir.",
     }
+
+
+@router.get("/research/keyword-verdict/live")
+def keyword_verdict_live(ids: str = Query(..., min_length=1, max_length=500)):
+    """Run the EXISTING V8 model on up to 3 related keywords without saved output.
+
+    Delegates to /predictions/v8/keywords/{id} (same features, model, 7-day
+    cache); nothing is trained or re-fitted here.
+    """
+    from src.api.v8_keyword_predictions import keyword as v8_keyword
+
+    slugs = [x.strip().lower() for x in ids.split(",") if x.strip()]
+    slugs = list(dict.fromkeys(slugs))[:MAX_LIVE_KEYWORDS]
+    if not slugs or any(_identity("keyword", s) != s for s in slugs):
+        raise HTTPException(400, detail="Geçersiz keyword kimliği.")
+    results = []
+    for slug in slugs:
+        try:
+            results.append((slug, v8_keyword(slug)))
+        except HTTPException as exc:
+            results.append((slug, {"prediction_available": False, "reason": str(exc.detail)}))
+    try:
+        return live_keyword_verdict(results)
+    except psycopg.Error as exc:
+        raise HTTPException(503, detail="V8 kataloğu veritabanından okunamadı.") from exc
