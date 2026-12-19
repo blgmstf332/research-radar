@@ -402,3 +402,14 @@ app.include_router(rr_related_router)
 from src.api.v8_keyword_predictions import router as v8_keyword_router
 
 app.include_router(v8_keyword_router)
+
+# V6 yukselen konu siralamalari (Computer Science ve tum alanlar)
+from src.api.rising_topics import router as rising_topics_router
+
+app.include_router(rising_topics_router)
+
+
+# V8 yukselen keyword siralamalari (Computer Science ve tum alanlar)
+from src.api.rising_keywords import router as rising_keywords_router
+
+app.include_router(rising_keywords_router)
