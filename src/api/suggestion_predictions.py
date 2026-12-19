@@ -187,28 +187,24 @@ def attach_predictions(groups: list[dict]) -> dict:
 VERDICT_AGREEMENT = 2 / 3
 
 
-def keyword_verdict(groups: list[dict]) -> dict:
-    """One plain-language signal for a long query, from its related Keywords.
+LABELS = ("strong_candidate", "rising_candidate", "lower_signal")
+MAX_LIVE_KEYWORDS = 3
+BASIS_NOTE = {
+    "keyword_v8_saved": "Kayıtlı V8 sıralama sinyali; olasılık değildir.",
+    "keyword_v8_live": "Mevcut V8 modeliyle canlı hesaplandı; sıralama sinyali, olasılık değildir.",
+    "topic_v6_saved": "İlgili Topic'lerin kayıtlı V6 sıralama sinyali; olasılık değildir.",
+}
+BASIS_HEADER = {
+    "keyword_v8_saved": "Anahtar kelimelere göre 2026",
+    "keyword_v8_live": "Anahtar kelimelere göre 2026",
+    "topic_v6_saved": "İlgili konulara göre 2026",
+}
 
-    Uses only saved V8 2026 outputs of the Keywords suggested from matching
-    works (name-similarity Keywords as fallback). Majority rule on the model's
-    own decisions; not a prediction for the query itself and not a probability.
-    """
-    def keyword_options(source: str | None) -> list[dict]:
-        return [o for g in groups if source is None or g.get("source") == source
-                for o in g.get("options") or [] if o.get("kind") == "keyword"]
 
-    options = keyword_options("works_aggregation") or keyword_options(None)
-    scored = [o for o in options if (o.get("prediction") or {}).get("available")
-              and o["prediction"].get("label") in ("strong_candidate", "rising_candidate", "lower_signal")]
-    if not scored:
-        return {"available": False, "verdict": "unavailable",
-                "text": "Değerlendirilemedi",
-                "detail": "İlgili anahtar kelimelerin hiçbiri için kayıtlı V8 2026 tahmini yok."}
-
-    positive = [o for o in scored if o["prediction"]["label"] != "lower_signal"]
-    share = len(positive) / len(scored)
-    mean_pct = sum(o["prediction"]["rank"] / o["prediction"]["pool"] for o in scored) / len(scored)
+def _majority(items: list[dict], basis: str, unit: str) -> dict:
+    """items: [{id, name, label, rank, pool}] from ONE model; majority rule."""
+    positive = [x for x in items if x["label"] != "lower_signal"]
+    share = len(positive) / len(items)
     if share >= VERDICT_AGREEMENT:
         verdict, text = "rising", "Yükselen"
     elif share <= 1 - VERDICT_AGREEMENT:
@@ -219,12 +215,99 @@ def keyword_verdict(groups: list[dict]) -> dict:
         "available": True,
         "verdict": verdict,
         "text": text,
+        "basis": basis,
+        "header": BASIS_HEADER[basis],
+        "note": BASIS_NOTE[basis],
         "positive": len(positive),
-        "evaluated": len(scored),
-        "mean_rank_percentile": round(100 * mean_pct, 1),
-        "keywords": [{"id": o["id"], "name": o["name"],
-                      "label": o["prediction"]["label"],
-                      "rank": o["prediction"]["rank"], "pool": o["prediction"]["pool"]}
-                     for o in scored],
-        "detail": f"İlgili anahtar kelimelerde {len(positive)}/{len(scored)} yükselen aday",
+        "evaluated": len(items),
+        "mean_rank_percentile": round(100 * sum(x["rank"] / x["pool"] for x in items) / len(items), 1),
+        "keywords": items,
+        "detail": f"İlgili {unit} {len(positive)}/{len(items)} yükselen aday",
     }
+
+
+def _saved_items(options: list[dict]) -> list[dict]:
+    out = []
+    for o in options:
+        p = o.get("prediction") or {}
+        if p.get("available") and p.get("label") in LABELS:
+            out.append({"id": o["id"], "name": o["name"], "label": p["label"],
+                        "rank": p["rank"], "pool": p["pool"]})
+    return out
+
+
+def keyword_verdict(groups: list[dict]) -> dict:
+    """One plain-language signal for a long query.
+
+    Order of evidence, never mixed in one verdict:
+    1. saved V8 2026 outputs of the related Keywords;
+    2. otherwise saved V6 2026 outputs of the related Topics.
+    Related Keywords without a saved V8 output are listed in
+    `live_keyword_ids` so the client can ask for a live V8 run with the
+    existing model (/research/keyword-verdict/live). Majority rule on the
+    model's own decisions; not a probability, not a score for the query.
+    """
+    def options_of(kind: str) -> list[dict]:
+        works = [o for g in groups if g.get("source") == "works_aggregation"
+                 for o in g.get("options") or [] if o.get("kind") == kind]
+        return works or [o for g in groups for o in g.get("options") or [] if o.get("kind") == kind]
+
+    keywords, topics = options_of("keyword"), options_of("topic")
+    live_ids = [o["id"] for o in keywords
+                if not (o.get("prediction") or {}).get("available")][:MAX_LIVE_KEYWORDS]
+
+    saved_kw = _saved_items(keywords)
+    if saved_kw:
+        result = _majority(saved_kw, "keyword_v8_saved", "anahtar kelimelerde")
+    else:
+        saved_topics = _saved_items(topics)
+        if saved_topics:
+            result = _majority(saved_topics, "topic_v6_saved", "Topic'lerde")
+        else:
+            result = {"available": False, "verdict": "unavailable", "text": "Değerlendirilemedi",
+                      "basis": None, "header": BASIS_HEADER["keyword_v8_saved"],
+                      "note": "Kayıtlı V6/V8 tahmini bulunamadı.",
+                      "detail": "İlgili anahtar kelime ve konuların hiçbiri için kayıtlı 2026 tahmini yok."}
+    # Live V8 only helps when no saved keyword evidence exists.
+    result["live_keyword_ids"] = [] if saved_kw else live_ids
+    return result
+
+
+def catalog_rank(score: float) -> tuple[int, int]:
+    """Where a live V8 score would sit in the saved 2026 V8 ranking."""
+    rows = fetch_all(
+        """
+        SELECT COUNT(*) FILTER (WHERE model_score > %(score)s) AS above,
+               COUNT(*) AS pool
+        FROM public.keyword_predictions_v8
+        WHERE year = %(feature_year)s AND prediction_year = %(target_year)s
+          AND model_score IS NOT NULL AND model_score <> 'NaN'::double precision
+        """,
+        {"score": score, "feature_year": FEATURE_YEAR, "target_year": TARGET_YEAR},
+    )
+    row = rows[0]
+    pool = int(row["pool"])
+    return min(int(row["above"]) + 1, max(pool, 1)), pool
+
+
+def live_keyword_verdict(results: list[tuple[str, dict]]) -> dict:
+    """Verdict from live V8 outputs: [(keyword_id, v8 payload or failure)]."""
+    items, skipped = [], []
+    for slug, r in results:
+        score, threshold = r.get("model_score"), r.get("threshold")
+        if not r.get("prediction_available") or score is None or threshold is None:
+            skipped.append({"id": slug, "reason": r.get("reason") or "V8 tahmini üretilemedi."})
+            continue
+        score, threshold = float(score), float(threshold)
+        rank, pool = catalog_rank(score)
+        label, _ = _label(score >= threshold, rank, pool)
+        items.append({"id": slug, "name": str(r.get("keyword_name") or slug.replace("-", " ")),
+                      "label": label, "rank": rank, "pool": pool, "score": round(score, 5)})
+    if not items:
+        return {"available": False, "verdict": "unavailable", "text": "Değerlendirilemedi",
+                "basis": "keyword_v8_live", "header": BASIS_HEADER["keyword_v8_live"],
+                "note": BASIS_NOTE["keyword_v8_live"], "skipped": skipped,
+                "detail": "İlgili anahtar kelimeler için canlı V8 tahmini üretilemedi (yetersiz yayın/atıf verisi)."}
+    result = _majority(items, "keyword_v8_live", "anahtar kelimelerde")
+    result["skipped"] = skipped
+    return result
