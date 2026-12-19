@@ -118,3 +118,13 @@ export type RisingTopics = {
   candidate_pool: number; coverage_note: string; note: string; returned: number; items: RisingTopic[];
 };
 export const getRisingTopics = (scope: RisingScope, limit = 10) => request<RisingTopics>('/rankings/v6/rising-topics', {scope, limit}, 30000);
+export type RisingKeyword = V7RadarRow & {
+  rank: number; prior_peak?: number; required_next_count?: number;
+  observed_trend?: {publication_count_2024?: number; publication_count_2025?: number; growth_2025_pct?: number};
+};
+export type RisingKeywords = {
+  scope: RisingScope; scope_label: string; scope_definition: string; model: string; target: string;
+  feature_year: number; target_year: number; threshold: number; score_type: string; score_calibrated: boolean;
+  candidate_pool: number; note: string; returned: number; items: RisingKeyword[];
+};
+export const getRisingKeywords = (scope: RisingScope, limit = 10) => request<RisingKeywords>('/rankings/v8/rising-keywords', {scope, limit}, 60000);
