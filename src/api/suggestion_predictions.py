@@ -181,3 +181,50 @@ def attach_predictions(groups: list[dict]) -> dict:
         "tahmin ettiği için birleştirilmez. Sorgunun kendisi için tek bir tahmin üretilmez."
     )
     return summary
+
+
+# Share of related keywords that must agree before a direction is stated.
+VERDICT_AGREEMENT = 2 / 3
+
+
+def keyword_verdict(groups: list[dict]) -> dict:
+    """One plain-language signal for a long query, from its related Keywords.
+
+    Uses only saved V8 2026 outputs of the Keywords suggested from matching
+    works (name-similarity Keywords as fallback). Majority rule on the model's
+    own decisions; not a prediction for the query itself and not a probability.
+    """
+    def keyword_options(source: str | None) -> list[dict]:
+        return [o for g in groups if source is None or g.get("source") == source
+                for o in g.get("options") or [] if o.get("kind") == "keyword"]
+
+    options = keyword_options("works_aggregation") or keyword_options(None)
+    scored = [o for o in options if (o.get("prediction") or {}).get("available")
+              and o["prediction"].get("label") in ("strong_candidate", "rising_candidate", "lower_signal")]
+    if not scored:
+        return {"available": False, "verdict": "unavailable",
+                "text": "Değerlendirilemedi",
+                "detail": "İlgili anahtar kelimelerin hiçbiri için kayıtlı V8 2026 tahmini yok."}
+
+    positive = [o for o in scored if o["prediction"]["label"] != "lower_signal"]
+    share = len(positive) / len(scored)
+    mean_pct = sum(o["prediction"]["rank"] / o["prediction"]["pool"] for o in scored) / len(scored)
+    if share >= VERDICT_AGREEMENT:
+        verdict, text = "rising", "Yükselen"
+    elif share <= 1 - VERDICT_AGREEMENT:
+        verdict, text = "weak", "Yükseliş sinyali zayıf"
+    else:
+        verdict, text = "mixed", "Belirsiz"
+    return {
+        "available": True,
+        "verdict": verdict,
+        "text": text,
+        "positive": len(positive),
+        "evaluated": len(scored),
+        "mean_rank_percentile": round(100 * mean_pct, 1),
+        "keywords": [{"id": o["id"], "name": o["name"],
+                      "label": o["prediction"]["label"],
+                      "rank": o["prediction"]["rank"], "pool": o["prediction"]["pool"]}
+                     for o in scored],
+        "detail": f"İlgili anahtar kelimelerde {len(positive)}/{len(scored)} yükselen aday",
+    }

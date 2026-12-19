@@ -199,3 +199,28 @@ def test_labels_positive_outside_top_decile_is_plain_candidate():
     assert saved._label(True, 151, 1500) == ("rising_candidate", "Yükselen aday")
     assert saved._label(True, 150, 1500)[0] == "strong_candidate"
     assert saved._label(False, 1, 1500)[0] == "lower_signal"
+
+
+def _kw(label, rank=10, pool=335, available=True):
+    p = {"available": available}
+    if available:
+        p.update(label=label, rank=rank, pool=pool)
+    return {"kind": "keyword", "id": f"k{rank}{label}", "name": "k", "prediction": p}
+
+
+def test_keyword_verdict_majority_rules():
+    g = lambda *opts: [{"source": "works_aggregation", "options": list(opts)}]
+    assert saved.keyword_verdict(g(_kw("strong_candidate", 1), _kw("rising_candidate", 50), _kw("lower_signal", 300)))["verdict"] == "rising"
+    assert saved.keyword_verdict(g(_kw("lower_signal", 200), _kw("lower_signal", 300), _kw("rising_candidate", 40)))["verdict"] == "weak"
+    assert saved.keyword_verdict(g(_kw("lower_signal", 200), _kw("rising_candidate", 40)))["verdict"] == "mixed"
+    v = saved.keyword_verdict(g(_kw("x", available=False)))
+    assert v["verdict"] == "unavailable" and v["available"] is False
+
+
+def test_related_returns_keyword_verdict(monkeypatch):
+    fake = FakeOpenAlex(works_total=200)
+    _patch(monkeypatch, fake)
+    v = client.get("/research/related", params={"query": LONG}).json()["keyword_verdict"]
+    # diabetic-retinopathy is positive; fundus has no saved V8 prediction.
+    assert v["verdict"] == "rising" and v["evaluated"] == 1 and v["positive"] == 1
+    assert v["keywords"][0]["id"] == "diabetic-retinopathy"
