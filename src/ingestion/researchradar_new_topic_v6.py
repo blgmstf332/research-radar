@@ -22,6 +22,9 @@ import joblib
 import numpy as np
 import pandas as pd
 import requests
+import psycopg
+
+from src.api.repository import fetch_all
 
 from src.ingestion.dynamic_topic_research import api_get
 from src.ingestion.resolve_research_query import resolve
@@ -199,7 +202,30 @@ def publication_features(counts: dict[int, int]) -> dict:
 
 
 def domain_percentile(domain: str, new_growth: float, topic_id: str) -> float:
-    base = pd.read_csv(V6_FEATURES, dtype={"topic_id": str})
+
+    try:
+        rows = fetch_all("""
+            SELECT
+                topic_id,
+                domain,
+                year,
+                growth_1y_pct
+            FROM public.topic_year_features
+            WHERE year = 2025
+            ORDER BY topic_id
+        """)
+
+    except psycopg.Error as exc:
+        raise RuntimeError(
+            "V6 referans ozellikleri veritabanindan alinamadi."
+        ) from exc
+
+    if not rows:
+        raise RuntimeError(
+            "V6 referans ozellik tablosu bos."
+        )
+
+    base = pd.DataFrame(rows)
     base = base.loc[base["year"].eq(2025), ["topic_id", "domain", "growth_1y_pct"]].copy()
     if (base["topic_id"] == topic_id).any():
         raise ValueError("Bu konu 1500 kayitli konu arasinda; mevcut V6 tahminini kullanin.")

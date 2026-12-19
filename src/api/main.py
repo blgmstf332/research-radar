@@ -1,20 +1,30 @@
+import psycopg
+import requests
 
-import csv
-import math
-from pathlib import Path
+from fastapi import FastAPI, HTTPException, Query
 
-from fastapi import FastAPI, HTTPException
+from src.api.repository import (
+    get_topics as db_get_topics,
+    get_topic_year_counts,
+    get_topic_scores
+)
+
+from src.ingestion.dynamic_topic_research import (
+    YEARS,
+    load_local_topic,
+    local_year_counts,
+    search_openalex_topic,
+    remote_year_counts,
+)
+
+from src.ingestion.dynamic_citations import citation_report
+
 
 app = FastAPI(
     title="ResearchRadar API",
     description="Akademik arastirma trendleri analiz sistemi",
     version="1.0.0"
 )
-
-ROOT = Path(__file__).resolve().parents[2]
-
-TOPICS_FILE = ROOT / "data/samples/topic_candidates_1500.csv"
-COUNTS_FILE = ROOT / "data/samples/topic_year_counts_1500.csv"
 
 
 # 1. API saglik kontrolu
@@ -31,19 +41,23 @@ def health():
 @app.get("/topics")
 def get_topics():
 
-    if not TOPICS_FILE.exists():
+    try:
+        rows = db_get_topics()
+
+    except psycopg.Error:
         raise HTTPException(
             status_code=503,
-            detail="Arastirma konulari dosyasi bulunamadi."
+            detail="Arastirma konulari veritabanindan alinamadi."
         )
 
-    with open(
-        TOPICS_FILE,
-        mode="r",
-        encoding="utf-8-sig",
-        newline=""
-    ) as file:
-        topics = list(csv.DictReader(file))
+    # Eski CSV tabanli API veri tiplerini koru
+    topics = [
+        {
+            key: str(value) if value is not None else ""
+            for key, value in row.items()
+        }
+        for row in rows
+    ]
 
     return {
         "total": len(topics),
@@ -55,26 +69,16 @@ def get_topics():
 @app.get("/trends/{topic_id}")
 def get_topic_trends(topic_id: str):
 
-    if not COUNTS_FILE.exists():
-        raise HTTPException(
-            status_code=503,
-            detail="Yillik yayin verileri bulunamadi."
-        )
-
     topic_id = topic_id.strip().upper()
 
-    with open(
-        COUNTS_FILE,
-        mode="r",
-        encoding="utf-8-sig",
-        newline=""
-    ) as file:
-        reader = csv.DictReader(file)
+    try:
+        topic_rows = get_topic_year_counts(topic_id)
 
-        topic_rows = [
-            row for row in reader
-            if row["topic_id"].strip().upper() == topic_id
-        ]
+    except psycopg.Error:
+        raise HTTPException(
+            status_code=503,
+            detail="Yillik yayin verileri veritabanindan alinamadi."
+        )
 
     if not topic_rows:
         raise HTTPException(
@@ -118,76 +122,32 @@ def get_topic_trends(topic_id: str):
         "yearly_data": yearly_data
     }
 
+
 # 4. Research Emergence Score siralamasi
 @app.get("/scores")
 def get_scores(year: int = 2025, limit: int = 10):
 
-    scores_file = (
-        ROOT / "data/samples/topic_year_scores_v2_500.csv"
-    )
-
-    if not scores_file.exists():
-        raise HTTPException(
-            status_code=503,
-            detail="Emergence Score veri dosyasi bulunamadi."
-        )
-
     if year < 2019 or year > 2025:
         raise HTTPException(
-        status_code=400,
-        detail="Skor yili 2019-2025 arasinda olmali."
-    )
+            status_code=400,
+            detail="Skor yili 2019-2025 arasinda olmali."
+        )
 
     if limit < 1 or limit > 500:
         raise HTTPException(
-        status_code=400,
-        detail="Limit 1-500 arasinda olmali."
-    )
+            status_code=400,
+            detail="Limit 1-500 arasinda olmali."
+        )
 
-    scores = []
+    try:
+        # V5 katalogunda en fazla 500 Topic bulunuyor.
+        scores = get_topic_scores(year, 500)
 
-    with open(
-        scores_file,
-        mode="r",
-        encoding="utf-8-sig",
-        newline=""
-    ) as file:
-
-        reader = csv.DictReader(file)
-
-        for row in reader:
-
-            if int(row["year"]) != year:
-                continue
-
-            raw_score = row["research_emergence_score"]
-
-            # Skoru bulunmayan konulari atla
-            if not raw_score:
-                continue
-
-            score = float(raw_score)
-
-            if not math.isfinite(score):
-                continue
-
-            scores.append({
-                "topic_id": row["topic_id"],
-                "topic_name": row["topic_name"],
-                "domain": row["domain"],
-                "year": int(row["year"]),
-                "growth_1y_pct": float(row["growth_1y_pct"]),
-                "citation_velocity_1y": float(
-                    row["citation_velocity_1y"]
-                ),
-                "research_emergence_score": score
-            })
-
-    # En yuksek puandan en dusuge sirala
-    scores.sort(
-        key=lambda x: x["research_emergence_score"],
-        reverse=True
-    )
+    except psycopg.Error:
+        raise HTTPException(
+            status_code=503,
+            detail="Emergence Score verileri veritabanindan alinamadi."
+        )
 
     return {
         "year": year,
@@ -196,20 +156,8 @@ def get_scores(year: int = 2025, limit: int = 10):
         "scores": scores[:limit]
     }
 
+
 # 5. Dinamik akademik konu arastirmasi
-
-import requests
-from fastapi import Query
-
-from src.ingestion.dynamic_topic_research import (
-    YEARS,
-    load_local_topic,
-    local_year_counts,
-    search_openalex_topic,
-    remote_year_counts,
-)
-
-
 @app.get("/research")
 def research_topic(
     query: str = Query(
@@ -260,6 +208,7 @@ def research_topic(
                 topic_name = topic["display_name"]
                 matched_topic = True
                 source = "openalex_topic"
+
             else:
                 source = "openalex_title_search"
 
@@ -373,14 +322,8 @@ def research_topic(
         "prediction_status": "not_yet_supported"
     }
 
+
 # 6. Dinamik atif analizi endpoint'i
-
-from fastapi import Query
-import requests
-
-from src.ingestion.dynamic_citations import citation_report
-
-
 @app.get("/research/citations")
 def research_citations(
     query: str = Query(..., min_length=2, max_length=150),
@@ -416,30 +359,46 @@ def research_citations(
             detail="OpenAlex API erisimi gecici olarak kullanilamiyor."
         )
 
+
 # V6: kayitli 1500 konu icin deneysel 2026 tahminleri
 from src.api.v6_predictions import router as v6_predictions_router
+
 app.include_router(v6_predictions_router)
 
-# V2: Topic / Keyword ayristirmali arastirma (mevcut /research korunur)
+
+# V2: Topic / Keyword ayristirmali arastirma
+# (mevcut /research korunur)
 from src.api.research_resolution_v2 import router as research_resolution_router
+
 app.include_router(research_resolution_router)
+
 
 # V6: kayitli olmayan OpenAlex Topic deneysel tahmin
 from src.api.dynamic_topic_v6 import router as dynamic_topic_v6_router
+
 app.include_router(dynamic_topic_v6_router)
+
 
 # V7: Read-only experimental Keyword ranking
 from src.api.v7_keyword_predictions import router as v7_keyword_router
+
 app.include_router(v7_keyword_router)
+
 
 # OpenAlex taxonomy bridge (read-only)
 from src.api.research_search_bridge import router as research_search_bridge_router
+
 app.include_router(research_search_bridge_router)
 
-# ResearchRadar: classified options for compound/zero-hit research searches
+
+# ResearchRadar: classified options for
+# compound/zero-hit research searches
 from src.api.research_semantic_suggestions import router as rr_related_router
+
 app.include_router(rr_related_router)
+
 
 # V8: gated final Keyword breakout model; V6/V7 preserved
 from src.api.v8_keyword_predictions import router as v8_keyword_router
+
 app.include_router(v8_keyword_router)

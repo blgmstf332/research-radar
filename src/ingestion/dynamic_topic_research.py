@@ -6,6 +6,12 @@ import time
 from pathlib import Path
 
 import requests
+import psycopg
+
+from src.api.repository import (
+    get_topics as db_get_topics,
+    fetch_all
+)
 from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -25,8 +31,21 @@ def normalize(text):
 
 
 def load_local_topic(query):
-    with TOPICS_FILE.open(encoding="utf-8-sig", newline="") as f:
-        topics = list(csv.DictReader(f))
+    try:
+        rows = db_get_topics()
+
+    except psycopg.Error as exc:
+        raise RuntimeError(
+            "Topic verileri veritabanindan alinamadi."
+        ) from exc
+
+    topics = [
+        {
+            key: str(value) if value is not None else ""
+            for key, value in row.items()
+        }
+        for row in rows
+    ]
 
     for topic in topics:
         if (
@@ -41,14 +60,26 @@ def load_local_topic(query):
 def local_year_counts(topic_id):
     counts = {year: 0 for year in YEARS}
 
-    with COUNTS_FILE.open(
-        encoding="utf-8-sig", newline=""
-    ) as f:
-        for row in csv.DictReader(f):
-            if row["topic_id"] == topic_id:
-                counts[int(row["year"])] = int(
-                    row["publication_count"]
-                )
+    try:
+        rows = fetch_all(
+            """
+            SELECT year, publication_count
+            FROM public.topic_year_counts
+            WHERE topic_id = %s
+            ORDER BY year
+            """,
+            (topic_id,)
+        )
+
+    except psycopg.Error as exc:
+        raise RuntimeError(
+            "Yillik yayin verileri veritabanindan alinamadi."
+        ) from exc
+
+    for row in rows:
+        counts[int(row["year"])] = int(
+            row["publication_count"]
+        )
 
     return counts
 
