@@ -4,7 +4,12 @@ from __future__ import annotations
 import requests
 from fastapi import APIRouter, HTTPException, Query
 
-from src.ingestion.resolve_research_query import resolve, fetch_counts
+from src.ingestion.resolve_research_query import (
+    fetch_counts,
+    key_terms,
+    resolve,
+    title_search_scope,
+)
 from src.ingestion.dynamic_topic_research import YEARS
 
 router = APIRouter(tags=["Dynamic academic research V2"])
@@ -69,6 +74,7 @@ def research_resolve(query: str = Query(..., min_length=2, max_length=150)):
         message = "Yayin gecmisi incelenebilir; model tahmini icin ek kontrol gerekir."
 
     is_topic = found.mode in ("local_topic", "openalex_topic")
+    is_title = found.mode == "title_search"
     return {
         "query": found.query,
         "topic_name": found.matched_name,
@@ -82,6 +88,8 @@ def research_resolve(query: str = Query(..., min_length=2, max_length=150)):
             {"topic_id": tid, "topic_name": name}
             for tid, name in found.candidates
         ],
+        "title_search_scope": title_search_scope(found.query) if is_title else None,
+        "search_terms": key_terms(found.query) if is_title else None,
         "total_publications": total,
         "active_years": active_years,
         "data_status": status,

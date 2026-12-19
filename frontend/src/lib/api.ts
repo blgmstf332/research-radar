@@ -5,6 +5,8 @@ export type Topic = { topic_id: string; topic_name: string; domain?: string };
 export type RadarRow = { topic_id: string; topic_name: string; domain: string; score: number; expert?: string };
 export type ResearchResult = {
   match_type?: string;
+  title_search_scope?: 'title_exact_phrase' | 'title_abstract_all_terms' | null;
+  search_terms?: string[] | null;
   topic_name?: string;
   topic_id?: string | null;
   keyword_id?: string | null;
@@ -42,8 +44,8 @@ export type PredictionV7 = {
   warning?: string;
 };
 export type PredictionV6 = { explanation?: ShapExplanation | null; status?: string; score?: number | null; expert?: string; reason?: string; model?: string };
-export type SuggestedTopic = { kind: 'topic' | 'keyword'; id: string; name: string; matched_component?: string; name_similarity?: number };
-export type Suggestions = { query: string; components: { component: string; options: SuggestedTopic[] }[]; notice?: string };
+export type SuggestedTopic = { kind: 'topic' | 'keyword'; id: string; name: string; matched_component?: string; name_similarity?: number; source?: 'name_similarity' | 'works_aggregation'; matched_works?: number; matched_share?: number | null };
+export type Suggestions = { query: string; components: { component: string; source?: string; options: SuggestedTopic[] }[]; notice?: string; works_search?: { search_terms: string[]; relaxed: boolean; matched_works: number } | null };
 
 export class ApiError extends Error {
   status: number;

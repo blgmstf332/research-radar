@@ -41,6 +41,31 @@ def canonical(value: object) -> str:
     return " ".join(re.findall(r"\w+", text, flags=re.UNICODE))
 
 
+# Function words ignored when a long query is turned into search terms.
+# Domain words ("detection", "images") are kept: they narrow the search.
+STOPWORDS = {
+    "a", "an", "and", "or", "the", "for", "in", "on", "of", "to", "with", "by",
+    "as", "from", "at", "into", "via", "using", "based", "its", "their", "is",
+    "are", "be", "this", "that", "these", "those", "towards", "toward",
+    "through", "ve", "veya", "ile", "icin", "bir", "bu",
+}
+# Queries with at least this many key terms are searched as terms in
+# title+abstract instead of as an exact title phrase (which returns ~0 hits).
+LONG_QUERY_MIN_TERMS = 4
+TITLE_PHRASE = "title_exact_phrase"
+TITLE_ABSTRACT_TERMS = "title_abstract_all_terms"
+
+
+def key_terms(query: str) -> list[str]:
+    """Meaningful, de-duplicated terms of a query, in their original order."""
+    tokens = canonical(query).split()
+    return list(dict.fromkeys(t for t in tokens if t not in STOPWORDS and len(t) > 1))
+
+
+def title_search_scope(query: str) -> str:
+    return TITLE_ABSTRACT_TERMS if len(key_terms(query)) >= LONG_QUERY_MIN_TERMS else TITLE_PHRASE
+
+
 def clean_entity_id(raw: object, expected_prefix: str) -> str:
     text = str(raw or "").strip().rstrip("/")
     if not text:
@@ -128,6 +153,10 @@ def fetch_counts(session: requests.Session, found: Resolution) -> dict[int, int]
         params["filter"] += f",primary_topic.id:{found.entity_id}"
     elif found.mode == "openalex_keyword":
         params["filter"] += f",keywords.id:{found.entity_id}"
+    elif title_search_scope(found.query) == TITLE_ABSTRACT_TERMS:
+        # Long titles/descriptions: every key term must occur (stemmed) in the
+        # title or abstract. An exact quoted phrase of 10+ words matches ~nothing.
+        params["filter"] += ",title_and_abstract.search:" + " ".join(key_terms(found.query))
     else:
         q = found.query.strip()
         params["search.title"] = f'"{q}"' if len(q.split()) > 1 else q
