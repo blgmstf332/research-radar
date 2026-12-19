@@ -13,6 +13,7 @@ import requests
 from fastapi import APIRouter, HTTPException, Query
 from src.ingestion.dynamic_topic_research import api_get
 from src.ingestion.resolve_research_query import LONG_QUERY_MIN_TERMS, key_terms
+from src.api.suggestion_predictions import attach_predictions
 
 router = APIRouter(tags=["ResearchRadar related topics"])
 STOP = {
@@ -214,7 +215,9 @@ def related(query: str = Query(..., min_length=3, max_length=150)):
         if len(key_terms(query)) >= LONG_QUERY_MIN_TERMS or no_name_match:
             works_groups, works_info = _works_aggregation(session, query)
             groups = works_groups + [g for g in groups if g["options"]]
+    predictions = attach_predictions(groups)
     return {"query": query, "components": groups, "works_search": works_info,
+            "predictions": predictions,
             "notice": ("Öneriler, adı sorguya benzeyen Topic/Keyword'lere veya sorgu terimlerini "
                        "başlık/özetinde içeren yayınların OpenAlex sınıflandırmalarına dayanır. "
                        "Aynı bilimsel konu oldukları ya da 2026'da yükselecekleri anlamına gelmez; "

@@ -7,6 +7,7 @@ suggestions, not OpenAlex's live ranking.
 from fastapi.testclient import TestClient
 
 import src.api.research_semantic_suggestions as suggestions
+import src.api.suggestion_predictions as saved
 import src.ingestion.resolve_research_query as resolver
 from src.api.main import app
 
@@ -55,7 +56,24 @@ class FakeOpenAlex:
         raise AssertionError(f"unexpected group_by {group}")
 
 
+def fake_fetch_all(query, params=None):
+    """Saved predictions: T10052 is a V6 rising candidate, T10627 is not;
+    diabetic-retinopathy is above the V8 threshold, fundus is not in the catalog."""
+    if "topic_predictions_v6" in query:
+        rows = [
+            {"topic_id": "T10052", "score": 0.81, "prediction": 1, "expert": "x", "rank": 12, "pool": 1500},
+            {"topic_id": "T10627", "score": 0.21, "prediction": 0, "expert": "x", "rank": 900, "pool": 1500},
+        ]
+        return [r for r in rows if r["topic_id"] in params["ids"]]
+    if "keyword_predictions_v8" in query:
+        rows = [{"keyword_id": "diabetic-retinopathy", "model_score": 0.66, "rank": 30, "pool": 400}]
+        return [r for r in rows if r["keyword_id"] in params["ids"]]
+    raise AssertionError(query)
+
+
 def _patch(monkeypatch, fake):
+    monkeypatch.setattr(saved, "fetch_all", fake_fetch_all)
+    monkeypatch.setattr(saved, "v8_threshold", lambda: 0.5)
     monkeypatch.setattr(resolver, "api_get", fake)
     monkeypatch.setattr(suggestions, "api_get", fake)
     monkeypatch.setattr(resolver, "load_local_topic", lambda query: None)
@@ -133,3 +151,51 @@ def test_related_with_no_matching_works_returns_empty(monkeypatch):
     assert body["works_search"]["matched_works"] == 0
     works_calls = [p for e, p in fake.calls if e == "/works"]
     assert len(works_calls) == 2  # full term set + one relaxation, no keyword calls
+
+
+def test_related_attaches_saved_v6_and_v8_predictions_separately(monkeypatch):
+    fake = FakeOpenAlex(works_total=200)
+    _patch(monkeypatch, fake)
+    body = client.get("/research/related", params={"query": LONG}).json()
+    topics, keywords = body["components"][0]["options"], body["components"][1]["options"]
+    t1, t2 = topics
+    assert t1["prediction"]["model"] == "V6" and t1["prediction"]["label"] == "strong_candidate"  # rank 12/1500
+    assert t1["prediction"]["rank"] == 12 and t1["prediction"]["pool"] == 1500
+    assert t2["prediction"]["label"] == "lower_signal"
+    k1, k2 = keywords
+    assert k1["prediction"]["model"] == "V8" and k1["prediction"]["label"] == "strong_candidate"  # rank 30/400
+    assert k2["prediction"]["available"] is False  # not in the V8 catalog
+    summary = body["predictions"]
+    assert [x["id"] for x in summary["rising_topics"]] == ["T10052"]
+    assert [x["id"] for x in summary["rising_keywords"]] == ["diabetic-retinopathy"]
+    assert "olasılık değildir" in summary["note"]
+
+
+def test_v8_label_uses_model_threshold(monkeypatch):
+    fake = FakeOpenAlex(works_total=200)
+    _patch(monkeypatch, fake)
+    monkeypatch.setattr(saved, "v8_threshold", lambda: 0.9)
+    body = client.get("/research/related", params={"query": LONG}).json()
+    assert body["components"][1]["options"][0]["prediction"]["label"] == "lower_signal"
+    assert body["predictions"]["rising_keywords"] == []
+
+
+def test_database_error_keeps_suggestions(monkeypatch):
+    fake = FakeOpenAlex(works_total=200)
+    _patch(monkeypatch, fake)
+
+    def broken(query, params=None):
+        raise RuntimeError("db down")
+
+    monkeypatch.setattr(saved, "fetch_all", broken)
+    res = client.get("/research/related", params={"query": LONG})
+    assert res.status_code == 200
+    body = res.json()
+    assert body["predictions"]["available"] is False
+    assert body["components"][0]["options"][0]["prediction"]["available"] is False
+
+
+def test_labels_positive_outside_top_decile_is_plain_candidate():
+    assert saved._label(True, 151, 1500) == ("rising_candidate", "Yükselen aday")
+    assert saved._label(True, 150, 1500)[0] == "strong_candidate"
+    assert saved._label(False, 1, 1500)[0] == "lower_signal"

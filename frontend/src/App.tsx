@@ -14,7 +14,7 @@ import {
   ApiError, fromTopic, getHealth, getRadar, getRelatedSeries, getSuggestions, getTopics,
   getRisingKeywords, getRisingTopics, getTrend, getV6, getV7, getV7Radar, normalizeTrend, predictNewV6, resolveQuery,
   type PredictionV6, type PredictionV7, type RadarRow, type ResearchResult, type RisingKeywords, type RisingScope, type RisingTopics,
-  type SuggestedTopic, type Suggestions, type Topic, type V7RadarRow, type View, type YearPoint,
+  type SavedPrediction, type RisingItem, type SuggestedTopic, type Suggestions, type Topic, type V7RadarRow, type View, type YearPoint,
 } from './lib/api';
 import { count, fixed, growth } from './lib/format';
 import { describeHistory, interpret, rankingSignal } from './lib/interpretation';
@@ -163,12 +163,28 @@ function TopicSearch({query,setQuery,onSubmit,busy}:{query:string;setQuery:(s:st
   </div>;
 }
 
+function PredictionLine({p}:{p?:SavedPrediction}) {
+  if(!p)return null;
+  if(!p.available)return <div style={{fontSize:10.5,color:'#6f87a6',marginTop:5,lineHeight:1.45}}>{p.reason}</div>;
+  const rising=p.label==='rising_candidate'||p.label==='strong_candidate';
+  return <div style={{display:'flex',flexWrap:'wrap',alignItems:'center',gap:7,marginTop:6}}><Badge tone={rising?'blue':'muted'}>{p.model} · {p.label_text}</Badge><span style={{fontSize:10.5,color:'#8aa3c2'}}>2026 sırası {count(p.rank)}/{count(p.pool)} · skor {fixed(p.score,3)}</span></div>;
+}
+
+function PredictionSummary({s}:{s?:Suggestions['predictions']}) {
+  if(!s)return null;
+  if(!s.available)return <div style={{marginTop:14}}><Notice tone="amber" text={s.note||'Kayıtlı tahminler okunamadı.'}/></div>;
+  const line=(items:RisingItem[],model:string,kind:string)=>items.length?`${kind}: ${items.slice(0,5).map(x=>`${x.name}${x.label==='strong_candidate'?' [güçlü]':''} (${model} sırası ${count(x.rank)}/${count(x.pool)})`).join(', ')}`:`${kind}: ${model} modeline göre yükselen aday yok.`;
+  const any=s.rising_topics.length+s.rising_keywords.length>0;
+  return <div className="info-box" style={{marginTop:14,lineHeight:1.6}}><strong>2026 tahmin özeti</strong>{' — '}{any?'İlgili sınıflandırmalardan yükselen adaylar:':'İlgili sınıflandırmaların hiçbiri kayıtlı tahminlerde yükselen aday değil.'}<br/>{line(s.rising_topics,'V6','Topic')}<br/>{line(s.rising_keywords,'V8','Keyword')}<div style={{fontSize:10.5,opacity:.8,marginTop:6}}>{s.note}</div></div>;
+}
+
 function SuggestionsPanel({suggestions,loading,onPick}:{suggestions:Suggestions|null;loading:boolean;onPick:(opt:SuggestedTopic)=>void}) {
   if(loading)return <div className="panel" style={{marginTop:15}}><Loading text="İlgili OpenAlex Topic ve Keyword'leri aranıyor..."/></div>;
   if(!suggestions)return null;
   const groups = suggestions.components||[];
   return <div className="panel" style={{marginTop:16,padding:22}}><div className="panel-title"><Compass size={17} color="#81b5fc"/>İlgili akademik konuları keşfet</div><p className="page-description" style={{marginTop:9,fontSize:12}}>Bu ifade tek bir araştırma konusunu temsil etmeyebilir. Aşağıdaki sınıflandırılmış önerilerden birini seçerek <strong>o konunun kendi yayın verisini</strong> inceleyebilirsin.</p>
-    {groups.length? <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(240px,1fr))',gap:13,marginTop:17}}>{groups.map((group,i)=><div key={`${group.component}-${i}`} style={{border:'1px solid #2c415c',padding:16,borderRadius:12,background:'#0d1829'}}><div style={{fontSize:12,fontWeight:800,marginBottom:12}}>{group.component}</div>{group.options?.length?group.options.map(opt=><button key={`${opt.kind}_${opt.id}`} className="radar-mini-row" onClick={()=>onPick(opt)}><span className="rank-number"><BookOpen size={15}/></span><div style={{minWidth:0}}><div className="mini-title" style={{whiteSpace:'normal',lineHeight:1.5}}>{opt.name}</div><div className="mini-domain">{opt.kind==='topic'?'OpenAlex Topic':'OpenAlex Keyword'} · {opt.id}{opt.source==='works_aggregation'&&opt.matched_works!=null?` · ${count(opt.matched_works)} eşleşen yayın${opt.matched_share!=null?` (%${(opt.matched_share*100).toLocaleString('tr-TR',{maximumFractionDigits:1})})`:''}`:''}</div></div><ChevronRight size={15} color="#8eb6e6"/></button>):<p className="page-description" style={{fontSize:11}}>Bu kavram için yeterince ilgili Topic veya Keyword bulunamadı.</p>}</div>)}</div> :<div className="info-box" style={{marginTop:15}}>Doğrudan sınıflandırma önerisi bulunamadı. Sorguyu kısaltmayı veya tek bir kavram aramayı dene.</div>}
+    <PredictionSummary s={suggestions.predictions}/>
+    {groups.length? <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(240px,1fr))',gap:13,marginTop:17}}>{groups.map((group,i)=><div key={`${group.component}-${i}`} style={{border:'1px solid #2c415c',padding:16,borderRadius:12,background:'#0d1829'}}><div style={{fontSize:12,fontWeight:800,marginBottom:12}}>{group.component}</div>{group.options?.length?group.options.map(opt=><button key={`${opt.kind}_${opt.id}`} className="radar-mini-row" onClick={()=>onPick(opt)}><span className="rank-number"><BookOpen size={15}/></span><div style={{minWidth:0}}><div className="mini-title" style={{whiteSpace:'normal',lineHeight:1.5}}>{opt.name}</div><div className="mini-domain">{opt.kind==='topic'?'OpenAlex Topic':'OpenAlex Keyword'} · {opt.id}{opt.source==='works_aggregation'&&opt.matched_works!=null?` · ${count(opt.matched_works)} eşleşen yayın${opt.matched_share!=null?` (%${(opt.matched_share*100).toLocaleString('tr-TR',{maximumFractionDigits:1})})`:''}`:''}</div><PredictionLine p={opt.prediction}/></div><ChevronRight size={15} color="#8eb6e6"/></button>):<p className="page-description" style={{fontSize:11}}>Bu kavram için yeterince ilgili Topic veya Keyword bulunamadı.</p>}</div>)}</div> :<div className="info-box" style={{marginTop:15}}>Doğrudan sınıflandırma önerisi bulunamadı. Sorguyu kısaltmayı veya tek bir kavram aramayı dene.</div>}
     {suggestions.works_search?.search_terms?.length?<p style={{color:'#8aa3c2',fontSize:11,margin:'15px 0 0'}}>Başlık/özette aranan terimler: {suggestions.works_search.search_terms.join(', ')}{suggestions.works_search.relaxed?' (tüm terimlerle sonuç çıkmadığı için ilk terimlere daraltıldı)':''} · {count(suggestions.works_search.matched_works)} yayın</p>:null}
     <p style={{color:'#6481a4',fontSize:10,margin:'17px 0 0'}}>{suggestions.notice||'Öneriler ad benzerliğine dayanır.'} Farklı kavramların yayın sayıları ve skorları otomatik olarak birleştirilmez.</p>
   </div>;
@@ -198,7 +214,7 @@ function ModelPanel({result}:{result:ResearchResult}) {
   const history=describeHistory(result.yearly_data||[]);
   const assessment=interpret(parsedScore,threshold,topic?'topic':'keyword',history);
   async function onNewTopic(){if(!result.topic_id)return;setBusy(true);setError('');try{const data=await predictNewV6(result.topic_id);if(data.status==='experimental_prediction') {setV6(data);setRequiresV6(false)}else setError('Bu konu için yeterli geçmiş veri bulunamadı.')}catch(e){setError(e instanceof Error?e.message:'Tahmin hesaplanamadı.')}finally{setBusy(false)}}
-  if(!topic&&!keyword)return <div className="panel" style={{marginTop:16}}><div className="panel-header"><div className="panel-title"><FlaskConical size={17} color="#6b9ddc"/>Araştırma tahmini</div></div><div className="panel-body"><Notice tone="amber" text="Bu sonuç makale başlığı aramasıdır; bir OpenAlex Topic/Keyword kimliğine ait değildir. Bu nedenle güvenilir bir konu tahmini sunulamıyor. İlgili bir konuyu seçebilirsin."/></div></div>;
+  if(!topic&&!keyword)return <div className="panel" style={{marginTop:16}}><div className="panel-header"><div className="panel-title"><FlaskConical size={17} color="#6b9ddc"/>Araştırma tahmini</div></div><div className="panel-body"><Notice tone="amber" text="Bu sonuç bir arama ifadesidir; tek bir OpenAlex Topic/Keyword kimliğine ait değildir, bu yüzden ifadenin kendisi için tek bir tahmin üretilmez. Aşağıdaki önerilerde ilgili Topic'lerin (V6) ve Keyword'lerin (V8) kayıtlı 2026 tahminleri ve yükselen aday etiketleri gösterilir."/></div></div>;
   return <div className="panel model-panel" style={{marginTop:16}}>
     <div className="model-top"><div><div className="eyebrow">2026 · Araştırma tahmini</div><div style={{fontSize:16,fontWeight:800,marginTop:9}}>Araştırma konusunun görünümü</div></div></div>
     {busy?<Loading text="Model skorları hesaplanıyor veya getiriliyor..."/>:error?<div style={{marginTop:18}}><Notice tone="error" text={error}/></div>:requiresV6?<div style={{marginTop:18}}><Notice text="Bu konu için önceden kaydedilmiş tahmin bulunmadı. Model, OpenAlex geçmiş verileriyle anlık analiz deneyebilir."/><button className="primary-btn" style={{marginTop:13}} onClick={onNewTopic}><Zap size={15}/>Bu konu için tahmin oluştur</button></div>:parsedScore==null||!Number.isFinite(parsedScore)||parsedScore<0||parsedScore>1||(!topic&&v7?.prediction_available===false)?<div style={{marginTop:18}}><Notice tone="amber" text={v7?.prediction_available===false?(v7.reason||'Model girdileri yeterli değil.'):'Bu araştırma konusu için uygun model tahmini bulunamadı.'}/></div>:<>
