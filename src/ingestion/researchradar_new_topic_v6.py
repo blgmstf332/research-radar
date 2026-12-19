@@ -110,15 +110,46 @@ def read_jsonl(path: Path) -> list[dict]:
     return records
 
 
+def reference_citation_features() -> pd.DataFrame:
+    """Saved 2025 V6 citation features, indexed by topic_id.
+
+    Since the PostgreSQL migration the API reads them from
+    public.topic_year_features (imported from V6_FEATURES); the CSV is used
+    only when the database is unreachable.
+    """
+    try:
+        rows = fetch_all("""
+            SELECT topic_id, year, citation_sample_size, citation_velocity_1y,
+                   citation_velocity_median, early_citation_mean
+            FROM public.topic_year_features
+            WHERE year = 2025
+        """)
+        base = pd.DataFrame(rows)
+    except psycopg.Error:
+        if not V6_FEATURES.exists():
+            raise RuntimeError(
+                "V6 ozellik tablosu bulunamadi: veritabani erisilemedi ve "
+                "data/processed/topic_year_features_v4_1500_citations.csv yok."
+            )
+        base = pd.read_csv(V6_FEATURES, dtype={"topic_id": str})
+    if base.empty:
+        raise RuntimeError("V6 referans ozellik tablosu bos.")
+    base["topic_id"] = base["topic_id"].astype(str)
+    return base[base["year"].eq(2025)].set_index("topic_id")
+
+
 def parity_check(reference_limit: int = 35) -> None:
     """Fail closed unless citation formulas reproduce *actual* saved V6 rows.
 
     Inspect only the historical cached 2024 cohorts. No new API requests are made.
     """
-    if not RAW_CACHE.is_dir() or not V6_FEATURES.exists():
-        raise RuntimeError("V6 orneklem onbellegi veya ozellik tablosu bulunamadi.")
-    base = pd.read_csv(V6_FEATURES, dtype={"topic_id": str})
-    base = base[base["year"].eq(2025)].set_index("topic_id")
+    if not RAW_CACHE.is_dir():
+        raise RuntimeError(
+            "V6 orneklem onbellegi bulunamadi: "
+            + RAW_CACHE.relative_to(ROOT).as_posix()
+            + " klasoru (git'te yok; eski ResearchRadar klasorunden kopyalanmali)."
+        )
+    base = reference_citation_features()
 
     # V6 samples are files for each topic/publication-year, often Txxxxx_2024.jsonl.
     # Discover by BOTH topic ID and publication year in the filename.
