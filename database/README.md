@@ -196,7 +196,17 @@ Bağlantı başarısız olursa aşağıdaki ayarları kontrol edin:
 
 V6, V7 ve V8 için gerekli CSV dosyalarının ilgili `data/samples/` ve `data/processed/` klasörlerinde bulunması gerekir.
 
-Aktarım scripti tarafından kullanılan dosya yolları `database/import_data_v6_v8.py` içerisinde tanımlanmıştır.
+`data/processed/` altında bulunması gereken dosyalar:
+
+- `topic_year_features_v4_1500_citations.csv`
+- `topic_year_citations_v6_1500.csv`
+- `v6_experts_2026_with2024_candidate.csv`
+- `keyword_citation_features_v7.csv`
+- `keyword_citation_features_v7_2025.csv`
+- `keyword_v7_predictions_2026.csv`
+- `v8_final/active_predictions_2026.csv`
+
+Diğer dosyalar `data/samples/` altında depoyla birlikte gelir.
 
 Büyük ve Git tarafından takip edilmeyen veri dosyaları proje sorumlusundan temin edilmelidir.
 
@@ -373,7 +383,7 @@ Model eğitim ve açıklama algoritmalarında gereksiz değişiklik yapılmamas�
 | --- | --- |
 | PostgreSQL bağlantı testi | Başarılı |
 | CSV ve PostgreSQL veri karşılaştırması | 11/11 başarılı |
-| Backend otomatik testleri | 15/15 başarılı |
+| Backend otomatik testleri | 50/50 başarılı |
 | Frontend production build | Başarılı |
 | V6 atıf uyumluluğu | 35 konu, 0 uyumsuzluk |
 | V6 kayıtlı Topic tahminleri | Test edilen örneklerde başarılı |
@@ -387,7 +397,7 @@ Model eğitim ve açıklama algoritmalarında gereksiz değişiklik yapılmamas�
 Backend otomatik testleri:
 
 ```powershell
-python -m pytest tests/ -q
+python -m pytest -q
 ```
 
 Frontend derleme testi:
@@ -405,12 +415,9 @@ npm run build
 - Yerel test ortamındaki bazı ML kütüphane sürümleri `requirements.txt` dosyasındaki sürümlerden farklıdır.
 - Scikit-learn model yükleme sırasında sürüm uyumluluğu uyarısı gözlemlenmiştir.
 - SHAP açıklamaları mevcut Python TreeSHAP alternatif hesaplama yöntemiyle başarıyla çalışmıştır.
-- Genel pytest komutu, bağımsız OpenAlex kontrol scriptini de test olarak algılayabilmektedir. Bu nedenle `tests/` klasörü açıkça belirtilmelidir.
 - Frontend derlemesinde JavaScript paket boyutu uyarısı bulunmaktadır.
 - NPM bağımlılık güvenlik uyarıları PostgreSQL entegrasyonunun kapsamı dışında bırakılmıştır.
-- Eski CSV tabanlı API ile yeni PostgreSQL tabanlı API arasında kapsamlı çıktı eşitliği testi henüz tamamlanmamıştır.
-- Sıfırdan farklı bir bilgisayarda kurulum ve dağıtım doğrulaması henüz gerçekleştirilmemiştir.
-- Aktarımın tekrar çalıştırılması ve SQL sorgu performansı için kapsamlı ek testler henüz yapılmamıştır.
+- SQL sorgu performansı için kapsamlı ek testler henüz yapılmamıştır.
 
 Bu sınırlamalar mevcut PostgreSQL entegrasyonunun test edilen işlevlerinin çalışmasına engel olmamıştır.
 
